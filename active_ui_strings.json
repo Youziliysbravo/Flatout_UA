@@ -1,0 +1,4912 @@
+﻿[
+    {
+        "Id":  "44",
+        "Key":  "PROFILE_SAVING_PS2",
+        "English":  "Saving data. Do not remove memory card (8MB)(for PlayStation®2), controller, or reset / switch off the console."
+    },
+    {
+        "Id":  "45",
+        "Key":  "PROFILE_SAVE_SUCCESSFUL",
+        "English":  "SAVE SUCCESSFUL."
+    },
+    {
+        "Id":  "46",
+        "Key":  "PROFILE_SAVE_PS2UNFORMAT",
+        "English":  "Memory card (8MB) (for PlayStation®2) in MEMORY CARD slot 1 is unformatted. Format memory card (8MB) (for PlayStation®2)?"
+    },
+    {
+        "Id":  "47",
+        "Key":  "PROFILE_SAVE_PS2FORMAT",
+        "English":  "Formatting memory card (8MB) (for PlayStation®2) in MEMORY CARD slot 1. Do not remove memory card (8MB) (for PlayStation®2), controller, or reset/switch off console."
+    },
+    {
+        "Id":  "48",
+        "Key":  "PROFILE_SAVE_FAILED",
+        "English":  "Save failed! Check memory card (8MB) (for PlayStation®2) in MEMORY CARD slot 1 and please try again."
+    },
+    {
+        "Id":  "49",
+        "Key":  "PROFILE_NOTENOUGHSPACE_PS2",
+        "English":  "Insufficient free space on memory card (8MB) (for PlayStation®2) in MEMORY CARD slot 1. FlatOut 2 requires %dKB of free space to save data."
+    },
+    {
+        "Id":  "50",
+        "Key":  "PROFILE_NOMEMORYCARD_AUTOSAVE_WARNING",
+        "English":  "No memory card (8MB) (for PlayStation®2) inserted in MEMORY CARD slot 1. FlatOut 2 uses an Autosave feature. Insertion of a memory card (8MB) (for PlayStation®2) beyond this point may cause data to be overwritten."
+    },
+    {
+        "Id":  "51",
+        "Key":  "PROFILE_YES",
+        "English":  "YES"
+    },
+    {
+        "Id":  "52",
+        "Key":  "PROFILE_NO",
+        "English":  "NO"
+    },
+    {
+        "Id":  "53",
+        "Key":  "PROFILE_NOMEMORY",
+        "English":  "memory card (8MB) (for PlayStation®2) not found in MEMORY CARD slot 1."
+    },
+    {
+        "Id":  "54",
+        "Key":  "PROFILE_SAVING",
+        "English":  "SAVING..."
+    },
+    {
+        "Id":  "55",
+        "Key":  "PROFILE_DISABLE_AUTOSAVE",
+        "English":  "DISABLE AUTOSAVE"
+    },
+    {
+        "Id":  "56",
+        "Key":  "PROFILE_MEMORYCARD_CHANGED_PS2",
+        "English":  "DATA HAS CHANGED. OVERWRITE PREVIOUS DATA?"
+    },
+    {
+        "Id":  "57",
+        "Key":  "PROFILE_LOADING_PS2",
+        "English":  "Loading data. Do not remove memory card (8MB)(for PlayStation®2), controller, or reset/switch off the console."
+    },
+    {
+        "Id":  "58",
+        "Key":  "PROFILE_LOAD_FAILED",
+        "English":  "Load failed! Check memory card (8MB) (for PlayStation®2) in MEMORY CARD slot 1 and please try again."
+    },
+    {
+        "Id":  "59",
+        "Key":  "PROFILE_LOAD_SUCCESSFUL",
+        "English":  "LOAD SUCCESSFUL."
+    },
+    {
+        "Id":  "60",
+        "Key":  "PROFILE_FORMAT_SUCCESSFUL",
+        "English":  "FORMAT SUCCESSFUL."
+    },
+    {
+        "Id":  "61",
+        "Key":  "PROFILE_FORMAT_FAILED",
+        "English":  "Format failed! Please check memory card (8MB) (for PlayStation®2) in MEMORY CARD slot 1 and try again."
+    },
+    {
+        "Id":  "62",
+        "Key":  "PROFILE_CORRUPTED_SAVE_OVERWRITE_CONFIRM_PS2",
+        "English":  "The saved game may be corrupted and must be overwritten to save your current game progression. Do you want to continue?"
+    },
+    {
+        "Id":  "63",
+        "Key":  "PROFILE_CORRUPTED_SAVE_OVERWRITE_CONFIRM_XBOX",
+        "English":  "Savegame appears to be damaged and cannot be used. Press A to continue."
+    },
+    {
+        "Id":  "64",
+        "Key":  "PROFILE_SAVING_XBOX_FREE",
+        "English":  "Your Xbox doesn\u0027t have enough space to save games. You need to free %d more blocks. Press A to continue without saving or B to start the dashboard."
+    },
+    {
+        "Id":  "186",
+        "Key":  "MENU_TEXT_DISPLAYMODE_TESTSCREEN_INFO_PS2",
+        "English":  "If the image is displayed in colour and without errors, you can play in 60hz mode."
+    },
+    {
+        "Id":  "187",
+        "Key":  "MENU_ITEM_DISPLAYMODE_BACK_PS2",
+        "English":  "BACK"
+    },
+    {
+        "Id":  "188",
+        "Key":  "MENU_TITLE_DISPLAYMODE_A_PS2",
+        "English":  "THIS GAME SUPPORTS 60HZ MODE."
+    },
+    {
+        "Id":  "189",
+        "Key":  "MENU_TITLE_DISPLAYMODE_B_PS2",
+        "English":  "CHOOSE YOUR PREFERRED DISPLAY MODE."
+    },
+    {
+        "Id":  "190",
+        "Key":  "MENU_ITEM_DISPLAYMODE_50_PS2",
+        "English":  "50HZ"
+    },
+    {
+        "Id":  "191",
+        "Key":  "MENU_ITEM_DISPLAYMODE_60_PS2",
+        "English":  "60HZ"
+    },
+    {
+        "Id":  "192",
+        "Key":  "MENU_ITEM_DISPLAYMODE_TEST_PS2",
+        "English":  "TEST"
+    },
+    {
+        "Id":  "193",
+        "Key":  "MENU_TEXT_DISPLAYMODE_INFO_A_PS2",
+        "English":  "Can be viewed with all pal television sets."
+    },
+    {
+        "Id":  "194",
+        "Key":  "MENU_TEXT_DISPLAYMODE_INFO_B_PS2",
+        "English":  "Requires a television set that supports ntsc signal."
+    },
+    {
+        "Id":  "195",
+        "Key":  "MENU_TEXT_DISPLAYMODE_INFO_C_PS2",
+        "English":  "If the displayed test image is black and white, your television set is not fitted to display ntsc signal. if the displayed image is in colour and there are no anomalies in the picture, your television set can handle ntsc mode."
+    },
+    {
+        "Id":  "196",
+        "Key":  "MENU_ITEM_DISPLAYMODE_ACCEPT_PS2",
+        "English":  "ACCEPT"
+    },
+    {
+        "Id":  "197",
+        "Key":  "MENU_TITLE_LANGUAGE_SELECT_PS2",
+        "English":  "SELECT YOUR LANGUAGE"
+    },
+    {
+        "Id":  "198",
+        "Key":  "MENU_ITEM_LANGUAGE_ENGLISH_PS2",
+        "English":  "ENGLISH"
+    },
+    {
+        "Id":  "199",
+        "Key":  "MENU_ITEM_LANGUAGE_GERMAN_PS2",
+        "English":  "DEUTSCH"
+    },
+    {
+        "Id":  "200",
+        "Key":  "MENU_ITEM_LANGUAGE_FRANCE_PS2",
+        "English":  "FRANÇAIS"
+    },
+    {
+        "Id":  "201",
+        "Key":  "MENU_ITEM_LANGUAGE_SPAIN_PS2",
+        "English":  "ESPAÑOL"
+    },
+    {
+        "Id":  "202",
+        "Key":  "MENU_ITEM_LANGUAGE_ITALY_PS2",
+        "English":  "ITALIANO"
+    },
+    {
+        "Id":  "203",
+        "Key":  "MENU_ITEM_LANGUAGE_ACCEPT_PS2",
+        "English":  "ACCEPT"
+    },
+    {
+        "Id":  "204",
+        "Key":  "INGAME_RACERESULTS_DNF_TEXT",
+        "English":  "DNF"
+    },
+    {
+        "Id":  "205",
+        "Key":  "INGAME_RACERESULTS_TITLE",
+        "English":  "RACE RESULTS"
+    },
+    {
+        "Id":  "206",
+        "Key":  "INGAME_RACERESULTS_DRIVER_TITLE",
+        "English":  "DRIVER"
+    },
+    {
+        "Id":  "207",
+        "Key":  "INGAME_RACERESULTS_CARMODEL_TITLE",
+        "English":  "CAR MODEL"
+    },
+    {
+        "Id":  "208",
+        "Key":  "INGAME_RACERESULTS_DERBY_TIME_TITLE",
+        "English":  "DESTRUCTION TIME"
+    },
+    {
+        "Id":  "209",
+        "Key":  "INGAME_RACERESULTS_TOTAL_TIME_TITLE",
+        "English":  "TOTAL TIME"
+    },
+    {
+        "Id":  "210",
+        "Key":  "INGAME_RACERESULTS_TIMETRIAL_TITLE",
+        "English":  "RESULTS"
+    },
+    {
+        "Id":  "211",
+        "Key":  "INGAME_RACERESULTS_BEST_LAP_TITLE",
+        "English":  "BEST LAP"
+    },
+    {
+        "Id":  "212",
+        "Key":  "INGAME_RACERESULTS_LAP_TIMES_TITLE",
+        "English":  "LAP TIMES"
+    },
+    {
+        "Id":  "213",
+        "Key":  "INGAME_MENU_TITLE_PAUSED",
+        "English":  "PAUSED"
+    },
+    {
+        "Id":  "214",
+        "Key":  "INGAME_MENU_ITEM_CONTINUE_EVENT",
+        "English":  "CONTINUE EVENT"
+    },
+    {
+        "Id":  "215",
+        "Key":  "INGAME_MENU_ITEM_CONTINUE_RACE",
+        "English":  "CONTINUE RACE"
+    },
+    {
+        "Id":  "216",
+        "Key":  "INGAME_MENU_ITEM_RETRY_EVENT",
+        "English":  "RETRY EVENT"
+    },
+    {
+        "Id":  "217",
+        "Key":  "INGAME_MENU_ITEM_RETRY_RACE",
+        "English":  "RETRY RACE"
+    },
+    {
+        "Id":  "218",
+        "Key":  "INGAME_MENU_TITLE_RETRY_RACE",
+        "English":  "RETRY RACE"
+    },
+    {
+        "Id":  "219",
+        "Key":  "INGAME_MENU_TITLE_RETRY_TIMETRIAL",
+        "English":  "RETRY TIME TRIAL"
+    },
+    {
+        "Id":  "220",
+        "Key":  "INGAME_MENU_ITEM_SOUND_OPTIONS",
+        "English":  "SOUND OPTIONS"
+    },
+    {
+        "Id":  "221",
+        "Key":  "INGAME_MENU_TITLE_SOUND_OPTIONS",
+        "English":  "SOUND OPTIONS"
+    },
+    {
+        "Id":  "222",
+        "Key":  "INGAME_MENU_ITEM_OPTIONS_MUSIC_VOLUME",
+        "English":  "MUSIC VOLUME"
+    },
+    {
+        "Id":  "223",
+        "Key":  "INGAME_MENU_ITEM_OPTIONS_SFX_VOLUME",
+        "English":  "SFX VOLUME"
+    },
+    {
+        "Id":  "224",
+        "Key":  "INGAME_MENU_ITEM_BACK",
+        "English":  "BACK"
+    },
+    {
+        "Id":  "225",
+        "Key":  "INGAME_MENU_ITEM_EXIT_TO_MENU",
+        "English":  "EXIT TO MENU"
+    },
+    {
+        "Id":  "226",
+        "Key":  "INGAME_MENU_TITLE_EXIT_TO_MENU",
+        "English":  "EXIT TO MENU"
+    },
+    {
+        "Id":  "227",
+        "Key":  "INGAME_MENU_ITEM_CONFIRMATION_NO",
+        "English":  "NO"
+    },
+    {
+        "Id":  "228",
+        "Key":  "INGAME_MENU_ITEM_CONFIRMATION_YES",
+        "English":  "YES"
+    },
+    {
+        "Id":  "229",
+        "Key":  "INGAME_MENU_TITLE_RACE_START",
+        "English":  "RACE START"
+    },
+    {
+        "Id":  "230",
+        "Key":  "INGAME_MENU_TEXT_BUTTON_TO_START_XBOX",
+        "English":  "START"
+    },
+    {
+        "Id":  "231",
+        "Key":  "INGAME_MENU_TEXT_BUTTON_TO_START_PC",
+        "English":  "PRESS ENTER TO START"
+    },
+    {
+        "Id":  "232",
+        "Key":  "INGAME_MENU_TEXT_BUTTON_TO_RETURN_PC",
+        "English":  "PRESS ENTER TO RETURN"
+    },
+    {
+        "Id":  "233",
+        "Key":  "INGAME_MENU_TEXT_BUTTON_TO_QUIT_PC",
+        "English":  "PRESS ENTER TO QUIT"
+    },
+    {
+        "Id":  "234",
+        "Key":  "INGAME_MENU_TEXT_BUTTON_TO_QUIT_XBOX",
+        "English":  "QUIT"
+    },
+    {
+        "Id":  "235",
+        "Key":  "INGAME_MENU_TEXT_BUTTON_TO_RETURN_XBOX",
+        "English":  "RETURN"
+    },
+    {
+        "Id":  "236",
+        "Key":  "INGAME_MENU_TEXT_NETWORK_NO_OTHER_PLAYERS_PS2",
+        "English":  "No other players in the game. check your network connection."
+    },
+    {
+        "Id":  "237",
+        "Key":  "INGAME_MENU_TEXT_NETWORK_HOST_DISCONNECTED_PS2",
+        "English":  "Connection to host lost. check your network connection."
+    },
+    {
+        "Id":  "238",
+        "Key":  "INGAME_MENU_TEXT_BUTTON_TO_RETURN_PS2",
+        "English":  "RETURN"
+    },
+    {
+        "Id":  "239",
+        "Key":  "INGAME_MENU_TEXT_BUTTON_TO_QUIT_PS2",
+        "English":  "QUIT"
+    },
+    {
+        "Id":  "240",
+        "Key":  "INGAME_MENU_TEXT_BUTTON_TO_START_PS2",
+        "English":  "START"
+    },
+    {
+        "Id":  "241",
+        "Key":  "INGAME_MENU_TEXT_NETWORK_WAITING_FOR_PLAYERS_TO_FINISH",
+        "English":  "WAITING FOR OTHER PLAYERS TO FINISH"
+    },
+    {
+        "Id":  "242",
+        "Key":  "INGAME_MENU_TEXT_NETWORK_WAITING_FOR_PLAYERS",
+        "English":  "WAITING FOR PLAYERS..."
+    },
+    {
+        "Id":  "243",
+        "Key":  "INGAME_MENU_TEXT_NETWORK_WAITING_FOR_HOST",
+        "English":  "WAITING FOR HOST..."
+    },
+    {
+        "Id":  "244",
+        "Key":  "INGAME_MENU_TEXT_NETWORK_HOST_DISCONNECTED",
+        "English":  "THE HOST DISCONNECTED."
+    },
+    {
+        "Id":  "245",
+        "Key":  "INGAME_MENU_TEXT_NETWORK_NO_OTHER_PLAYERS",
+        "English":  "NO OTHER PLAYERS IN THE GAME."
+    },
+    {
+        "Id":  "246",
+        "Key":  "INGAME_MENU_TEXT_NETWORK_UPLOADING_RESULTS",
+        "English":  "UPLOADING RACE RESULTS..."
+    },
+    {
+        "Id":  "247",
+        "Key":  "INGAME_MENU_TEXT_NETWORK_EXIT_CONFIRMATION",
+        "English":  "ARE YOU SURE YOU WANT TO EXIT THE SESSION?"
+    },
+    {
+        "Id":  "248",
+        "Key":  "INGAME_RESULTS",
+        "English":  "RESULTS"
+    },
+    {
+        "Id":  "249",
+        "Key":  "INGAME_STUNTINFO_TITLE_AWARDS",
+        "English":  "AWARDS"
+    },
+    {
+        "Id":  "250",
+        "Key":  "INGAME_STUNTINFO_CONTINUE",
+        "English":  "CONTINUE"
+    },
+    {
+        "Id":  "251",
+        "Key":  "INGAME_TITLE_INFO_DERBY",
+        "English":  "DESTRUCTION DERBY"
+    },
+    {
+        "Id":  "252",
+        "Key":  "INGAME_TEXT_INFO_DERBY",
+        "English":  "YOU CAN ONLY WIN THE DERBY BY DESTROYING ALL THE OTHER CARS. YOUR REWARD DEPENDS ON THE AMOUNT OF TIME YOU SPEND ON DESTROYING ALL THE OTHER CARS. THE LONGER IT TAKES, THE SMALLER THE REWARD. YOUR NITRO METER INDICATES THE DAMAGE YOUR CAR RECEIVES. YOU LOSE IF THE DAMAGE REACHES THE TOP OF THE METER."
+    },
+    {
+        "Id":  "253",
+        "Key":  "INGAME_TITLE_INFO_DAMAGE",
+        "English":  "DAMAGE"
+    },
+    {
+        "Id":  "254",
+        "Key":  "INGAME_STUNTINFO_TITLE_LONGJUMP",
+        "English":  "LONGJUMP"
+    },
+    {
+        "Id":  "255",
+        "Key":  "INGAME_STUNTINFO_TITLE_DARTS",
+        "English":  "DARTS"
+    },
+    {
+        "Id":  "256",
+        "Key":  "INGAME_STUNTINFO_TITLE_BOWLING",
+        "English":  "BOWLING"
+    },
+    {
+        "Id":  "257",
+        "Key":  "INGAME_STUNTINFO_TITLE_HIGHJUMP",
+        "English":  "HIGHJUMP"
+    },
+    {
+        "Id":  "258",
+        "Key":  "INGAME_STUNTINFO_TITLE_CLOWN",
+        "English":  "CLOWN"
+    },
+    {
+        "Id":  "259",
+        "Key":  "INGAME_STUNTINFO_TITLE_BULLSEYE",
+        "English":  "BULLSEYE"
+    },
+    {
+        "Id":  "260",
+        "Key":  "INGAME_TITLE_INFO_ANGLE",
+        "English":  "ANGLE"
+    },
+    {
+        "Id":  "262",
+        "Key":  "PROFILE_LOADING_XBOX_DAMAGED",
+        "English":  "SAVEGAME APPEARS TO BE DAMAGED AND CANNOT BE USED. PRESS A TO CONTINUE."
+    },
+    {
+        "Id":  "264",
+        "Key":  "INGAME_SCORE_UNIT_YARDS",
+        "English":  "YARDS"
+    },
+    {
+        "Id":  "266",
+        "Key":  "UPGRADE_CAT_ENGINE",
+        "English":  "ENGINE"
+    },
+    {
+        "Id":  "267",
+        "Key":  "UPGRADE_CAT_ENGINE_DESC",
+        "English":  "Engine upgrades improve power output, strength and engine responsiveness in race conditions."
+    },
+    {
+        "Id":  "268",
+        "Key":  "UPGRADE_CAT_GEARBOX",
+        "English":  "GEARBOX"
+    },
+    {
+        "Id":  "269",
+        "Key":  "UPGRADE_CAT_GEARBOX_DESC",
+        "English":  "A key element for delivering power efficiently. Reduces power loss and gives increased strength."
+    },
+    {
+        "Id":  "270",
+        "Key":  "UPGRADE_CAT_EXHAUST",
+        "English":  "EXHAUST"
+    },
+    {
+        "Id":  "271",
+        "Key":  "UPGRADE_CAT_EXHAUST_DESC",
+        "English":  "Improving exhaust flow is one of the best known ways for increasing engine power."
+    },
+    {
+        "Id":  "272",
+        "Key":  "UPGRADE_CAT_SUSPENSION",
+        "English":  "SUSPENSION"
+    },
+    {
+        "Id":  "273",
+        "Key":  "UPGRADE_CAT_SUSPENSION_DESC",
+        "English":  "Suspension is vital for keeping the car under control in the most extreme situations."
+    },
+    {
+        "Id":  "274",
+        "Key":  "UPGRADE_CAT_TIRESBRAKES",
+        "English":  "TIRES \u0026 BRAKES"
+    },
+    {
+        "Id":  "275",
+        "Key":  "UPGRADE_CAT_TIRESBRAKES_DESC",
+        "English":  "Power requires control. Better tires and brakes mean better handling and stopping power."
+    },
+    {
+        "Id":  "276",
+        "Key":  "UPGRADE_CAT_BODY",
+        "English":  "BODY"
+    },
+    {
+        "Id":  "277",
+        "Key":  "UPGRADE_CAT_BODY_DESC",
+        "English":  "Preparing the car body for racing reduces weight and increases strength."
+    },
+    {
+        "Id":  "278",
+        "Key":  "UPGRADE_PORTPOLISH",
+        "English":  "PORT AND POLISH"
+    },
+    {
+        "Id":  "279",
+        "Key":  "UPGRADE_PORTPOLISH_DESC",
+        "English":  "Optimizing the exhaust flow from the cylinder heads and reducing the friction it faces."
+    },
+    {
+        "Id":  "280",
+        "Key":  "UPGRADE_ENGINEBALANCING",
+        "English":  "PORT \u0026 POLISH / ENGINE BALANCING"
+    },
+    {
+        "Id":  "281",
+        "Key":  "UPGRADE_ENGINEBALANCING_DESC",
+        "English":  "A properly balanced engine runs smoothly and efficiently, so reducing power loss. "
+    },
+    {
+        "Id":  "282",
+        "Key":  "UPGRADE_CHIP",
+        "English":  "CHIP \u0026 DIS"
+    },
+    {
+        "Id":  "283",
+        "Key":  "UPGRADE_CHIP_DESC",
+        "English":  "A re-programmed engine control unit with digital injection control boosts both power and torque."
+    },
+    {
+        "Id":  "284",
+        "Key":  "UPGRADE_DIS",
+        "English":  "DIS"
+    },
+    {
+        "Id":  "285",
+        "Key":  "UPGRADE_DIS_DESC",
+        "English":  "Digital injection control boosts power and torque through highly controlled fuel combustion."
+    },
+    {
+        "Id":  "286",
+        "Key":  "UPGRADE_FUELSTOCK",
+        "English":  "MODIFIED FUEL KIT"
+    },
+    {
+        "Id":  "287",
+        "Key":  "UPGRADE_FUELSTOCK_DESC",
+        "English":  "Fuel kit delivers more fuel for the engine, increasing engine power and torque."
+    },
+    {
+        "Id":  "288",
+        "Key":  "UPGRADE_FUELRACING",
+        "English":  "RACING FUEL KIT"
+    },
+    {
+        "Id":  "289",
+        "Key":  "UPGRADE_FUELRACING_DESC",
+        "English":  "Race-prepped fuel kit, increases engine power and torque even further for racing."
+    },
+    {
+        "Id":  "290",
+        "Key":  "UPGRADE_FUELPRO",
+        "English":  "FUEL \u0026 FILTER KIT"
+    },
+    {
+        "Id":  "291",
+        "Key":  "UPGRADE_FUELPRO_DESC",
+        "English":  "Fuel \u0026 filter kit delivers more fuel and cleaner air for the engine, increasing engine power."
+    },
+    {
+        "Id":  "292",
+        "Key":  "UPGRADE_FILTERSTOCK",
+        "English":  "MODIFIED FILTER KIT"
+    },
+    {
+        "Id":  "293",
+        "Key":  "UPGRADE_FILTERSTOCK_DESC",
+        "English":  "Kit consisting of filters for air, fuel and oil help with power output and reduces wear."
+    },
+    {
+        "Id":  "294",
+        "Key":  "UPGRADE_FILTERRACING",
+        "English":  "RACING FILTER KIT"
+    },
+    {
+        "Id":  "295",
+        "Key":  "UPGRADE_FILTERRACING_DESC",
+        "English":  "Race filter kit helps the engine deliver more power through improved air and fuel flow."
+    },
+    {
+        "Id":  "296",
+        "Key":  "UPGRADE_FILTERPRO",
+        "English":  "PRO FILTER KIT"
+    },
+    {
+        "Id":  "297",
+        "Key":  "UPGRADE_FILTERPRO_DESC",
+        "English":  "Professional filter kit optimizes the air and fuel flow while surviving harshest conditions."
+    },
+    {
+        "Id":  "298",
+        "Key":  "UPGRADE_TUNINGSTOCK",
+        "English":  "MODIFIED TUNING KIT"
+    },
+    {
+        "Id":  "299",
+        "Key":  "UPGRADE_TUNINGSTOCK_DESC",
+        "English":  "Tuning kit improves overall engine performance."
+    },
+    {
+        "Id":  "300",
+        "Key":  "UPGRADE_TUNINGRACING",
+        "English":  "RACING TUNING KIT"
+    },
+    {
+        "Id":  "301",
+        "Key":  "UPGRADE_TUNINGRACING_DESC",
+        "English":  "Racing tuning kit is designed to give you that extra edge over your opponents."
+    },
+    {
+        "Id":  "302",
+        "Key":  "UPGRADE_TUNINGPRO",
+        "English":  "PRO TUNING KIT"
+    },
+    {
+        "Id":  "303",
+        "Key":  "UPGRADE_TUNINGPRO_DESC",
+        "English":  "Professional level tuning for your race engine optimizes engine power and torque."
+    },
+    {
+        "Id":  "304",
+        "Key":  "UPGRADE_TURBOSTOCK",
+        "English":  "MODIFIED TURBO"
+    },
+    {
+        "Id":  "305",
+        "Key":  "UPGRADE_TURBOSTOCK_DESC",
+        "English":  "Turbocharger to deliver more power from your engine."
+    },
+    {
+        "Id":  "306",
+        "Key":  "UPGRADE_TURBORACING",
+        "English":  "RACING TURBO"
+    },
+    {
+        "Id":  "307",
+        "Key":  "UPGRADE_TURBORACING_DESC",
+        "English":  "Race-class lightweight turbocharger designed to deliver significantly more power."
+    },
+    {
+        "Id":  "308",
+        "Key":  "UPGRADE_TURBOPRO",
+        "English":  "PRO TURBO"
+    },
+    {
+        "Id":  "309",
+        "Key":  "UPGRADE_TURBOPRO_DESC",
+        "English":  "Professional level turbocharger for the highest level of racing."
+    },
+    {
+        "Id":  "310",
+        "Key":  "UPGRADE_TURBOKITSTOCK",
+        "English":  "MODIFIED TURBO KIT"
+    },
+    {
+        "Id":  "311",
+        "Key":  "UPGRADE_TURBOKITSTOCK_DESC",
+        "English":  "Turbocharger to deliver more power from your engine."
+    },
+    {
+        "Id":  "312",
+        "Key":  "UPGRADE_TURBOKITRACING",
+        "English":  "RACING TURBO KIT"
+    },
+    {
+        "Id":  "313",
+        "Key":  "UPGRADE_TURBOKITRACING_DESC",
+        "English":  "Race-class lightweight turbocharger designed to deliver significantly more power."
+    },
+    {
+        "Id":  "314",
+        "Key":  "UPGRADE_TURBOKITPRO",
+        "English":  "PRO TURBO KIT"
+    },
+    {
+        "Id":  "315",
+        "Key":  "UPGRADE_TURBOKITPRO_DESC",
+        "English":  "Special professional level turbocharger for the highest level of racing."
+    },
+    {
+        "Id":  "316",
+        "Key":  "UPGRADE_NITRO1",
+        "English":  "NITRO KIT 1"
+    },
+    {
+        "Id":  "317",
+        "Key":  "UPGRADE_NITRO1_DESC",
+        "English":  "Nitrous oxide system upgrade gives increased boost."
+    },
+    {
+        "Id":  "318",
+        "Key":  "UPGRADE_NITRO2",
+        "English":  "NITRO KIT 2"
+    },
+    {
+        "Id":  "319",
+        "Key":  "UPGRADE_NITRO2_DESC",
+        "English":  "The nozzle upgrade increases boost."
+    },
+    {
+        "Id":  "320",
+        "Key":  "UPGRADE_NITRO3",
+        "English":  "NITRO KIT 3 "
+    },
+    {
+        "Id":  "321",
+        "Key":  "UPGRADE_NITRO3_DESC",
+        "English":  "Combined nozzle and pressure upgrade for nitrous oxide system increases boost."
+    },
+    {
+        "Id":  "322",
+        "Key":  "UPGRADE_GEARBOXSTOCK",
+        "English":  "MODIFIED GEARBOX"
+    },
+    {
+        "Id":  "323",
+        "Key":  "UPGRADE_GEARBOXSTOCK_DESC",
+        "English":  "Improved gear meshing reduces friction, improving power throughput and strength."
+    },
+    {
+        "Id":  "324",
+        "Key":  "UPGRADE_GEARBOXRACING",
+        "English":  "RACING GEARBOX"
+    },
+    {
+        "Id":  "325",
+        "Key":  "UPGRADE_GEARBOXRACING_DESC",
+        "English":  "Low friction lightweight gears improve power and strength."
+    },
+    {
+        "Id":  "326",
+        "Key":  "UPGRADE_GEARBOXPRO",
+        "English":  "PRO GEARBOX"
+    },
+    {
+        "Id":  "327",
+        "Key":  "UPGRADE_GEARBOXPRO_DESC",
+        "English":  "The choice of professional racers this gearbox is constructed from lightweight alloys."
+    },
+    {
+        "Id":  "328",
+        "Key":  "UPGRADE_CLUTCHSTOCK",
+        "English":  "MODIFIED CLUTCH"
+    },
+    {
+        "Id":  "329",
+        "Key":  "UPGRADE_CLUTCHSTOCK_DESC",
+        "English":  "Clutch disc upgrade, improved strength and slight RPM limit increase"
+    },
+    {
+        "Id":  "330",
+        "Key":  "UPGRADE_CLUTCHRACING",
+        "English":  "RACING CLUTCH"
+    },
+    {
+        "Id":  "331",
+        "Key":  "UPGRADE_CLUTCHRACING_DESC",
+        "English":  "Race-level clutch system introducing higher RPM\u0027s, strength and faster gear changes"
+    },
+    {
+        "Id":  "332",
+        "Key":  "UPGRADE_CLUTCHPRO",
+        "English":  "CLUTCH \u0026 FLYWHEEL"
+    },
+    {
+        "Id":  "333",
+        "Key":  "UPGRADE_CLUTCHPRO_DESC",
+        "English":  "Complete clutch \u0026 flywheel set allows sustained high RPM\u0027s and fast gear changes."
+    },
+    {
+        "Id":  "334",
+        "Key":  "UPGRADE_FLYWHEELSTOCK",
+        "English":  "MODIFIED FLYWHEEL"
+    },
+    {
+        "Id":  "335",
+        "Key":  "UPGRADE_FLYWHEELSTOCK_DESC",
+        "English":  "Lighter flywheel allows for better engine response and RPM"
+    },
+    {
+        "Id":  "336",
+        "Key":  "UPGRADE_FLYWHEELRACING",
+        "English":  "RACING FLYWHEEL"
+    },
+    {
+        "Id":  "337",
+        "Key":  "UPGRADE_FLYWHEELRACING_DESC",
+        "English":  "Race-level flywheel is designed for the high-rev requirements of a race engine"
+    },
+    {
+        "Id":  "338",
+        "Key":  "UPGRADE_FLYWHEELPRO",
+        "English":  "PRO FLYWHEEL"
+    },
+    {
+        "Id":  "339",
+        "Key":  "UPGRADE_FLYWHEELPRO_DESC",
+        "English":  "Flywheel designed to withstand the harshest race conditions and engine requirements"
+    },
+    {
+        "Id":  "340",
+        "Key":  "UPGRADE_EXHAUSTSTOCK",
+        "English":  "MODIFIED EXHAUST"
+    },
+    {
+        "Id":  "341",
+        "Key":  "UPGRADE_EXHAUSTSTOCK_DESC",
+        "English":  "Modified exhaust system for reduced backpressure and increased engine power."
+    },
+    {
+        "Id":  "342",
+        "Key":  "UPGRADE_EXHAUSTRACING",
+        "English":  "RACING EXHAUST"
+    },
+    {
+        "Id":  "343",
+        "Key":  "UPGRADE_EXHAUSTRACING_DESC",
+        "English":  "Racing exhaust designed for mid-level racing, introducing more power and torque."
+    },
+    {
+        "Id":  "344",
+        "Key":  "UPGRADE_EXHAUSTPRO",
+        "English":  "PRO EXHAUST"
+    },
+    {
+        "Id":  "345",
+        "Key":  "UPGRADE_EXHAUSTPRO_DESC",
+        "English":  "Lightweight professional level exhaust system designed for high-power race engines."
+    },
+    {
+        "Id":  "346",
+        "Key":  "UPGRADE_MANIFOLDSTOCK",
+        "English":  "MODIFIED MANIFOLD"
+    },
+    {
+        "Id":  "347",
+        "Key":  "UPGRADE_MANIFOLDSTOCK_DESC",
+        "English":  "Fit the exhaust manifold system to get maximum benefit from engine power upgrades."
+    },
+    {
+        "Id":  "348",
+        "Key":  "UPGRADE_MANIFOLDRACING",
+        "English":  "RACING MANIFOLD"
+    },
+    {
+        "Id":  "349",
+        "Key":  "UPGRADE_MANIFOLDRACING_DESC",
+        "English":  "Exhaust and intake manifolds for race use reduce backpressure and optimize the exhaust flow."
+    },
+    {
+        "Id":  "350",
+        "Key":  "UPGRADE_MANIFOLDPRO",
+        "English":  "PRO MANIFOLD"
+    },
+    {
+        "Id":  "351",
+        "Key":  "UPGRADE_MANIFOLDPRO_DESC",
+        "English":  "Lightweight racing manifolds provide minimal backpressure for pro-level contests."
+    },
+    {
+        "Id":  "352",
+        "Key":  "UPGRADE_SHOCKSSTOCK",
+        "English":  "MODIFIED SHOCKS"
+    },
+    {
+        "Id":  "353",
+        "Key":  "UPGRADE_SHOCKSSTOCK_DESC",
+        "English":  "The basic shock absorber upgrade improves car handling."
+    },
+    {
+        "Id":  "354",
+        "Key":  "UPGRADE_SHOCKSRACING",
+        "English":  "RACING SHOCKS"
+    },
+    {
+        "Id":  "355",
+        "Key":  "UPGRADE_SHOCKSRACING_DESC",
+        "English":  "Shock absorber set for designed for race use improves handling and stability."
+    },
+    {
+        "Id":  "356",
+        "Key":  "UPGRADE_SHOCKSPRO",
+        "English":  "PRO SHOCKS"
+    },
+    {
+        "Id":  "357",
+        "Key":  "UPGRADE_SHOCKSPRO_DESC",
+        "English":  "Shock absorber and spring set, specially balanced for high speed handling stability."
+    },
+    {
+        "Id":  "358",
+        "Key":  "UPGRADE_ARBSTOCK",
+        "English":  "MODIFIED ANTI ROLL BARS"
+    },
+    {
+        "Id":  "359",
+        "Key":  "UPGRADE_ARBSTOCK_DESC",
+        "English":  "Basic anti roll bar reduces body roll in cornering, adding stability and cornering speed."
+    },
+    {
+        "Id":  "360",
+        "Key":  "UPGRADE_ARBRACING",
+        "English":  "RACING ANTI ROLL BARS"
+    },
+    {
+        "Id":  "361",
+        "Key":  "UPGRADE_ARBRACING_DESC",
+        "English":  "Anti roll bar for general race use, stiffer roll damping for improved cornering ability."
+    },
+    {
+        "Id":  "362",
+        "Key":  "UPGRADE_ARBPRO",
+        "English":  "PRO ANTI ROLL BARS"
+    },
+    {
+        "Id":  "363",
+        "Key":  "UPGRADE_ARBPRO_DESC",
+        "English":  "Professional anti roll bar system provides maximum stiffness for the harshest driving."
+    },
+    {
+        "Id":  "364",
+        "Key":  "UPGRADE_TIRESSTOCK",
+        "English":  "MODIFIED TIRES"
+    },
+    {
+        "Id":  "365",
+        "Key":  "UPGRADE_TIRESSTOCK_DESC",
+        "English":  "Added strength and grip from an improved rubber compound."
+    },
+    {
+        "Id":  "366",
+        "Key":  "UPGRADE_TIRESRACING",
+        "English":  "RACING TIRES"
+    },
+    {
+        "Id":  "367",
+        "Key":  "UPGRADE_TIRESRACING_DESC",
+        "English":  "Race prepared tires give better grip for improved cornering speeds and braking."
+    },
+    {
+        "Id":  "368",
+        "Key":  "UPGRADE_TIRESPRO",
+        "English":  "PRO TIRES"
+    },
+    {
+        "Id":  "369",
+        "Key":  "UPGRADE_TIRESPRO_DESC",
+        "English":  "Professional racing tires with maximum strength and grip for high-speed cornering."
+    },
+    {
+        "Id":  "370",
+        "Key":  "UPGRADE_BRAKESSTOCK",
+        "English":  "MODIFIED BRAKES"
+    },
+    {
+        "Id":  "371",
+        "Key":  "UPGRADE_BRAKESSTOCK_DESC",
+        "English":  "Air-cooled brakes give better braking and added strength."
+    },
+    {
+        "Id":  "372",
+        "Key":  "UPGRADE_BRAKESRACING",
+        "English":  "RACING BRAKES"
+    },
+    {
+        "Id":  "373",
+        "Key":  "UPGRADE_BRAKESRACING_DESC",
+        "English":  "Race-level brakes for aggressive racing tactics! These allow you to brake later into corners."
+    },
+    {
+        "Id":  "374",
+        "Key":  "UPGRADE_BRAKESPRO",
+        "English":  "PRO BRAKES"
+    },
+    {
+        "Id":  "375",
+        "Key":  "UPGRADE_BRAKESPRO_DESC",
+        "English":  "Ceramic brakes for the toughest racing circuits provide maximum braking power and strength."
+    },
+    {
+        "Id":  "376",
+        "Key":  "UPGRADE_BODYSTOCK",
+        "English":  "MODIFIED BODY UPGRADE"
+    },
+    {
+        "Id":  "377",
+        "Key":  "UPGRADE_BODYSTOCK_DESC",
+        "English":  "Basic steel-tube body upgrade increases strength - but adds weight."
+    },
+    {
+        "Id":  "378",
+        "Key":  "UPGRADE_BODYRACING",
+        "English":  "RACING BODY UPGRADE"
+    },
+    {
+        "Id":  "379",
+        "Key":  "UPGRADE_BODYRACING_DESC",
+        "English":  "Body upgrade for race-level drivers constructed from a special steel alloy provides extra strength."
+    },
+    {
+        "Id":  "380",
+        "Key":  "UPGRADE_BODYPRO",
+        "English":  "PRO BODY UPGRADE"
+    },
+    {
+        "Id":  "381",
+        "Key":  "UPGRADE_BODYPRO_DESC",
+        "English":  "Lightweight, high strength body upgrade. Maximum strength but minimal extra weight."
+    },
+    {
+        "Id":  "382",
+        "Key":  "UPGRADE_CHASSISSTOCK",
+        "English":  "MODIFIED CHASSIS"
+    },
+    {
+        "Id":  "383",
+        "Key":  "UPGRADE_CHASSISSTOCK_DESC",
+        "English":  "Basic chassis upgrade provides stiffening and extra strength."
+    },
+    {
+        "Id":  "384",
+        "Key":  "UPGRADE_CHASSISRACING",
+        "English":  "RACING CHASSIS"
+    },
+    {
+        "Id":  "385",
+        "Key":  "UPGRADE_CHASSISRACING_DESC",
+        "English":  "Improved chassis upgrade, stiff and durable for all the abuse you meet in races."
+    },
+    {
+        "Id":  "386",
+        "Key":  "UPGRADE_CHASSISPRO",
+        "English":  "PRO CHASSIS"
+    },
+    {
+        "Id":  "387",
+        "Key":  "UPGRADE_CHASSISPRO_DESC",
+        "English":  "Professional level chassis upgrade using special metal alloys. Lightweight, yet very strong."
+    },
+    {
+        "Id":  "388",
+        "Key":  "UPGRADE_ROLLCAGESTOCK",
+        "English":  "MODIFIED ROLLCAGE"
+    },
+    {
+        "Id":  "389",
+        "Key":  "UPGRADE_ROLLCAGESTOCK_DESC",
+        "English":  "Stiffer rollcage for added driver protection"
+    },
+    {
+        "Id":  "390",
+        "Key":  "UPGRADE_ROLLCAGERACING",
+        "English":  "RACING ROLLCAGE"
+    },
+    {
+        "Id":  "391",
+        "Key":  "UPGRADE_ROLLCAGERACING_DESC",
+        "English":  "Officially approved for race use, this rollcage is designed for racing enthusiasts"
+    },
+    {
+        "Id":  "392",
+        "Key":  "UPGRADE_ROLLCAGEPRO",
+        "English":  "ROLLCAGE"
+    },
+    {
+        "Id":  "393",
+        "Key":  "UPGRADE_ROLLCAGEPRO_DESC",
+        "English":  "Race-bred anti roll bar system, maximum stiffness for the harshest driving. "
+    },
+    {
+        "Id":  "394",
+        "Key":  "UPGRADE_BODYLWSTOCK",
+        "English":  "BASIC WEIGHT REDUCTION"
+    },
+    {
+        "Id":  "395",
+        "Key":  "UPGRADE_BODYLWSTOCK_DESC",
+        "English":  "Basic weight reduction removes unnecessary weight from your car for improved handling and speed"
+    },
+    {
+        "Id":  "396",
+        "Key":  "UPGRADE_BODYLWRACING",
+        "English":  "RACING WEIGHT REDUCTION"
+    },
+    {
+        "Id":  "397",
+        "Key":  "UPGRADE_BODYLWRACING_DESC",
+        "English":  "Reducing weight to race-standards brings you an extra edge over the opponents"
+    },
+    {
+        "Id":  "398",
+        "Key":  "UPGRADE_BODYLWPRO",
+        "English":  "WEIGHT REDUCTION"
+    },
+    {
+        "Id":  "399",
+        "Key":  "UPGRADE_BODYLWPRO_DESC",
+        "English":  "Weight reduction by composite materials, this option is necessary for maximum overall performance."
+    },
+    {
+        "Id":  "436",
+        "Key":  "MENU_KEYBOARD_DONE",
+        "English":  "DONE"
+    },
+    {
+        "Id":  "437",
+        "Key":  "MENU_KEYBOARD_DELETE",
+        "English":  "DELETE"
+    },
+    {
+        "Id":  "438",
+        "Key":  "MENU_KEYBOARD_ACCENTS",
+        "English":  "ACCENTS"
+    },
+    {
+        "Id":  "439",
+        "Key":  "MENU_KEYBOARD_ALPHABET",
+        "English":  "ALPHABET"
+    },
+    {
+        "Id":  "440",
+        "Key":  "TITLE_MAINMENU",
+        "English":  "MAIN MENU"
+    },
+    {
+        "Id":  "441",
+        "Key":  "TITLE_SINGLEPLAYER",
+        "English":  "SINGLE PLAYER"
+    },
+    {
+        "Id":  "442",
+        "Key":  "TITLE_CAREER",
+        "English":  "CAREER"
+    },
+    {
+        "Id":  "443",
+        "Key":  "TITLE_SELECTEVENT",
+        "English":  "SELECT EVENT TYPE"
+    },
+    {
+        "Id":  "444",
+        "Key":  "TITLE_RACETYPE",
+        "English":  "SELECT RACE TYPE"
+    },
+    {
+        "Id":  "445",
+        "Key":  "TITLE_SELECTRACE",
+        "English":  "SELECT RACE"
+    },
+    {
+        "Id":  "446",
+        "Key":  "TITLE_CARSHOP",
+        "English":  "SELECT CAR SHOP"
+    },
+    {
+        "Id":  "447",
+        "Key":  "TITLE_GARAGE",
+        "English":  "GARAGE"
+    },
+    {
+        "Id":  "448",
+        "Key":  "TITLE_GARAGE_TOTALPRICE",
+        "English":  "TOTAL PRICE"
+    },
+    {
+        "Id":  "449",
+        "Key":  "TITLE_GARAGE_UPGRADES",
+        "English":  "UPGRADES"
+    },
+    {
+        "Id":  "450",
+        "Key":  "TITLE_GARAGE_CAR",
+        "English":  "CAR"
+    },
+    {
+        "Id":  "451",
+        "Key":  "TITLE_GARAGE_CARSTAT_CLASS",
+        "English":  "CLASS"
+    },
+    {
+        "Id":  "452",
+        "Key":  "TITLE_GARAGE_CARSTAT_DRIVE",
+        "English":  "DRIVE"
+    },
+    {
+        "Id":  "453",
+        "Key":  "TITLE_GARAGE_CARSTAT_BRAKES",
+        "English":  "BRAKES"
+    },
+    {
+        "Id":  "454",
+        "Key":  "TITLE_GARAGE_CARSTAT_ACCELERATION",
+        "English":  "ACCELERATION"
+    },
+    {
+        "Id":  "455",
+        "Key":  "TITLE_GARAGE_CARSTAT_TOPSPEED",
+        "English":  "TOP SPEED"
+    },
+    {
+        "Id":  "456",
+        "Key":  "TITLE_GARAGE_CARSTAT_STEERING",
+        "English":  "HANDLING"
+    },
+    {
+        "Id":  "457",
+        "Key":  "TITLE_GARAGE_CARSTAT_DURABILITY",
+        "English":  "STRENGTH"
+    },
+    {
+        "Id":  "458",
+        "Key":  "TITLE_GARAGE_CARSTAT_NITRO",
+        "English":  "NITRO"
+    },
+    {
+        "Id":  "459",
+        "Key":  "TITLE_GARAGE_CARSTAT_PRICE",
+        "English":  "PRICE"
+    },
+    {
+        "Id":  "460",
+        "Key":  "TITLE_GARAGE_STATS_DISTANCE",
+        "English":  "DISTANCE TRAVELED"
+    },
+    {
+        "Id":  "461",
+        "Key":  "TITLE_GARAGE_STATS_MONEYSPENT",
+        "English":  "MONEY SPENT ON UPGRADES"
+    },
+    {
+        "Id":  "462",
+        "Key":  "TITLE_GARAGE_STATS_AMOUNTOFCRASHBONUS",
+        "English":  "AMOUNT OF CRASH BONUSES COLLECTED"
+    },
+    {
+        "Id":  "463",
+        "Key":  "TITLE_GARAGE_STATS_TIMESCARUSED",
+        "English":  "TIMES USED IN RACE"
+    },
+    {
+        "Id":  "464",
+        "Key":  "TITLE_UPGRADESHOP",
+        "English":  "UPGRADE SHOP"
+    },
+    {
+        "Id":  "465",
+        "Key":  "TITLE_RACERESULTS",
+        "English":  "RACE SUMMARY"
+    },
+    {
+        "Id":  "466",
+        "Key":  "TITLE_TOPDRIVERS",
+        "English":  "TOP DRIVERS"
+    },
+    {
+        "Id":  "467",
+        "Key":  "TITLE_AICOMMENT",
+        "English":  "DRIVER COMMENTARY"
+    },
+    {
+        "Id":  "468",
+        "Key":  "TITLE_PARTYMODE",
+        "English":  "PARTY MODE"
+    },
+    {
+        "Id":  "469",
+        "Key":  "TITLE_PLAYERNAME",
+        "English":  "PLAYER NAME"
+    },
+    {
+        "Id":  "470",
+        "Key":  "TITLE_STUNTCARSELECTION",
+        "English":  "SELECT STUNT CAR"
+    },
+    {
+        "Id":  "471",
+        "Key":  "TITLE_SELECTSTUNT",
+        "English":  "SELECT STUNT"
+    },
+    {
+        "Id":  "472",
+        "Key":  "TITLE_OPTIONS",
+        "English":  "OPTIONS"
+    },
+    {
+        "Id":  "473",
+        "Key":  "TITLE_SELECTPROFILE",
+        "English":  "SELECT PROFILE"
+    },
+    {
+        "Id":  "474",
+        "Key":  "TITLE_EXTRAS",
+        "English":  "EXTRAS"
+    },
+    {
+        "Id":  "475",
+        "Key":  "TITLE_HIGHSCORES",
+        "English":  "HIGHSCORES"
+    },
+    {
+        "Id":  "476",
+        "Key":  "TITLE_MULTIPLAYER",
+        "English":  "MULTIPLAYER"
+    },
+    {
+        "Id":  "477",
+        "Key":  "TITLE_LANGUAGE",
+        "English":  "SELECT LANGUAGE"
+    },
+    {
+        "Id":  "478",
+        "Key":  "TITLE_TUTORIALS",
+        "English":  "TUTORIALS"
+    },
+    {
+        "Id":  "479",
+        "Key":  "TITLE_AIPROFILES",
+        "English":  "DRIVER PROFILES"
+    },
+    {
+        "Id":  "480",
+        "Key":  "TITLE_CARS",
+        "English":  "CARS"
+    },
+    {
+        "Id":  "481",
+        "Key":  "TITLE_CONCEPTART",
+        "English":  "CONCEPT ART"
+    },
+    {
+        "Id":  "482",
+        "Key":  "TITLE_VIDEOS",
+        "English":  "VIDEOS"
+    },
+    {
+        "Id":  "483",
+        "Key":  "TITLE_LIVE_LOGIN",
+        "English":  "SIGN IN"
+    },
+    {
+        "Id":  "484",
+        "Key":  "TITLE_LIVE_MAIN",
+        "English":  "XBOX LIVE MAIN"
+    },
+    {
+        "Id":  "485",
+        "Key":  "TITLE_LIVE_OPTIMATCH",
+        "English":  "OPTIMATCH"
+    },
+    {
+        "Id":  "486",
+        "Key":  "TITLE_LIVE_CREATEMATCH",
+        "English":  "CREATE MATCH"
+    },
+    {
+        "Id":  "487",
+        "Key":  "TITLE_LIVE_LOBBY",
+        "English":  "LOBBY"
+    },
+    {
+        "Id":  "488",
+        "Key":  "TITLE_LIVE_PLAYERDETAILS",
+        "English":  "PLAYER DETAILS"
+    },
+    {
+        "Id":  "489",
+        "Key":  "TITLE_MULTIPLAYER_PLAYERPROFILE",
+        "English":  "PLAYER PROFILE"
+    },
+    {
+        "Id":  "490",
+        "Key":  "TITLE_LIVE_UPGRADE",
+        "English":  "CHANGE UPGRADES"
+    },
+    {
+        "Id":  "491",
+        "Key":  "TITLE_LIVE_SESSIONDETAILS",
+        "English":  "SESSION DETAILS"
+    },
+    {
+        "Id":  "492",
+        "Key":  "TITLE_MULTIPLAYER_VIEWTOURNAMENT",
+        "English":  "EVENT QUEUE"
+    },
+    {
+        "Id":  "493",
+        "Key":  "TITLE_MULTIPLAYER_VIEWRANKING",
+        "English":  "SESSION RANKING"
+    },
+    {
+        "Id":  "494",
+        "Key":  "TITLE_LIVE_GAMEOPTIONS",
+        "English":  "GAME OPTIONS"
+    },
+    {
+        "Id":  "495",
+        "Key":  "TITLE_LIVE_BUILD_EDITRACE",
+        "English":  "EDIT RACE"
+    },
+    {
+        "Id":  "496",
+        "Key":  "TITLE_LIVE_BUILD",
+        "English":  "BUILD EVENT"
+    },
+    {
+        "Id":  "497",
+        "Key":  "TITLE_LIVE_PRESETS",
+        "English":  "SELECT PRESETS"
+    },
+    {
+        "Id":  "498",
+        "Key":  "TITLE_LIVE_EDITQUEUE",
+        "English":  "EDIT QUEUE"
+    },
+    {
+        "Id":  "499",
+        "Key":  "TITLE_LIVE_OPTIONS",
+        "English":  "XBOX LIVE OPTIONS"
+    },
+    {
+        "Id":  "500",
+        "Key":  "TITLE_LIVE_LEADERBOARDS",
+        "English":  "LEADERBOARDS"
+    },
+    {
+        "Id":  "501",
+        "Key":  "TITLE_TOPDRIVERS_BESTWRECKER",
+        "English":  "BEST WRECKER"
+    },
+    {
+        "Id":  "502",
+        "Key":  "TITLE_TOPDRIVERS_BLASTMASTER",
+        "English":  "BLAST MASTER"
+    },
+    {
+        "Id":  "503",
+        "Key":  "TITLE_TOPDRIVERS_FASTESTLAP",
+        "English":  "FASTEST LAP"
+    },
+    {
+        "Id":  "504",
+        "Key":  "TITLE_TOPDRIVERS_DAREDEVIL",
+        "English":  "BULLDOZER"
+    },
+    {
+        "Id":  "505",
+        "Key":  "TITLE_NAME",
+        "English":  "NAME"
+    },
+    {
+        "Id":  "506",
+        "Key":  "TITLE_CAR",
+        "English":  "CAR"
+    },
+    {
+        "Id":  "507",
+        "Key":  "TITLE_FRAGS",
+        "English":  "FRAGS"
+    },
+    {
+        "Id":  "508",
+        "Key":  "TITLE_POINTS",
+        "English":  "POINTS"
+    },
+    {
+        "Id":  "509",
+        "Key":  "TITLE_DISTANCE",
+        "English":  "DISTANCE"
+    },
+    {
+        "Id":  "510",
+        "Key":  "TITLE_LAP_TIME",
+        "English":  "LAP TIME"
+    },
+    {
+        "Id":  "511",
+        "Key":  "TITLE_TIME",
+        "English":  "TIME"
+    },
+    {
+        "Id":  "512",
+        "Key":  "TITLE_SCORE",
+        "English":  "SCORE"
+    },
+    {
+        "Id":  "513",
+        "Key":  "TITLE_RANK",
+        "English":  "RANK"
+    },
+    {
+        "Id":  "514",
+        "Key":  "TITLE_UPGRADES",
+        "English":  "UPGRADES"
+    },
+    {
+        "Id":  "515",
+        "Key":  "TITLE_RESULTS",
+        "English":  "RESULTS"
+    },
+    {
+        "Id":  "516",
+        "Key":  "TITLE_GAME",
+        "English":  "GAME"
+    },
+    {
+        "Id":  "517",
+        "Key":  "TITLE_STATUS",
+        "English":  "STATUS"
+    },
+    {
+        "Id":  "518",
+        "Key":  "HEADER_LIVE_LEADERBOARDS_OVERALL",
+        "English":  "OVERALL RANKINGS"
+    },
+    {
+        "Id":  "519",
+        "Key":  "HEADER_LIVE_LEADERBOARDS_RACES",
+        "English":  "RACES"
+    },
+    {
+        "Id":  "520",
+        "Key":  "HEADER_LIVE_LEADERBOARDS_STUNTS",
+        "English":  "STUNTS"
+    },
+    {
+        "Id":  "521",
+        "Key":  "HEADER_LIVE_LEADERBOARDS_DERBIES",
+        "English":  "DERBIES"
+    },
+    {
+        "Id":  "522",
+        "Key":  "HEADER_LIVE_LEADERBOARDS_MIXED",
+        "English":  "MIXED"
+    },
+    {
+        "Id":  "523",
+        "Key":  "HEADER_LIVE_LOGIN_SELECTGAMERTAG",
+        "English":  "SELECT GAMERTAG"
+    },
+    {
+        "Id":  "524",
+        "Key":  "HEADER_LIVE_LOGIN_INPUTPASSWORD",
+        "English":  "INPUT PASS CODE FOR"
+    },
+    {
+        "Id":  "525",
+        "Key":  "HEADER_LIVE_BUILD_EVENTS",
+        "English":  "EVENTS"
+    },
+    {
+        "Id":  "526",
+        "Key":  "HEADER_LIVE_BUILD_PRESETS",
+        "English":  "PRESETS"
+    },
+    {
+        "Id":  "527",
+        "Key":  "HEADER_LIVE_BUILD_EDITQUEUE",
+        "English":  "EDIT EVENTS"
+    },
+    {
+        "Id":  "528",
+        "Key":  "HEADER_MULTIPLAYER_LOBBY_VIEWRANKING",
+        "English":  "SESSION RANKING"
+    },
+    {
+        "Id":  "529",
+        "Key":  "HEADER_LIVE_FRIENDS",
+        "English":  "FRIENDS"
+    },
+    {
+        "Id":  "530",
+        "Key":  "HEADER_LIVE_PLAYERS",
+        "English":  "PLAYERS"
+    },
+    {
+        "Id":  "531",
+        "Key":  "HEADER_LIVE_VOICEMESSAGETO",
+        "English":  "VOICE MESSAGE TO"
+    },
+    {
+        "Id":  "532",
+        "Key":  "INGAME_SCORE_LAP_TITLE2",
+        "English":  "Lap"
+    },
+    {
+        "Id":  "533",
+        "Key":  "INGAME_SCORE_UNIT_POINTS",
+        "English":  "POINTS"
+    },
+    {
+        "Id":  "534",
+        "Key":  "INGAME_SCORE_UNIT_KPH",
+        "English":  "KM/H"
+    },
+    {
+        "Id":  "535",
+        "Key":  "INGAME_SCORE_UNIT_MPH",
+        "English":  "MPH"
+    },
+    {
+        "Id":  "536",
+        "Key":  "INGAME_RACERESULTS_STUNTMODE_TITLE",
+        "English":  "FINAL SCORES"
+    },
+    {
+        "Id":  "537",
+        "Key":  "INGAME_RACERESULTS_STUNTMODE_HIGHSCORE_TITLE",
+        "English":  "NEW HIGHSCORE!"
+    },
+    {
+        "Id":  "538",
+        "Key":  "INGAME_MENU_ITEM_CONTINUE_REPLAY",
+        "English":  "CONTINUE REPLAY"
+    },
+    {
+        "Id":  "539",
+        "Key":  "INGAME_MENU_TITLE_RETRY_EVENT",
+        "English":  "RETRY EVENT"
+    },
+    {
+        "Id":  "540",
+        "Key":  "ICON_MULTIPLAYER_CONTINUE",
+        "English":  "CONTINUE"
+    },
+    {
+        "Id":  "541",
+        "Key":  "HEADER_MULTIPLAYER_RACERANKING",
+        "English":  "RACE RANKING"
+    },
+    {
+        "Id":  "542",
+        "Key":  "HEADER_MULTIPLAYER_STUNTRANKING",
+        "English":  "STUNT RANKING"
+    },
+    {
+        "Id":  "543",
+        "Key":  "HEADER_MULTIPLAYER_DERBYRANKING",
+        "English":  "DERBY RANKING"
+    },
+    {
+        "Id":  "544",
+        "Key":  "HEADER_MULTIPLAYER_MIXEDRANKING",
+        "English":  "MIXED RANKING"
+    },
+    {
+        "Id":  "545",
+        "Key":  "INGAME_MENU_ITEM_VIEW_REPLAY",
+        "English":  "VIEW REPLAY"
+    },
+    {
+        "Id":  "547",
+        "Key":  "INGAME_MENU_TITLE_ROUND_START",
+        "English":  "ROUND"
+    },
+    {
+        "Id":  "548",
+        "Key":  "INGAME_UI_PREVCAR",
+        "English":  "PREVIOUS CAR"
+    },
+    {
+        "Id":  "549",
+        "Key":  "INGAME_UI_NEXTCAR",
+        "English":  "NEXT CAR"
+    },
+    {
+        "Id":  "550",
+        "Key":  "INGAME_UI_TRACKCAM",
+        "English":  "NEXT CAM"
+    },
+    {
+        "Id":  "551",
+        "Key":  "INGAME_UI_RACECAM",
+        "English":  "RACE CAM"
+    },
+    {
+        "Id":  "552",
+        "Key":  "INGAME_UI_VIEWTABLE",
+        "English":  "VIEW TABLE"
+    },
+    {
+        "Id":  "553",
+        "Key":  "INGAME_UI_VIEWRACE",
+        "English":  "VIEW RACE"
+    },
+    {
+        "Id":  "554",
+        "Key":  "UI_CARINFO",
+        "English":  "CAR INFO"
+    },
+    {
+        "Id":  "555",
+        "Key":  "UI_PROFILE",
+        "English":  "PROFILE"
+    },
+    {
+        "Id":  "556",
+        "Key":  "UI_BACK",
+        "English":  "BACK"
+    },
+    {
+        "Id":  "557",
+        "Key":  "UI_SELECT",
+        "English":  "SELECT"
+    },
+    {
+        "Id":  "558",
+        "Key":  "UI_OK",
+        "English":  "OK"
+    },
+    {
+        "Id":  "559",
+        "Key":  "UI_YES",
+        "English":  "YES"
+    },
+    {
+        "Id":  "560",
+        "Key":  "UI_NO",
+        "English":  "NO"
+    },
+    {
+        "Id":  "670",
+        "Key":  "ICON_MAIN_SINGLEPLAYER",
+        "English":  "SINGLE PLAYER"
+    },
+    {
+        "Id":  "671",
+        "Key":  "ICON_MAIN_PARTYMODE",
+        "English":  "PARTY MODE"
+    },
+    {
+        "Id":  "672",
+        "Key":  "ICON_MAIN_INSTANTACTION",
+        "English":  "INSTANT ACTION"
+    },
+    {
+        "Id":  "673",
+        "Key":  "ICON_MAIN_HIGHSCORE",
+        "English":  "HIGHSCORES"
+    },
+    {
+        "Id":  "674",
+        "Key":  "ICON_MAIN_OPTIONS",
+        "English":  "OPTIONS"
+    },
+    {
+        "Id":  "675",
+        "Key":  "ICON_MAIN_CHANGEPROFILE",
+        "English":  "CHANGE PROFILE"
+    },
+    {
+        "Id":  "676",
+        "Key":  "ICON_MAIN_EXTRAS",
+        "English":  "EXTRAS"
+    },
+    {
+        "Id":  "677",
+        "Key":  "ICON_MAIN_MULTIPLAYER",
+        "English":  "MULTIPLAYER"
+    },
+    {
+        "Id":  "678",
+        "Key":  "ICON_MAIN_QUITGAME",
+        "English":  "QUIT GAME"
+    },
+    {
+        "Id":  "679",
+        "Key":  "ICON_CAREER",
+        "English":  "CAREER"
+    },
+    {
+        "Id":  "680",
+        "Key":  "ICON_SINGLERACE",
+        "English":  "SINGLE RACE"
+    },
+    {
+        "Id":  "681",
+        "Key":  "ICON_CAREER_GORACE",
+        "English":  "GO RACE"
+    },
+    {
+        "Id":  "682",
+        "Key":  "ICON_CAREER_GARAGE",
+        "English":  "GARAGE"
+    },
+    {
+        "Id":  "683",
+        "Key":  "ICON_CAREER_GARAGE_GETIN",
+        "English":  "GET IN"
+    },
+    {
+        "Id":  "684",
+        "Key":  "ICON_CAREER_GARAGE_CARSTATS",
+        "English":  "CAR STATS"
+    },
+    {
+        "Id":  "685",
+        "Key":  "ICON_CAREER_GARAGE_SELLCAR",
+        "English":  "SELL CAR"
+    },
+    {
+        "Id":  "686",
+        "Key":  "ICON_CAREER_STATISTICS",
+        "English":  "STATISTICS"
+    },
+    {
+        "Id":  "687",
+        "Key":  "ICON_CAREER_CARSHOP",
+        "English":  "CAR SHOP"
+    },
+    {
+        "Id":  "688",
+        "Key":  "ICON_CAREER_UPGRADESHOP",
+        "English":  "UPGRADE SHOP"
+    },
+    {
+        "Id":  "689",
+        "Key":  "ICON_CAREER_RESIGNCUP",
+        "English":  "RESIGN CUP"
+    },
+    {
+        "Id":  "690",
+        "Key":  "ICON_CAREER_DERBY",
+        "English":  "DERBY CHAMPIONSHIP"
+    },
+    {
+        "Id":  "691",
+        "Key":  "ICON_CAREER_RACING",
+        "English":  "RACE CHAMPIONSHIP"
+    },
+    {
+        "Id":  "692",
+        "Key":  "ICON_CAREER_STREET",
+        "English":  "STREET CHAMPIONSHIP"
+    },
+    {
+        "Id":  "693",
+        "Key":  "ICON_CAREER_FINALS",
+        "English":  "FINALS"
+    },
+    {
+        "Id":  "694",
+        "Key":  "ICON_PARTY_ADDPLAYER",
+        "English":  "ADD PLAYER"
+    },
+    {
+        "Id":  "695",
+        "Key":  "ICON_PARTY_REMOVEPLAYER",
+        "English":  "REMOVE PLAYER"
+    },
+    {
+        "Id":  "696",
+        "Key":  "ICON_OPTIONS_GAMEOPTIONS",
+        "English":  "GAME OPTIONS"
+    },
+    {
+        "Id":  "697",
+        "Key":  "ICON_OPTIONS_SOUNDOPTIONS",
+        "English":  "SOUND OPTIONS"
+    },
+    {
+        "Id":  "698",
+        "Key":  "ICON_OPTIONS_CONTROLLEROPTIONS",
+        "English":  "CONTROLLER OPTIONS"
+    },
+    {
+        "Id":  "699",
+        "Key":  "ICON_OPTIONS_CONFIGURECONTROLS",
+        "English":  "CONFIGURE CONTROLS"
+    },
+    {
+        "Id":  "700",
+        "Key":  "ICON_PROFILE_CREATENEWPROFILE",
+        "English":  "CREATE NEW PROFILE"
+    },
+    {
+        "Id":  "701",
+        "Key":  "ICON_PROFILE_MALE",
+        "English":  "MALE"
+    },
+    {
+        "Id":  "702",
+        "Key":  "ICON_PROFILE_FEMALE",
+        "English":  "FEMALE"
+    },
+    {
+        "Id":  "703",
+        "Key":  "ICON_PROFILE_NORMAL",
+        "English":  "NORMAL"
+    },
+    {
+        "Id":  "704",
+        "Key":  "ICON_PROFILE_HARDCORE",
+        "English":  "HARDCORE"
+    },
+    {
+        "Id":  "705",
+        "Key":  "ICON_EXTRAS_TUTORIALS",
+        "English":  "TUTORIALS"
+    },
+    {
+        "Id":  "706",
+        "Key":  "ICON_EXTRAS_AIPROFILES",
+        "English":  "AI PROFILES"
+    },
+    {
+        "Id":  "707",
+        "Key":  "ICON_EXTRAS_CARS",
+        "English":  "CARS"
+    },
+    {
+        "Id":  "708",
+        "Key":  "ICON_EXTRAS_CONCEPTART",
+        "English":  "CONCEPT ART"
+    },
+    {
+        "Id":  "709",
+        "Key":  "ICON_EXTRAS_VIDEOS",
+        "English":  "VIDEOS"
+    },
+    {
+        "Id":  "710",
+        "Key":  "ICON_MULTIPLAYER_XBOXLIVE",
+        "English":  "XBOX LIVE"
+    },
+    {
+        "Id":  "711",
+        "Key":  "INGAME_WARNING_WRONG_WAY",
+        "English":  "WRONG WAY"
+    },
+    {
+        "Id":  "712",
+        "Key":  "INGAME_WARNING_RESET_WITH_BUTTON",
+        "English":  "RESET"
+    },
+    {
+        "Id":  "713",
+        "Key":  "INGAME_WARNING_OUT_OF_TRACK",
+        "English":  "OUT OF TRACK"
+    },
+    {
+        "Id":  "714",
+        "Key":  "INGAME_WARNING_CURRENT_PROGRESS",
+        "English":  "YOU WILL LOSE YOUR CURRENT RACE PROGRESS!"
+    },
+    {
+        "Id":  "715",
+        "Key":  "INGAME_SCORE_TOTALTIME_TITLE",
+        "English":  "TOTAL TIME"
+    },
+    {
+        "Id":  "716",
+        "Key":  "INGAME_SCORE_LAPTIME_TITLE",
+        "English":  "LAP TIME"
+    },
+    {
+        "Id":  "717",
+        "Key":  "INGAME_SCORE_BESTTIME_TITLE",
+        "English":  "BEST TIME"
+    },
+    {
+        "Id":  "718",
+        "Key":  "INGAME_SCORE_POSITION_TITLE",
+        "English":  "POSITION"
+    },
+    {
+        "Id":  "719",
+        "Key":  "INGAME_SCORE_FAILED_TITLE",
+        "English":  "FAILED!"
+    },
+    {
+        "Id":  "720",
+        "Key":  "INGAME_SCORE_LAP_TITLE",
+        "English":  "LAP"
+    },
+    {
+        "Id":  "721",
+        "Key":  "INGAME_SCORE_UNIT_METERS",
+        "English":  "METERS"
+    },
+    {
+        "Id":  "722",
+        "Key":  "ICON_MULTIPLAYER_SPLITSCREEN",
+        "English":  "SPLITSCREEN"
+    },
+    {
+        "Id":  "723",
+        "Key":  "ICON_MULTIPLAYER_SYSTEMLINK",
+        "English":  "SYSTEM LINK"
+    },
+    {
+        "Id":  "724",
+        "Key":  "ICON_MULTIPLAYER_LAN",
+        "English":  "LAN"
+    },
+    {
+        "Id":  "725",
+        "Key":  "ICON_MULTIPLAYER_PS2ONLINE",
+        "English":  "ONLINE"
+    },
+    {
+        "Id":  "726",
+        "Key":  "ICON_LIVE_QUICKMATCH",
+        "English":  "QUICK MATCH"
+    },
+    {
+        "Id":  "727",
+        "Key":  "ICON_LIVE_OPTIMATCH",
+        "English":  "OPTIMATCH"
+    },
+    {
+        "Id":  "728",
+        "Key":  "ICON_LIVE_CREATEMATCH",
+        "English":  "CREATE MATCH"
+    },
+    {
+        "Id":  "729",
+        "Key":  "ICON_LIVE_OPTIONS",
+        "English":  "OPTIONS"
+    },
+    {
+        "Id":  "730",
+        "Key":  "ICON_LIVE_FRIENDS",
+        "English":  "FRIENDS LIST"
+    },
+    {
+        "Id":  "731",
+        "Key":  "ICON_LIVE_PLAYERS",
+        "English":  "PLAYER LIST"
+    },
+    {
+        "Id":  "732",
+        "Key":  "ICON_LIVE_SCOREBOARDS",
+        "English":  "SCOREBOARDS"
+    },
+    {
+        "Id":  "733",
+        "Key":  "ICON_LIVE_LOGOUT",
+        "English":  "SIGN OUT"
+    },
+    {
+        "Id":  "734",
+        "Key":  "ICON_LIVE_HEADSET",
+        "English":  "Xbox Communicator"
+    },
+    {
+        "Id":  "735",
+        "Key":  "ICON_LIVE_TV",
+        "English":  "TV Speakers"
+    },
+    {
+        "Id":  "736",
+        "Key":  "ICON_LIVE_APPEARONLINE",
+        "English":  "APPEAR ONLINE"
+    },
+    {
+        "Id":  "737",
+        "Key":  "ICON_LIVE_APPEAROFFLINE",
+        "English":  "APPEAR OFFLINE"
+    },
+    {
+        "Id":  "738",
+        "Key":  "ICON_MULTIPLAYER_CHANGECAR",
+        "English":  "CHANGE CAR"
+    },
+    {
+        "Id":  "739",
+        "Key":  "ICON_MULTIPLAYER_CHANGEUPGRADE",
+        "English":  "CHANGE UPGRADE"
+    },
+    {
+        "Id":  "740",
+        "Key":  "ICON_MULTIPLAYER_PLAYERDETAILS",
+        "English":  "PLAYER DETAILS"
+    },
+    {
+        "Id":  "741",
+        "Key":  "ICON_MULTIPLAYER_SESSIONDETAILS",
+        "English":  "SESSION DETAILS"
+    },
+    {
+        "Id":  "742",
+        "Key":  "ICON_MULTIPLAYER_VIEWQUEUE",
+        "English":  "VIEW EVENT QUEUE"
+    },
+    {
+        "Id":  "743",
+        "Key":  "ICON_MULTIPLAYER_VIEWRANKING",
+        "English":  "VIEW SESSION RANKING"
+    },
+    {
+        "Id":  "744",
+        "Key":  "ICON_MULTIPLAYER_READY",
+        "English":  "READY"
+    },
+    {
+        "Id":  "745",
+        "Key":  "ICON_MULTIPLAYER_UNREADY",
+        "English":  "UNREADY"
+    },
+    {
+        "Id":  "746",
+        "Key":  "ICON_MULTIPLAYER_UPGRADE_0",
+        "English":  "0"
+    },
+    {
+        "Id":  "747",
+        "Key":  "ICON_MULTIPLAYER_UPGRADE_50",
+        "English":  "50"
+    },
+    {
+        "Id":  "748",
+        "Key":  "ICON_MULTIPLAYER_UPGRADE_100",
+        "English":  "100"
+    },
+    {
+        "Id":  "749",
+        "Key":  "ICON_MULTIPLAYER_KICK",
+        "English":  "KICK PLAYER"
+    },
+    {
+        "Id":  "750",
+        "Key":  "ICON_LIVE_BUILD_PRESETS",
+        "English":  "PRESETS"
+    },
+    {
+        "Id":  "751",
+        "Key":  "ICON_LIVE_BUILD_ADDTRACK",
+        "English":  "ADD TRACKS"
+    },
+    {
+        "Id":  "752",
+        "Key":  "ICON_LIVE_BUILD_EDITTRACK",
+        "English":  "EDIT QUEUE"
+    },
+    {
+        "Id":  "753",
+        "Key":  "ICON_LIVE_BUILD_RACES",
+        "English":  "RACES"
+    },
+    {
+        "Id":  "754",
+        "Key":  "ICON_LIVE_BUILD_STUNTS",
+        "English":  "STUNTS"
+    },
+    {
+        "Id":  "755",
+        "Key":  "ICON_LIVE_BUILD_DERBIES",
+        "English":  "DERBIES"
+    },
+    {
+        "Id":  "756",
+        "Key":  "ICON_LIVE_BUILD_REGULARRACE",
+        "English":  "REGULAR RACES"
+    },
+    {
+        "Id":  "757",
+        "Key":  "ICON_LIVE_BUILD_PONGRACE",
+        "English":  "PONG RACES"
+    },
+    {
+        "Id":  "758",
+        "Key":  "ICON_LIVE_BUILD_WRECKINGDERBY",
+        "English":  "WRECKING DERBY"
+    },
+    {
+        "Id":  "759",
+        "Key":  "ICON_LIVE_BUILD_SURVIVORDERBY",
+        "English":  "SURVIVOR DERBY"
+    },
+    {
+        "Id":  "760",
+        "Key":  "ICON_LIVE_BUILD_FRAGDERBY",
+        "English":  "FRAG DERBY"
+    },
+    {
+        "Id":  "761",
+        "Key":  "ICON_LIVE_BUILD_TAG",
+        "English":  "TAG"
+    },
+    {
+        "Id":  "762",
+        "Key":  "ICON_LIVE_PLAYER_CANCELFRIENDREQUEST",
+        "English":  "CANCEL FRIEND REQUEST"
+    },
+    {
+        "Id":  "763",
+        "Key":  "ICON_LIVE_PLAYER_JOINFRIEND",
+        "English":  "JOIN FRIEND\u0027S GAME"
+    },
+    {
+        "Id":  "764",
+        "Key":  "ICON_LIVE_PLAYER_REMOVEFRIEND",
+        "English":  "REMOVE FRIEND"
+    },
+    {
+        "Id":  "765",
+        "Key":  "ICON_LIVE_PLAYER_SENDGAMEINVITEVOICE",
+        "English":  "GAME INVITE WITH VOICE MESSAGE"
+    },
+    {
+        "Id":  "766",
+        "Key":  "ICON_LIVE_PLAYER_ACCEPTGAMEINVITE",
+        "English":  "ACCEPT GAME INVITE"
+    },
+    {
+        "Id":  "767",
+        "Key":  "ICON_LIVE_PLAYER_DECLINEGAMEINVITE",
+        "English":  "DECLINE GAME INVITE"
+    },
+    {
+        "Id":  "768",
+        "Key":  "ICON_LIVE_PLAYER_DECLINEFRIENDREQUEST",
+        "English":  "DECLINE FRIEND REQUEST"
+    },
+    {
+        "Id":  "769",
+        "Key":  "ICON_LIVE_PLAYER_BLOCKFRIENDREQUEST",
+        "English":  "BLOCK FRIEND REQUEST"
+    },
+    {
+        "Id":  "770",
+        "Key":  "ICON_LIVE_PLAYER_SENDGAMEINVITE",
+        "English":  "SEND GAME INVITE"
+    },
+    {
+        "Id":  "771",
+        "Key":  "ICON_MULTIPLAYER_PLAYER_MUTE",
+        "English":  "MUTE"
+    },
+    {
+        "Id":  "772",
+        "Key":  "ICON_MULTIPLAYER_PLAYER_UNMUTE",
+        "English":  "UNMUTE"
+    },
+    {
+        "Id":  "773",
+        "Key":  "ICON_LIVE_PLAYER_PROFILE",
+        "English":  "PLAYER PROFILE"
+    },
+    {
+        "Id":  "774",
+        "Key":  "ICON_LIVE_PLAYER_SENDFEEDBACK",
+        "English":  "SEND FEEDBACK"
+    },
+    {
+        "Id":  "775",
+        "Key":  "ICON_LIVE_VOICEMESSAGE_PLAY",
+        "English":  "PLAY"
+    },
+    {
+        "Id":  "776",
+        "Key":  "ICON_LIVE_VOICEMESSAGE_STOP",
+        "English":  "STOP"
+    },
+    {
+        "Id":  "777",
+        "Key":  "ICON_LIVE_VOICEMESSAGE_RECORD",
+        "English":  "RECORD"
+    },
+    {
+        "Id":  "778",
+        "Key":  "ICON_LIVE_VOICEMESSAGE_SEND",
+        "English":  "SEND"
+    },
+    {
+        "Id":  "903",
+        "Key":  "INGAME_STUNT_STONESKIPPING_PERFECT",
+        "English":  "PERFECT"
+    },
+    {
+        "Id":  "904",
+        "Key":  "INGAME_STUNT_STONESKIPPING_GREAT",
+        "English":  "GREAT"
+    },
+    {
+        "Id":  "905",
+        "Key":  "INGAME_STUNT_STONESKIPPING_GOOD",
+        "English":  "GOOD"
+    },
+    {
+        "Id":  "906",
+        "Key":  "INGAME_STUNT_STONESKIPPING_POOR",
+        "English":  "POOR"
+    },
+    {
+        "Id":  "907",
+        "Key":  "INGAME_STUNT_STONESKIPPING_SUNK",
+        "English":  "SUNK!"
+    },
+    {
+        "Id":  "908",
+        "Key":  "INGAME_CRASHBONUS_CRASHFLYBY",
+        "English":  "CRASH FLY-BY"
+    },
+    {
+        "Id":  "909",
+        "Key":  "INGAME_CRASHBONUS_SUPERFLIP",
+        "English":  "SUPER FLIP"
+    },
+    {
+        "Id":  "910",
+        "Key":  "INGAME_CRASHBONUS_WHAMMO",
+        "English":  "SLAM"
+    },
+    {
+        "Id":  "911",
+        "Key":  "INGAME_CRASHBONUS_POWERHIT",
+        "English":  "POWER HIT"
+    },
+    {
+        "Id":  "912",
+        "Key":  "INGAME_CRASHBONUS_BLASTOUT",
+        "English":  "BLAST OUT!"
+    },
+    {
+        "Id":  "913",
+        "Key":  "INGAME_CRASHBONUS_RAGDOLLED",
+        "English":  "CRASH OUT!"
+    },
+    {
+        "Id":  "914",
+        "Key":  "INGAME_CRASHBONUS_WRECKED",
+        "English":  "WRECKED!"
+    },
+    {
+        "Id":  "1088",
+        "Key":  "TITLE_CAREVOLUTION",
+        "English":  "CAR EVOLUTION"
+    },
+    {
+        "Id":  "1089",
+        "Key":  "ICON_GAMESPY_QUICKRACE",
+        "English":  "QUICK RACE"
+    },
+    {
+        "Id":  "1090",
+        "Key":  "ICON_GAMESPY_OPTIMATCH",
+        "English":  "OPTIMATCH"
+    },
+    {
+        "Id":  "1091",
+        "Key":  "ICON_GAMESPY_CREATEGAME",
+        "English":  "CREATE GAME"
+    },
+    {
+        "Id":  "1092",
+        "Key":  "ICON_GAMESPY_OPTIONS",
+        "English":  "OPTIONS"
+    },
+    {
+        "Id":  "1093",
+        "Key":  "ICON_GAMESPY_BUDDYS",
+        "English":  "BUDDYS LIST"
+    },
+    {
+        "Id":  "1094",
+        "Key":  "ICON_GAMESPY_PLAYERS",
+        "English":  "PLAYER LIST"
+    },
+    {
+        "Id":  "1095",
+        "Key":  "ICON_GAMESPY_SCOREBOARDS",
+        "English":  "SCOREBOARDS"
+    },
+    {
+        "Id":  "1096",
+        "Key":  "ICON_GAMESPY_OPTIONS_HEADSET",
+        "English":  "HEADSET"
+    },
+    {
+        "Id":  "1097",
+        "Key":  "ICON_GAMESPY_OPTIONS_TV",
+        "English":  "TV SPEAKERS"
+    },
+    {
+        "Id":  "1098",
+        "Key":  "ICON_GAMESPY_OPTIONS_APPEARONLINE",
+        "English":  "APPEAR ONLINE"
+    },
+    {
+        "Id":  "1099",
+        "Key":  "ICON_GAMESPY_OPTIONS_APPEAROFFLINE",
+        "English":  "APPEAR OFFLINE"
+    },
+    {
+        "Id":  "1100",
+        "Key":  "ICON_GAMESPY_LOBBY_CHANGECAR",
+        "English":  "CHANGE CAR"
+    },
+    {
+        "Id":  "1101",
+        "Key":  "ICON_GAMESPY_LOBBY_CHANGEUPGRADE",
+        "English":  "CHANGE UPGRADE"
+    },
+    {
+        "Id":  "1102",
+        "Key":  "ICON_GAMESPY_LOBBY_PLAYERDETAILS",
+        "English":  "PLAYER DETAILS"
+    },
+    {
+        "Id":  "1103",
+        "Key":  "ICON_GAMESPY_LOBBY_SESSIONDETALS",
+        "English":  "SESSION DETAILS"
+    },
+    {
+        "Id":  "1104",
+        "Key":  "ICON_GAMESPY_LOBBY_VIEWQUEUE",
+        "English":  "VIEW EVENT QUEUE"
+    },
+    {
+        "Id":  "1105",
+        "Key":  "ICON_GAMESPY_LOBBY_VIEWRANKING",
+        "English":  "VIEW SESSION RANKING"
+    },
+    {
+        "Id":  "1106",
+        "Key":  "ICON_GAMESPY_LOBBY_READY",
+        "English":  "READY"
+    },
+    {
+        "Id":  "1107",
+        "Key":  "ICON_GAMESPY_LOBBY_UNREADY",
+        "English":  "UNREADY"
+    },
+    {
+        "Id":  "1108",
+        "Key":  "ICON_GAMESPY_LOBBY_UPGRADE_0",
+        "English":  "0"
+    },
+    {
+        "Id":  "1109",
+        "Key":  "ICON_GAMESPY_LOBBY_UPGRADE_50",
+        "English":  "50"
+    },
+    {
+        "Id":  "1110",
+        "Key":  "ICON_GAMESPY_LOBBY_UPGRADE_100",
+        "English":  "100"
+    },
+    {
+        "Id":  "1111",
+        "Key":  "ICON_GAMESPY_LOBBY_KICK",
+        "English":  "KICK PLAYER"
+    },
+    {
+        "Id":  "1112",
+        "Key":  "ICON_GAMESPY_BUILD_PRESETS",
+        "English":  "PRESETS"
+    },
+    {
+        "Id":  "1113",
+        "Key":  "ICON_GAMESPY_BUILD_ADDTRACK",
+        "English":  "ADD TRACKS"
+    },
+    {
+        "Id":  "1114",
+        "Key":  "ICON_GAMESPY_BUILD_EDITTRACK",
+        "English":  "EDIT QUEUE"
+    },
+    {
+        "Id":  "1115",
+        "Key":  "ICON_GAMESPY_BUILD_RACES",
+        "English":  "RACES"
+    },
+    {
+        "Id":  "1116",
+        "Key":  "ICON_GAMESPY_BUILD_STUNTS",
+        "English":  "STUNTS"
+    },
+    {
+        "Id":  "1117",
+        "Key":  "ICON_GAMESPY_BUILD_DERBIES",
+        "English":  "DERBIES"
+    },
+    {
+        "Id":  "1118",
+        "Key":  "ICON_GAMESPY_BUILD_REGULARRACE",
+        "English":  "REGULAR RACES"
+    },
+    {
+        "Id":  "1119",
+        "Key":  "ICON_GAMESPY_BUILD_PONGRACE",
+        "English":  "PONG RACES"
+    },
+    {
+        "Id":  "1120",
+        "Key":  "ICON_GAMESPY_BUILD_WRECKINGDERBY",
+        "English":  "WRECKING DERBY"
+    },
+    {
+        "Id":  "1121",
+        "Key":  "ICON_GAMESPY_BUILD_SURVIVORDERBY",
+        "English":  "SURVIVOR DERBY"
+    },
+    {
+        "Id":  "1122",
+        "Key":  "ICON_GAMESPY_BUILD_FRAGDERBY",
+        "English":  "FRAG DERBY"
+    },
+    {
+        "Id":  "1123",
+        "Key":  "ICON_GAMESPY_BUILD_TAG",
+        "English":  "TAG"
+    },
+    {
+        "Id":  "1124",
+        "Key":  "ICON_GAMESPY_PLAYER_CANCELBUDDYREQUEST",
+        "English":  "CANCEL BUDDY REQUEST"
+    },
+    {
+        "Id":  "1125",
+        "Key":  "ICON_GAMESPY_PLAYER_JOINBUDDY",
+        "English":  "JOIN BUDDY\u0027S GAME"
+    },
+    {
+        "Id":  "1126",
+        "Key":  "ICON_GAMESPY_PLAYER_REMOVEBUDDY",
+        "English":  "REMOVE BUDDY"
+    },
+    {
+        "Id":  "1127",
+        "Key":  "ICON_GAMESPY_PLAYER_SENDGAMEINVITEVOICE",
+        "English":  "GAME INVITE WITH VOICE MESSAGE"
+    },
+    {
+        "Id":  "1128",
+        "Key":  "ICON_GAMESPY_PLAYER_ACCEPTGAMEINVITE",
+        "English":  "ACCEPT GAME INVITE"
+    },
+    {
+        "Id":  "1129",
+        "Key":  "ICON_GAMESPY_PLAYER_DECLINEGAMEINVITE",
+        "English":  "DECLINE GAME INVITE"
+    },
+    {
+        "Id":  "1130",
+        "Key":  "ICON_GAMESPY_PLAYER_DECLINEBUDDYREQUEST",
+        "English":  "DECLINE BUDDY REQUEST"
+    },
+    {
+        "Id":  "1131",
+        "Key":  "ICON_GAMESPY_PLAYER_BLOCKBUDDYREQUEST",
+        "English":  "BLOCK BUDDY REQUEST"
+    },
+    {
+        "Id":  "1132",
+        "Key":  "ICON_GAMESPY_PLAYER_SENDGAMEINVITE",
+        "English":  "SEND GAME INVITE"
+    },
+    {
+        "Id":  "1133",
+        "Key":  "ICON_GAMESPY_PLAYER_MUTE",
+        "English":  "MUTE"
+    },
+    {
+        "Id":  "1134",
+        "Key":  "ICON_GAMESPY_PLAYER_UNMUTE",
+        "English":  "UNMUTE"
+    },
+    {
+        "Id":  "1135",
+        "Key":  "ICON_GAMESPY_PLAYER_PROFILE",
+        "English":  "PLAYER PROFILE"
+    },
+    {
+        "Id":  "1136",
+        "Key":  "ICON_GAMESPY_PLAYER_SENDFEEDBACK",
+        "English":  "SEND FEEDBACK"
+    },
+    {
+        "Id":  "1137",
+        "Key":  "ICON_GAMESPY_VOICEMESSAGE_PLAY",
+        "English":  "PLAY"
+    },
+    {
+        "Id":  "1138",
+        "Key":  "ICON_GAMESPY_VOICEMESSAGE_STOP",
+        "English":  "STOP"
+    },
+    {
+        "Id":  "1139",
+        "Key":  "ICON_GAMESPY_VOICEMESSAGE_RECORD",
+        "English":  "RECORD"
+    },
+    {
+        "Id":  "1140",
+        "Key":  "ICON_GAMESPY_VOICEMESSAGE_SEND",
+        "English":  "SEND"
+    },
+    {
+        "Id":  "1141",
+        "Key":  "ICON_GAMESPY_SELECTACCOUNT",
+        "English":  "SELECT ACCOUNT"
+    },
+    {
+        "Id":  "1142",
+        "Key":  "ICON_GAMESPY_CREATENEWACCOUNT",
+        "English":  "CREATE NEW ACCOUNT"
+    },
+    {
+        "Id":  "1143",
+        "Key":  "ICON_GAMESPY_LOGIN_SELECTPROFILE",
+        "English":  "SELECT PROFILE"
+    },
+    {
+        "Id":  "1144",
+        "Key":  "ICON_GAMESPY_LOGIN_ACCOUNTOPTIONS",
+        "English":  "ACCOUNT OPTIONS"
+    },
+    {
+        "Id":  "1145",
+        "Key":  "ICON_GAMESPY_LOGIN_CREATENEWPROFILE",
+        "English":  "CREATE NEW PROFILE"
+    },
+    {
+        "Id":  "1146",
+        "Key":  "ICON_GAMESPY_CONNECTIONTYPE_ISDN",
+        "English":  "ISDN"
+    },
+    {
+        "Id":  "1147",
+        "Key":  "ICON_GAMESPY_CONNECTIONTYPE_MODEM",
+        "English":  "MODEM"
+    },
+    {
+        "Id":  "1148",
+        "Key":  "ICON_GAMESPY_CONNECTIONTYPE_CABLE",
+        "English":  "CABLE"
+    },
+    {
+        "Id":  "1149",
+        "Key":  "ICON_GAMESPY_CONNECTIONTYPE_DSL",
+        "English":  "DSL"
+    },
+    {
+        "Id":  "1150",
+        "Key":  "ICON_GAMESPY_CONNECTIONTYPE_T1",
+        "English":  "T1"
+    },
+    {
+        "Id":  "1151",
+        "Key":  "ICON_GAMESPY_CONNECTIONTYPE_T3LAN",
+        "English":  "T3 / LAN"
+    },
+    {
+        "Id":  "1238",
+        "Key":  "TITLE_GAMESPY_FINDGAMES",
+        "English":  "FIND GAMES"
+    },
+    {
+        "Id":  "1239",
+        "Key":  "TITLE_GAMESPY_PS2ONLINELOGIN",
+        "English":  "ONLINE LOGIN"
+    },
+    {
+        "Id":  "1240",
+        "Key":  "TITLE_GAMESPY_ENTEREMAIL",
+        "English":  "ENTER E-MAIL"
+    },
+    {
+        "Id":  "1241",
+        "Key":  "TITLE_GAMESPY_SELECTACCOUNT",
+        "English":  "SELECT ACCOUNT"
+    },
+    {
+        "Id":  "1242",
+        "Key":  "TITLE_GAMESPY_ENTERPASSWORD",
+        "English":  "ENTER PASSWORD"
+    },
+    {
+        "Id":  "1243",
+        "Key":  "TITLE_GAMESPY_SELECTPROFILE",
+        "English":  "SELECT PROFILE"
+    },
+    {
+        "Id":  "1244",
+        "Key":  "TITLE_GAMESPY_CHANGEOPTIONS",
+        "English":  "CHANGE OPTIONS"
+    },
+    {
+        "Id":  "1245",
+        "Key":  "HEADER_GAMESPY_LOGIN_SELECTGAMERTAG",
+        "English":  "SELECT LOGIN"
+    },
+    {
+        "Id":  "1246",
+        "Key":  "HEADER_GAMESPY_BUILD_EDITQUEUE",
+        "English":  "EDIT EVENTS"
+    },
+    {
+        "Id":  "1247",
+        "Key":  "HEADER_GAMESPY_FRIENDS",
+        "English":  "BUDDIES"
+    },
+    {
+        "Id":  "1248",
+        "Key":  "HEADER_GAMESPY_INPUTEMAIL",
+        "English":  "ENTER YOUR E-MAIL ADDRESS"
+    },
+    {
+        "Id":  "1249",
+        "Key":  "HEADER_GAMESPY_ACCOUNT_NEWACCOUNT",
+        "English":  "NEW GAMESPY ID ACCOUNT"
+    },
+    {
+        "Id":  "1250",
+        "Key":  "HEADER_GAMESPY_ACCOUNT_HI",
+        "English":  "HI \u003caccount name\u003e"
+    },
+    {
+        "Id":  "1251",
+        "Key":  "HEADER_GAMESPY_ACCOUNT_PROFILES",
+        "English":  "PROFILES"
+    },
+    {
+        "Id":  "1252",
+        "Key":  "HEADER_GAMESPY_LOGIN_ENTERPROFILE",
+        "English":  "ENTER PROFILE NAME"
+    },
+    {
+        "Id":  "1253",
+        "Key":  "UI_DELETEPROFILE",
+        "English":  "DELETE"
+    },
+    {
+        "Id":  "1254",
+        "Key":  "UI_VIBRATION",
+        "English":  "VIBRATION"
+    },
+    {
+        "Id":  "1255",
+        "Key":  "TITLE_PROFILE_MONEY",
+        "English":  "MONEY"
+    },
+    {
+        "Id":  "1256",
+        "Key":  "TITLE_PROFILE_CURRENTCAR",
+        "English":  "CURRENT CAR"
+    },
+    {
+        "Id":  "1257",
+        "Key":  "TITLE_PROFILE_CURRENTCLASS",
+        "English":  "CURRENT CLASS"
+    },
+    {
+        "Id":  "1258",
+        "Key":  "TITLE_PROFILE_CUPSPASSED",
+        "English":  "CUPS PASSED"
+    },
+    {
+        "Id":  "1259",
+        "Key":  "TITLE_PROFILE_CARSUNLOCKED",
+        "English":  "CARS UNLOCKED"
+    },
+    {
+        "Id":  "1260",
+        "Key":  "TITLE_PROFILE_GAMEPROGRESS",
+        "English":  "GAME PROGRESS"
+    },
+    {
+        "Id":  "1261",
+        "Key":  "ICON_SPLITSCREEN_PRESETS",
+        "English":  "PRESETS"
+    },
+    {
+        "Id":  "1262",
+        "Key":  "ICON_SPLITSCREEN_ADD",
+        "English":  "ADD TRACKS"
+    },
+    {
+        "Id":  "1263",
+        "Key":  "ICON_SPLITSCREEN_EDIT",
+        "English":  "EDIT QUEUE"
+    },
+    {
+        "Id":  "1264",
+        "Key":  "ICON_SPLITSCREEN_CONTINUE",
+        "English":  "CONTINUE"
+    },
+    {
+        "Id":  "1265",
+        "Key":  "ICON_PARTY_PRESETS",
+        "English":  "PRESETS"
+    },
+    {
+        "Id":  "1266",
+        "Key":  "ICON_PARTY_ADDSTUNT",
+        "English":  "ADD STUNTS"
+    },
+    {
+        "Id":  "1267",
+        "Key":  "ICON_PARTY_EDITSTUNT",
+        "English":  "EDIT QUEUE"
+    },
+    {
+        "Id":  "1268",
+        "Key":  "ICON_PARTY_CONTINUE",
+        "English":  "CONTINUE"
+    },
+    {
+        "Id":  "1269",
+        "Key":  "ICON_PARTY_GORACE",
+        "English":  "GO RACE"
+    },
+    {
+        "Id":  "1270",
+        "Key":  "ICON_SPLITSCREEN_ADDPLAYER",
+        "English":  "ADD PLAYER"
+    },
+    {
+        "Id":  "1271",
+        "Key":  "ICON_SPLITSCREEN_REMOVEPLAYER",
+        "English":  "REMOVE PLAYER"
+    },
+    {
+        "Id":  "1272",
+        "Key":  "ICON_SPLITSCREEN_GORACE",
+        "English":  "GO RACE"
+    },
+    {
+        "Id":  "1273",
+        "Key":  "TITLE_GAMESPY_LOGIN",
+        "English":  "LOGIN"
+    },
+    {
+        "Id":  "1274",
+        "Key":  "TITLE_GAMESPY_MAIN",
+        "English":  "GAMESPY MAIN"
+    },
+    {
+        "Id":  "1275",
+        "Key":  "TITLE_GAMESPY_OPTIMATCH",
+        "English":  "FIND GAMES"
+    },
+    {
+        "Id":  "1276",
+        "Key":  "TITLE_GAMESPY_CREATEGAME",
+        "English":  "CREATE GAME"
+    },
+    {
+        "Id":  "1277",
+        "Key":  "TITLE_GAMESPY_LOBBY",
+        "English":  "LOBBY"
+    },
+    {
+        "Id":  "1278",
+        "Key":  "TITLE_GAMESPY_PLAYERDETAILS",
+        "English":  "PLAYER DETAILS"
+    },
+    {
+        "Id":  "1279",
+        "Key":  "TITLE_GAMESPY_PLAYERPROFILE",
+        "English":  "PLAYER PROFILE"
+    },
+    {
+        "Id":  "1280",
+        "Key":  "TITLE_GAMESPY_UPGRADES",
+        "English":  "CHANGE UPGRADES"
+    },
+    {
+        "Id":  "1281",
+        "Key":  "TITLE_GAMESPY_SESSIONDETAILS",
+        "English":  "SESSION DETAILS"
+    },
+    {
+        "Id":  "1282",
+        "Key":  "TITLE_GAMESPY_VIEWTOURNAMENT",
+        "English":  "TOURNAMENT QUEUE"
+    },
+    {
+        "Id":  "1283",
+        "Key":  "TITLE_GAMESPY_VIEWRANKING",
+        "English":  "SESSION RANKING"
+    },
+    {
+        "Id":  "1284",
+        "Key":  "TITLE_GAMESPY_GAMEOPTIONS",
+        "English":  "GAME OPTIONS"
+    },
+    {
+        "Id":  "1285",
+        "Key":  "TITLE_GAMESPY_BUILD_EDITRACE",
+        "English":  "EDIT RACE"
+    },
+    {
+        "Id":  "1286",
+        "Key":  "TITLE_GAMESPY_BUILD",
+        "English":  "BUILD EVENT"
+    },
+    {
+        "Id":  "1287",
+        "Key":  "TITLE_GAMESPY_PRESETS",
+        "English":  "SELECT PRESETS"
+    },
+    {
+        "Id":  "1288",
+        "Key":  "TITLE_GAMESPY_EDITQUEUE",
+        "English":  "EDIT QUEUE"
+    },
+    {
+        "Id":  "1289",
+        "Key":  "TITLE_GAMESPY_ONLINEOPTIONS",
+        "English":  "ONLINE OPTIONS"
+    },
+    {
+        "Id":  "1290",
+        "Key":  "TITLE_GAMESPY_LEADERBOARDS",
+        "English":  "HIGHSCORES"
+    },
+    {
+        "Id":  "1291",
+        "Key":  "HEADER_GAMESPY_LEADERBOARDS_OVERALL",
+        "English":  "OVERALL RANKINGS"
+    },
+    {
+        "Id":  "1292",
+        "Key":  "HEADER_GAMESPY_LEADERBOARDS_RACES",
+        "English":  "RACES"
+    },
+    {
+        "Id":  "1293",
+        "Key":  "HEADER_GAMESPY_LEADERBOARDS_STUNTS",
+        "English":  "STUNTS"
+    },
+    {
+        "Id":  "1294",
+        "Key":  "HEADER_GAMESPY_LEADERBOARDS_DERBIES",
+        "English":  "DERBIES"
+    },
+    {
+        "Id":  "1295",
+        "Key":  "HEADER_GAMESPY_LEADERBOARDS_MIXED",
+        "English":  "MIXED"
+    },
+    {
+        "Id":  "1296",
+        "Key":  "HEADER_GAMESPY_LOGIN_SELECTLOGIN",
+        "English":  "SELECT LOGIN"
+    },
+    {
+        "Id":  "1297",
+        "Key":  "HEADER_GAMESPY_LOGIN_INPUTPASSWORD",
+        "English":  "INPUT PASSWORD FOR"
+    },
+    {
+        "Id":  "1298",
+        "Key":  "HEADER_GAMESPY_BUILD_EVENTS",
+        "English":  "EVENTS"
+    },
+    {
+        "Id":  "1299",
+        "Key":  "HEADER_GAMESPY_BUILD_PRESETS",
+        "English":  "PRESETS"
+    },
+    {
+        "Id":  "1300",
+        "Key":  "HEADER_GAMESPY_LOBBY_VIEWRANKING",
+        "English":  "SESSION RANKING"
+    },
+    {
+        "Id":  "1301",
+        "Key":  "HEADER_GAMESPY_BUDDIES",
+        "English":  "BUDDIES"
+    },
+    {
+        "Id":  "1302",
+        "Key":  "HEADER_GAMESPY_PLAYERS",
+        "English":  "PLAYERS"
+    },
+    {
+        "Id":  "1303",
+        "Key":  "HEADER_GAMESPY_VOICEMESSAGETO",
+        "English":  "VOICE MESSAGE TO"
+    },
+    {
+        "Id":  "1317",
+        "Key":  "OPTIONS_METERS",
+        "English":  "METERS"
+    },
+    {
+        "Id":  "1318",
+        "Key":  "OPTIONS_HUD",
+        "English":  "HUD"
+    },
+    {
+        "Id":  "1319",
+        "Key":  "OPTIONS_BONUSES",
+        "English":  "SHOW BONUSES"
+    },
+    {
+        "Id":  "1320",
+        "Key":  "OPTIONS_INTRODUCTIONS",
+        "English":  "SHOW INTRODUCTIONS"
+    },
+    {
+        "Id":  "1321",
+        "Key":  "OPTIONS_METERS_KPH",
+        "English":  "KMH"
+    },
+    {
+        "Id":  "1322",
+        "Key":  "OPTIONS_METERS_MPH",
+        "English":  "MPH"
+    },
+    {
+        "Id":  "1323",
+        "Key":  "OPTIONS_ON",
+        "English":  "ON"
+    },
+    {
+        "Id":  "1324",
+        "Key":  "OPTIONS_OFF",
+        "English":  "OFF"
+    },
+    {
+        "Id":  "1325",
+        "Key":  "OPTIONS_HUD_ALL",
+        "English":  "ALL"
+    },
+    {
+        "Id":  "1326",
+        "Key":  "OPTIONS_HUD_SPEED",
+        "English":  "SPEEDOMETER"
+    },
+    {
+        "Id":  "1327",
+        "Key":  "OPTIONS_HUD_STATS",
+        "English":  "STATS"
+    },
+    {
+        "Id":  "1328",
+        "Key":  "OPTIONS_HUD_NONE",
+        "English":  "NONE"
+    },
+    {
+        "Id":  "1329",
+        "Key":  "OPTIONS_SFXVOLUME",
+        "English":  "SFX VOLUME"
+    },
+    {
+        "Id":  "1330",
+        "Key":  "OPTIONS_MUSICVOLUME",
+        "English":  "MUSIC VOLUME"
+    },
+    {
+        "Id":  "1331",
+        "Key":  "OPTIONS_MASTERVOLUME",
+        "English":  "MASTER VOLUME"
+    },
+    {
+        "Id":  "1332",
+        "Key":  "OPTIONS_CHANNELS",
+        "English":  "CHANNELS"
+    },
+    {
+        "Id":  "1333",
+        "Key":  "OPTIONS_CHANNELS_STEREO",
+        "English":  "STEREO"
+    },
+    {
+        "Id":  "1334",
+        "Key":  "OPTIONS_CHANNELS_MONO",
+        "English":  "MONO"
+    },
+    {
+        "Id":  "1335",
+        "Key":  "OPTIONS_CHANNELS_SURROUND",
+        "English":  "Dolby® Pro Logic II"
+    },
+    {
+        "Id":  "1336",
+        "Key":  "ICON_OPTIONS_LAYOUT_1",
+        "English":  "PRESET 1"
+    },
+    {
+        "Id":  "1337",
+        "Key":  "ICON_OPTIONS_LAYOUT_2",
+        "English":  "PRESET 2"
+    },
+    {
+        "Id":  "1338",
+        "Key":  "ICON_OPTIONS_LAYOUT_3",
+        "English":  "PRESET 3"
+    },
+    {
+        "Id":  "1339",
+        "Key":  "ICON_OPTIONS_LAYOUT_4",
+        "English":  "PRESET 4"
+    },
+    {
+        "Id":  "1340",
+        "Key":  "OPTIONS_ACCEPT",
+        "English":  "ACCEPT"
+    },
+    {
+        "Id":  "1368",
+        "Key":  "UI_FINDRANKED",
+        "English":  "FIND RANKED GAMES"
+    },
+    {
+        "Id":  "1369",
+        "Key":  "UI_CONTINUE",
+        "English":  "CONTINUE"
+    },
+    {
+        "Id":  "1371",
+        "Key":  "UI_TRACKINFO",
+        "English":  "TRACK INFO"
+    },
+    {
+        "Id":  "1372",
+        "Key":  "UI_CREATEGAME",
+        "English":  "CREATE GAME"
+    },
+    {
+        "Id":  "1373",
+        "Key":  "UI_SEND",
+        "English":  "SEND"
+    },
+    {
+        "Id":  "1374",
+        "Key":  "UI_DELETE",
+        "English":  "DELETE"
+    },
+    {
+        "Id":  "1375",
+        "Key":  "UI_REFRESH",
+        "English":  "REFRESH"
+    },
+    {
+        "Id":  "1376",
+        "Key":  "UI_FINDGAMES",
+        "English":  "FIND GAMES"
+    },
+    {
+        "Id":  "1377",
+        "Key":  "UI_EVENTHELP",
+        "English":  "EVENT HELP"
+    },
+    {
+        "Id":  "1378",
+        "Key":  "UI_COMPARE",
+        "English":  "COMPARE"
+    },
+    {
+        "Id":  "1379",
+        "Key":  "TITLE_LINK_FOUNDGAMES",
+        "English":  "FOUND GAMES"
+    },
+    {
+        "Id":  "1380",
+        "Key":  "TITLE_LAN_FOUNDGAMES",
+        "English":  "FOUND GAMES"
+    },
+    {
+        "Id":  "1381",
+        "Key":  "TITLE_GAMESPY_FOUNDGAMES",
+        "English":  "FOUND GAMES"
+    },
+    {
+        "Id":  "1382",
+        "Key":  "TITLE_MULTIPLAYER_GAMEOPTIONS",
+        "English":  "GAME OPTIONS"
+    },
+    {
+        "Id":  "1469",
+        "Key":  "HEADER_MULTIPLAYER_ENTERNAME",
+        "English":  "ENTER GAMERTAG"
+    },
+    {
+        "Id":  "1470",
+        "Key":  "HEADER_LIVE_FEEDBACKTO",
+        "English":  "FEEDBACK TO"
+    },
+    {
+        "Id":  "1471",
+        "Key":  "HEADER_LIVE_VOICEMESSAGETO2",
+        "English":  "VOICE MESSAGE TO"
+    },
+    {
+        "Id":  "1472",
+        "Key":  "TITLE_MULTIPLAYER_RANKINGS",
+        "English":  "RANKINGS"
+    },
+    {
+        "Id":  "1473",
+        "Key":  "TITLE_MULTIPLAYER_RACERANKING",
+        "English":  "RACE RANKING"
+    },
+    {
+        "Id":  "1474",
+        "Key":  "TITLE_MULTIPLAYER_STUNTRANKING",
+        "English":  "STUNT RANKING"
+    },
+    {
+        "Id":  "1475",
+        "Key":  "TITLE_MULTIPLAYER_DERBYRANKING",
+        "English":  "DERBY RANKING"
+    },
+    {
+        "Id":  "1476",
+        "Key":  "TITLE_MULTIPLAYER_MIXEDRANKING",
+        "English":  "MIXED RANKING"
+    },
+    {
+        "Id":  "1483",
+        "Key":  "ICON_MULTIPLAYER_PLAYER_KICK",
+        "English":  "KICK PLAYER"
+    },
+    {
+        "Id":  "1484",
+        "Key":  "ICON_MULTIPLAYER_PLAYER_PROFILE",
+        "English":  "PROFILE"
+    },
+    {
+        "Id":  "1485",
+        "Key":  "ICON_MULTIPLAYER_RACES",
+        "English":  "RACES"
+    },
+    {
+        "Id":  "1486",
+        "Key":  "ICON_MULTIPLAYER_DERBIES",
+        "English":  "DERBIES"
+    },
+    {
+        "Id":  "1487",
+        "Key":  "ICON_MULTIPLAYER_STUNTS",
+        "English":  "STUNTS"
+    },
+    {
+        "Id":  "1488",
+        "Key":  "ICON_MULTIPLAYER_MIXED",
+        "English":  "MIXED"
+    },
+    {
+        "Id":  "1489",
+        "Key":  "ICON_MULTIPLAYER_SHOWALL",
+        "English":  "SHOW ALL"
+    },
+    {
+        "Id":  "1490",
+        "Key":  "ICON_MULTIPLAYER_SHOWFRIENDS",
+        "English":  "SHOW FRIENDS"
+    },
+    {
+        "Id":  "1491",
+        "Key":  "ICON_MULTIPLAYER_SHOWPLAYER",
+        "English":  "JUMP TO PLAYER"
+    },
+    {
+        "Id":  "1492",
+        "Key":  "TITLE_LIVE_FEEDBACK",
+        "English":  "FEEDBACK"
+    },
+    {
+        "Id":  "1495",
+        "Key":  "TITLE_LIVE_VOICEMESSAGE",
+        "English":  "VOICE MESSAGE"
+    },
+    {
+        "Id":  "1498",
+        "Key":  "ICON_MULTIPLAYER_GAMEOPTIONS",
+        "English":  "GAME OPTIONS"
+    },
+    {
+        "Id":  "1499",
+        "Key":  "ICON_MULTIPLAYER_BUILDTOURNAMENT",
+        "English":  "BUILD EVENT"
+    },
+    {
+        "Id":  "1500",
+        "Key":  "ICON_MULTIPLAYER_STARTRACE",
+        "English":  "START RACE"
+    },
+    {
+        "Id":  "1501",
+        "Key":  "ICON_LIVE_SELECTFRIEND",
+        "English":  "SELECT FRIEND"
+    },
+    {
+        "Id":  "1502",
+        "Key":  "ICON_MULTIPLAYER_SELECTBUDDY",
+        "English":  "SELECT BUDDY"
+    },
+    {
+        "Id":  "1503",
+        "Key":  "ICON_LIVE_ADDFRIEND",
+        "English":  "ADD FRIEND"
+    },
+    {
+        "Id":  "1504",
+        "Key":  "ICON_MULTIPLAYER_ADDBUDDY",
+        "English":  "ADD BUDDY"
+    },
+    {
+        "Id":  "1505",
+        "Key":  "ICON_LIVE_PLAYER_ACCEPTFRIENDREQUEST",
+        "English":  "ACCEPT FRIEND REQUEST"
+    },
+    {
+        "Id":  "1506",
+        "Key":  "ICON_LIVE_PLAYER_CANCELGAMEINVITE2",
+        "English":  "CANCEL GAME INVITE"
+    },
+    {
+        "Id":  "1507",
+        "Key":  "ICON_LIVE_PLAYER_SENDFRIENDREQUESTVOICE",
+        "English":  "SEND FRIEND REQUEST WITH VOICE"
+    },
+    {
+        "Id":  "1508",
+        "Key":  "ICON_LIVE_PLAYER_SENDFRIENDREQUEST",
+        "English":  "SEND FRIEND REQUEST"
+    },
+    {
+        "Id":  "1509",
+        "Key":  "TITLE_GAMESPY_ENTERPROFILENAME",
+        "English":  "ENTER PROFILE NAME"
+    },
+    {
+        "Id":  "1510",
+        "Key":  "HEADER_GAMESPY_ENTERPROFILENAME",
+        "English":  "ENTER PROFILE NAME"
+    },
+    {
+        "Id":  "1511",
+        "Key":  "ICON_GAMESPY_FINDGAMES",
+        "English":  "FIND GAMES"
+    },
+    {
+        "Id":  "1512",
+        "Key":  "ICON_GAMESPY_BUDDIES",
+        "English":  "BUDDIES LIST"
+    },
+    {
+        "Id":  "1513",
+        "Key":  "ICON_GAMESPY_LOGOUT",
+        "English":  "DISCONNECT"
+    },
+    {
+        "Id":  "1514",
+        "Key":  "TITLE_GAMESPY_CONFIRMPASSWORD",
+        "English":  "CONFIRM PASSWORD"
+    },
+    {
+        "Id":  "1515",
+        "Key":  "TITLE_GAMESPY_CREATEACCOUNT",
+        "English":  "CREATE ACCOUNT"
+    },
+    {
+        "Id":  "1516",
+        "Key":  "TITLE_GAMESPY_ENTERNEWPROFILE",
+        "English":  "ENTER NEW PROFILE"
+    },
+    {
+        "Id":  "1517",
+        "Key":  "HEADER_GAMESPY_ENTERNEWPROFILE",
+        "English":  "ENTER NEW PROFILE"
+    },
+    {
+        "Id":  "1518",
+        "Key":  "HEADER_GAMESPY_LOGIN_CONFIRMPASSWORD",
+        "English":  "CONFIRM PASSWORD"
+    },
+    {
+        "Id":  "1535",
+        "Key":  "PROFILE_OK",
+        "English":  "OK"
+    },
+    {
+        "Id":  "1536",
+        "Key":  "PROFILE_CONTINUE",
+        "English":  "CONTINUE"
+    },
+    {
+        "Id":  "1537",
+        "Key":  "PROFILE_LOAD_UNABLE",
+        "English":  "UNABLE TO LOAD PROFILE."
+    },
+    {
+        "Id":  "1538",
+        "Key":  "PROFILE_BACK",
+        "English":  "BACK"
+    },
+    {
+        "Id":  "1539",
+        "Key":  "PROFILE_DASHBOARD",
+        "English":  "XBOX DASHBOARD"
+    },
+    {
+        "Id":  "1544",
+        "Key":  "PROFILE_RETRY",
+        "English":  "RETRY"
+    },
+    {
+        "Id":  "1545",
+        "Key":  "PROFILE_CHECKINGMEMORYCARD_PS2",
+        "English":  "Checking memory card (8MB)(for PlayStation®2) in MEMORY CARD slot 1. Do not remove memory card (8MB)(for PlayStation®2), controller or reset/switch off the console."
+    },
+    {
+        "Id":  "1546",
+        "Key":  "PROFILE_AUTOSAVE_WARNING_PS2",
+        "English":  "Warning: This title uses an autosave feature. Insertion of a memory card (8MB) (for PlayStation®2) beyond this point may result in data being overwritten."
+    },
+    {
+        "Id":  "1548",
+        "Key":  "PROFILE_CONTINUE_WITHOUT_SAVING",
+        "English":  "CONTINUE WITHOUT SAVING"
+    },
+    {
+        "Id":  "1560",
+        "Key":  "UI_ACCEPT",
+        "English":  "ACCEPT"
+    },
+    {
+        "Id":  "1561",
+        "Key":  "UI_DECLINE",
+        "English":  "DECLINE"
+    },
+    {
+        "Id":  "1562",
+        "Key":  "UI_ABORT",
+        "English":  "ABORT"
+    },
+    {
+        "Id":  "1563",
+        "Key":  "UI_RETRY",
+        "English":  "RETRY"
+    },
+    {
+        "Id":  "1564",
+        "Key":  "UI_CANCEL",
+        "English":  "CANCEL"
+    },
+    {
+        "Id":  "1568",
+        "Key":  "INGAME_RACERESULTS_NAME",
+        "English":  "NAME"
+    },
+    {
+        "Id":  "1569",
+        "Key":  "INGAME_RACERESULTS_CAR",
+        "English":  "CAR"
+    },
+    {
+        "Id":  "1570",
+        "Key":  "INGAME_RACERESULTS_BESTLAP",
+        "English":  "BEST LAP"
+    },
+    {
+        "Id":  "1571",
+        "Key":  "INGAME_RACERESULTS_TAGS",
+        "English":  "TAGS"
+    },
+    {
+        "Id":  "1572",
+        "Key":  "INGAME_RACERESULTS_HUNTERTIME",
+        "English":  "AS HUNTER"
+    },
+    {
+        "Id":  "1573",
+        "Key":  "INGAME_RACERESULTS_WRECKPOINTS",
+        "English":  "WRECK"
+    },
+    {
+        "Id":  "1574",
+        "Key":  "INGAME_RACERESULTS_CRASHPOINTS",
+        "English":  "CRASH"
+    },
+    {
+        "Id":  "1575",
+        "Key":  "INGAME_RACERESULTS_BONUS",
+        "English":  "BONUS"
+    },
+    {
+        "Id":  "1576",
+        "Key":  "INGAME_RACERESULTS_TOTAL",
+        "English":  "TOTAL"
+    },
+    {
+        "Id":  "1577",
+        "Key":  "INGAME_RACERESULTS_FRAGS",
+        "English":  "FRAGS"
+    },
+    {
+        "Id":  "1578",
+        "Key":  "INGAME_RACERESULTS_RESETS",
+        "English":  "RESETS"
+    },
+    {
+        "Id":  "1579",
+        "Key":  "INGAME_RACERESULTS_SURVIVALTIME",
+        "English":  "TIME"
+    },
+    {
+        "Id":  "1580",
+        "Key":  "INGAME_RACERESULTS_R1",
+        "English":  "R1"
+    },
+    {
+        "Id":  "1581",
+        "Key":  "INGAME_RACERESULTS_R2",
+        "English":  "R2"
+    },
+    {
+        "Id":  "1582",
+        "Key":  "INGAME_RACERESULTS_R3",
+        "English":  "R3"
+    },
+    {
+        "Id":  "1583",
+        "Key":  "INGAME_RACERESULTS_R4",
+        "English":  "R4"
+    },
+    {
+        "Id":  "1584",
+        "Key":  "INGAME_RACERESULTS_R5",
+        "English":  "R5"
+    },
+    {
+        "Id":  "1585",
+        "Key":  "INGAME_RACERESULTS_R6",
+        "English":  "R6"
+    },
+    {
+        "Id":  "1586",
+        "Key":  "INGAME_RACERESULTS_ROW",
+        "English":  "ROW"
+    },
+    {
+        "Id":  "1587",
+        "Key":  "INGAME_RACERESULTS_VALUE",
+        "English":  "VALUE"
+    },
+    {
+        "Id":  "1588",
+        "Key":  "INGAME_RACERESULTS_SUIT",
+        "English":  "SUIT"
+    },
+    {
+        "Id":  "1589",
+        "Key":  "INGAME_RACERESULTS_BEST",
+        "English":  "BEST"
+    },
+    {
+        "Id":  "1591",
+        "Key":  "ICON_LIVE_VOICEMESSAGE",
+        "English":  "LISTEN TO VOICE MESSAGE"
+    },
+    {
+        "Id":  "1592",
+        "Key":  "ICON_LIVE_PLAYER_CANCELGAMEINVITE",
+        "English":  "CANCEL GAME INVITE"
+    },
+    {
+        "Id":  "1673",
+        "Key":  "TITLE_MULTIPLAYER_CHANGEOPTIONS",
+        "English":  "Change Options"
+    },
+    {
+        "Id":  "1674",
+        "Key":  "TITLE_MULTIPLAYER_SESSIONDETAILS",
+        "English":  "Session Details"
+    },
+    {
+        "Id":  "1677",
+        "Key":  "HEADER_LIVE_VOICEMESSAGEFROM",
+        "English":  "VOICE MESSAGE FROM"
+    },
+    {
+        "Id":  "1740",
+        "Key":  "CAREER_WELCOME_CARSHOP",
+        "English":  "Welcome to the car shop. Here you can purchase your first car! You can only afford Derby cars, but after you earn a bit more money, you can buy cars from Race and Street classes and participate in cups within those classes."
+    },
+    {
+        "Id":  "1741",
+        "Key":  "CAREER_WELCOME_GARAGE",
+        "English":  "Welcome to the garage! Here you can enter the different races, view and purchase cars in the car shop, refit and enhance your vehicles in the upgrade shop or manage the cars you own in the car garage."
+    },
+    {
+        "Id":  "1742",
+        "Key":  "CAREER_WELCOME_UPGRADESHOP",
+        "English":  "Here you can upgrade your current car by purchasing parts from the selection. When parts have different upgrade levels, you can directly purchase the best available if you have the money."
+    },
+    {
+        "Id":  "1743",
+        "Key":  "CARSHOP_DERBY_DESCRIPTION",
+        "English":  "Cheap and durable Derby cars meant for the first class of FlatOut racing. They can take a beating and deliver a powerful punch, but aren\u0027t as fast as the rest of the cars."
+    },
+    {
+        "Id":  "1744",
+        "Key":  "CARSHOP_RACING_DESCRIPTION",
+        "English":  "Powerful Race cars from a competitive price range offer the \u0027best bang for buck\u0027 in the tough second class."
+    },
+    {
+        "Id":  "1745",
+        "Key":  "CARSHOP_STREET_DESCRIPTION",
+        "English":  "Tuned up sports cars for the most competitive tier of FlatOut racing. Fastest of their kind, but a little less durable."
+    },
+    {
+        "Id":  "1746",
+        "Key":  "CARSHOP_DERBY_TITLE",
+        "English":  "DERBY CAR SHOP"
+    },
+    {
+        "Id":  "1747",
+        "Key":  "CARSHOP_RACING_TITLE",
+        "English":  "RACE CAR SHOP"
+    },
+    {
+        "Id":  "1748",
+        "Key":  "CARSHOP_STREET_TITLE",
+        "English":  "STREET CAR SHOP"
+    },
+    {
+        "Id":  "1749",
+        "Key":  "TITLE_CUPINFO",
+        "English":  "CUP INFO"
+    },
+    {
+        "Id":  "1750",
+        "Key":  "TITLE_NEXTRACE",
+        "English":  "NEXT RACE"
+    },
+    {
+        "Id":  "1751",
+        "Key":  "TITLE_CROSSHATCH",
+        "English":  "#"
+    },
+    {
+        "Id":  "1752",
+        "Key":  "TITLE_COMPLETED",
+        "English":  "COMPLETED"
+    },
+    {
+        "Id":  "1753",
+        "Key":  "UI_RACE",
+        "English":  "RACE"
+    },
+    {
+        "Id":  "1754",
+        "Key":  "UI_HIGHSCORES",
+        "English":  "HIGHSCORES"
+    },
+    {
+        "Id":  "1755",
+        "Key":  "TITLE_CUPMENU",
+        "English":  "CUP MENU"
+    },
+    {
+        "Id":  "1757",
+        "Key":  "ICON_CAREER_QUITCAREER",
+        "English":  "QUIT CAREER"
+    },
+    {
+        "Id":  "1758",
+        "Key":  "TITLE_FINALRESULTS",
+        "English":  "FINAL RESULTS"
+    },
+    {
+        "Id":  "1759",
+        "Key":  "TITLE_CUPTROPHIES",
+        "English":  "RACE TROPHIES"
+    },
+    {
+        "Id":  "1760",
+        "Key":  "TITLE_CUPREWARD",
+        "English":  "CUP REWARD"
+    },
+    {
+        "Id":  "1767",
+        "Key":  "TITLE_CAREERSITUATION",
+        "English":  "Career Progress"
+    },
+    {
+        "Id":  "1768",
+        "Key":  "HEADER_DERBYCLASS",
+        "English":  "Derby Class:"
+    },
+    {
+        "Id":  "1769",
+        "Key":  "HEADER_RACINGCLASS",
+        "English":  "Race Class:"
+    },
+    {
+        "Id":  "1770",
+        "Key":  "HEADER_STREETCLASS",
+        "English":  "Street Class:"
+    },
+    {
+        "Id":  "1771",
+        "Key":  "HEADER_LASTCOMPLETEDCUP",
+        "English":  "Last Completed Race/Event"
+    },
+    {
+        "Id":  "1772",
+        "Key":  "HEADER_CLASS",
+        "English":  "Class:"
+    },
+    {
+        "Id":  "1773",
+        "Key":  "HEADER_LEVEL",
+        "English":  "Level:"
+    },
+    {
+        "Id":  "1774",
+        "Key":  "HEADER_CUP",
+        "English":  "Track:"
+    },
+    {
+        "Id":  "1790",
+        "Key":  "TITLE_CAREER_STATISTICS",
+        "English":  "CAREER STATISTICS"
+    },
+    {
+        "Id":  "1791",
+        "Key":  "TITLE_DERBY",
+        "English":  "Derby"
+    },
+    {
+        "Id":  "1792",
+        "Key":  "TITLE_RACING",
+        "English":  "Race"
+    },
+    {
+        "Id":  "1793",
+        "Key":  "TITLE_STREET",
+        "English":  "Street"
+    },
+    {
+        "Id":  "1794",
+        "Key":  "TITLE_GRANDFINALS",
+        "English":  "Grand Finals"
+    },
+    {
+        "Id":  "1795",
+        "Key":  "TITLE_BEGINNER",
+        "English":  "LEVEL 1"
+    },
+    {
+        "Id":  "1796",
+        "Key":  "TITLE_AMATEUR",
+        "English":  "LEVEL 2"
+    },
+    {
+        "Id":  "1797",
+        "Key":  "TITLE_PROFESSIONAL",
+        "English":  "LEVEL 3"
+    },
+    {
+        "Id":  "1798",
+        "Key":  "TITLE_FINALS",
+        "English":  "FINALS"
+    },
+    {
+        "Id":  "1799",
+        "Key":  "TITLE_CLASSSELECTION",
+        "English":  "CLASS SELECTION"
+    },
+    {
+        "Id":  "1800",
+        "Key":  "TITLE_CUPSELECTION",
+        "English":  "CUP SELECTION"
+    },
+    {
+        "Id":  "1801",
+        "Key":  "HEADER_COMPLETED",
+        "English":  "Completed:"
+    },
+    {
+        "Id":  "1802",
+        "Key":  "TITLE_RACEPOSITION",
+        "English":  "RACE POSITION"
+    },
+    {
+        "Id":  "1803",
+        "Key":  "TITLE_CUPPOINTS",
+        "English":  "CUP POINTS"
+    },
+    {
+        "Id":  "1804",
+        "Key":  "TITLE_BESTLAPTIME",
+        "English":  "BEST LAP TIME"
+    },
+    {
+        "Id":  "1805",
+        "Key":  "TITLE_RACEREWARDS",
+        "English":  "RACE REWARDS"
+    },
+    {
+        "Id":  "1806",
+        "Key":  "TITLE_TOTAL",
+        "English":  "TOTAL"
+    },
+    {
+        "Id":  "1807",
+        "Key":  "TITLE_PLAYERNAME_NONE",
+        "English":  "NONE"
+    },
+    {
+        "Id":  "1813",
+        "Key":  "HEADER_EVENT",
+        "English":  "Event:"
+    },
+    {
+        "Id":  "1814",
+        "Key":  "TITLE_DERBYCLASS",
+        "English":  "DERBY CLASS"
+    },
+    {
+        "Id":  "1815",
+        "Key":  "TITLE_STREETCLASS",
+        "English":  "STREET CLASS"
+    },
+    {
+        "Id":  "1816",
+        "Key":  "TITLE_RACINGCLASS",
+        "English":  "RACE CLASS"
+    },
+    {
+        "Id":  "1817",
+        "Key":  "TITLE_STUNT",
+        "English":  "STUNT"
+    },
+    {
+        "Id":  "1818",
+        "Key":  "TITLE_BONUS",
+        "English":  "BONUS"
+    },
+    {
+        "Id":  "1819",
+        "Key":  "TITLE_RWD",
+        "English":  "RWD"
+    },
+    {
+        "Id":  "1820",
+        "Key":  "TITLE_FWD",
+        "English":  "FWD"
+    },
+    {
+        "Id":  "1821",
+        "Key":  "TITLE_4WD",
+        "English":  "4WD"
+    },
+    {
+        "Id":  "1826",
+        "Key":  "ICON_RACE",
+        "English":  "RACE"
+    },
+    {
+        "Id":  "1827",
+        "Key":  "ICON_OPTIONS",
+        "English":  "OPTIONS"
+    },
+    {
+        "Id":  "1828",
+        "Key":  "TITLE_GARAGE_CARSTAT_WEIGHT",
+        "English":  "WEIGHT"
+    },
+    {
+        "Id":  "1829",
+        "Key":  "TITLE_GARAGE_CARSTAT_DRIVE2",
+        "English":  "DRIVE"
+    },
+    {
+        "Id":  "1830",
+        "Key":  "UI_TESTCAR",
+        "English":  "TEST CAR"
+    },
+    {
+        "Id":  "1831",
+        "Key":  "ICON_MULTIPLAYER_JOINGAME",
+        "English":  "JOIN GAME"
+    },
+    {
+        "Id":  "1832",
+        "Key":  "ICON_MULTIPLAYER_CREATEGAME",
+        "English":  "CREATE GAME"
+    },
+    {
+        "Id":  "1833",
+        "Key":  "OPTIONS_RACEMAP",
+        "English":  "RACEMAP"
+    },
+    {
+        "Id":  "1834",
+        "Key":  "OPTIONS_RESET",
+        "English":  "RESET TO DEFAULTS"
+    },
+    {
+        "Id":  "1835",
+        "Key":  "OPTIONS_CONTROLLER",
+        "English":  "CONTROLLER"
+    },
+    {
+        "Id":  "1838",
+        "Key":  "TITLE_PLAYERSETUP",
+        "English":  "PLAYER SETUP"
+    },
+    {
+        "Id":  "1839",
+        "Key":  "HEADER_TRACKINFORMATION",
+        "English":  "Track information:"
+    },
+    {
+        "Id":  "1840",
+        "Key":  "TITLE_PROFILE_DELETE",
+        "English":  "Delete Profile? All game progress will be lost!"
+    },
+    {
+        "Id":  "1841",
+        "Key":  "TITLE_PROFILE_GENDER",
+        "English":  "SELECT GENDER"
+    },
+    {
+        "Id":  "1842",
+        "Key":  "TITLE_CONTINUECAREER",
+        "English":  "CONTINUE CAREER"
+    },
+    {
+        "Id":  "1843",
+        "Key":  "ICON_MAINMENU",
+        "English":  "MAIN MENU"
+    },
+    {
+        "Id":  "1844",
+        "Key":  "HEADER_RESULTS",
+        "English":  "Results:"
+    },
+    {
+        "Id":  "1845",
+        "Key":  "ICON_SINGLESTUNT",
+        "English":  "SINGLE STUNT"
+    },
+    {
+        "Id":  "1846",
+        "Key":  "ICON_SINGLEEVENT",
+        "English":  "SINGLE EVENT"
+    },
+    {
+        "Id":  "1860",
+        "Key":  "UI_DESCRIPTION",
+        "English":  "DESCRIPTION"
+    },
+    {
+        "Id":  "1862",
+        "Key":  "TITLE_SELECTCAR",
+        "English":  "SELECT CAR"
+    },
+    {
+        "Id":  "1863",
+        "Key":  "TITLE_TRACKINFO",
+        "English":  "TRACK INFO"
+    },
+    {
+        "Id":  "1868",
+        "Key":  "ICON_GAMESPY_PLAYER_ACCEPTBUDDYREQUEST",
+        "English":  "ACCEPT BUDDY REQUEST"
+    },
+    {
+        "Id":  "1869",
+        "Key":  "ICON_GAMESPY_PLAYER_CANCELGAMEINVITE",
+        "English":  "Cancel Game Invite"
+    },
+    {
+        "Id":  "1870",
+        "Key":  "ICON_GAMESPY_PLAYER_SENDBUDDYREQUEST",
+        "English":  "Send Buddy Request"
+    },
+    {
+        "Id":  "1885",
+        "Key":  "CAREER_DESCRIPTION",
+        "English":  "Participate in the grand tournament and begin a career!"
+    },
+    {
+        "Id":  "1892",
+        "Key":  "HEADER_CUPPRIZES",
+        "English":  "CUP PRIZES"
+    },
+    {
+        "Id":  "1893",
+        "Key":  "HEADER_1ST",
+        "English":  "1ST"
+    },
+    {
+        "Id":  "1894",
+        "Key":  "HEADER_2ND",
+        "English":  "2ND"
+    },
+    {
+        "Id":  "1895",
+        "Key":  "HEADER_3RD",
+        "English":  "3RD"
+    },
+    {
+        "Id":  "1907",
+        "Key":  "CAREER_CUP_COMPLETION_MESSAGE",
+        "English":  "CONGRATULATIONS!\nYOU HAVE FINISHED IN"
+    },
+    {
+        "Id":  "1908",
+        "Key":  "CAREER_CUP_SUCK_MESSAGE",
+        "English":  "YOU PLACED"
+    },
+    {
+        "Id":  "1909",
+        "Key":  "CAREER_CUP_SUCK_MESSAGE2",
+        "English":  "BETTER LUCK NEXT TIME!"
+    },
+    {
+        "Id":  "1910",
+        "Key":  "GARAGE_SELL_CAR_CONFIRMATION",
+        "English":  "Are you sure you want to sell"
+    },
+    {
+        "Id":  "1911",
+        "Key":  "HEADER_TH",
+        "English":  "TH"
+    },
+    {
+        "Id":  "1912",
+        "Key":  "CAREER_CUP_COMPLETION_MESSAGE2",
+        "English":  "PLACE!"
+    },
+    {
+        "Id":  "1924",
+        "Key":  "CAREER_WELCOME",
+        "English":  "Welcome to the Career menu!\nHere you can check the cars you have in the Garage, buy new cars from the Car Shop, upgrade existing ones in the Upgrade Shop and Go Race against the opponents and earn more money while you progress."
+    },
+    {
+        "Id":  "1925",
+        "Key":  "CAREER_GORACE_NOCARMONEY",
+        "English":  "Sorry, but you cannot participate in this class as you don\u0027t have the car appropriate for the class available. You should continue on your current class and earn a bit more money so that you can purchase a car fit for this class."
+    },
+    {
+        "Id":  "1926",
+        "Key":  "CAREER_GORACE_NOCARSELECTED",
+        "English":  "Sorry, but you cannot participate in this class unless you change your current car. You have a suitable car in your garage. Would you like to go to the Garage?"
+    },
+    {
+        "Id":  "1927",
+        "Key":  "CAREER_GORACE_NOCARBOUGHT",
+        "English":  "Sorry, but you cannot participate in this class unless you purchase a car fit for this class. You have enough money to do that. Would you like to go to the car shop?"
+    },
+    {
+        "Id":  "1928",
+        "Key":  "ICON_MULTIPLAYER_PLAYER",
+        "English":  "SELECT PLAYER"
+    },
+    {
+        "Id":  "1929",
+        "Key":  "TITLE_PS2_NETWORK_CONFIG",
+        "English":  "NETWORK CONFIGURATION"
+    },
+    {
+        "Id":  "1930",
+        "Key":  "HEADER_SELECT_NETWORK_CONFIG",
+        "English":  "SELECT NETWORK CONFIGURATION"
+    },
+    {
+        "Id":  "1931",
+        "Key":  "HEADER_SELECT_ACCOUNT",
+        "English":  "SELECT ACCOUNT"
+    },
+    {
+        "Id":  "1932",
+        "Key":  "HEADER_SELECT_PROFILE",
+        "English":  "SELECT PROFILE"
+    },
+    {
+        "Id":  "1934",
+        "Key":  "HEADER_ACCOUNT_OPTIONS",
+        "English":  "ACCOUNT OPTIONS"
+    },
+    {
+        "Id":  "1948",
+        "Key":  "UPGRADE_STEERINGUPGPRO",
+        "English":  "PRO STEERING"
+    },
+    {
+        "Id":  "1949",
+        "Key":  "UPGRADE_STEERINGUPGPRO_DESC",
+        "English":  "Professional level steering system for maximum stability in aggressive situations, accidental or not."
+    },
+    {
+        "Id":  "1950",
+        "Key":  "UPGRADE_STEERINGUPGRACING",
+        "English":  "RACING STEERING"
+    },
+    {
+        "Id":  "1951",
+        "Key":  "UPGRADE_STEERINGUPGRACING_DESC",
+        "English":  "Race-prepared steering geometry assists recovery from control loss at top speeds."
+    },
+    {
+        "Id":  "1952",
+        "Key":  "UPGRADE_STEERINGUPGSTOCK",
+        "English":  "MODIFIED STEERING"
+    },
+    {
+        "Id":  "1953",
+        "Key":  "UPGRADE_STEERINGUPGSTOCK_DESC",
+        "English":  "Provides added stability during cornering and when driving on uneven surfaces."
+    },
+    {
+        "Id":  "1954",
+        "Key":  "UPGRADE_SUSPENSIONPRO",
+        "English":  "PRO SUSPENSION"
+    },
+    {
+        "Id":  "1955",
+        "Key":  "UPGRADE_SUSPENSIONPRO_DESC",
+        "English":  "Individually designed for each customer, this system delivers the ultimate edge for no-compromise racing."
+    },
+    {
+        "Id":  "1956",
+        "Key":  "UPGRADE_SUSPENSIONRACING",
+        "English":  "RACING SUSPENSION"
+    },
+    {
+        "Id":  "1957",
+        "Key":  "UPGRADE_SUSPENSIONRACING_DESC",
+        "English":  "Suspension system designed to provide the handling required in high-speed racing classes."
+    },
+    {
+        "Id":  "1958",
+        "Key":  "UPGRADE_SUSPENSIONSTOCK",
+        "English":  "MODIFIED SUSPENSION"
+    },
+    {
+        "Id":  "1959",
+        "Key":  "UPGRADE_SUSPENSIONSTOCK_DESC",
+        "English":  "The basic suspension upgrade for keeping the driver in control of the car, not the other way around!"
+    },
+    {
+        "Id":  "2000",
+        "Key":  "ICON_SINGLEDERBY",
+        "English":  "SINGLE DERBY"
+    },
+    {
+        "Id":  "2003",
+        "Key":  "INGAME_STUNT_BASEBALL_BATTED",
+        "English":  "BATTED"
+    },
+    {
+        "Id":  "2004",
+        "Key":  "INGAME_STUNT_STONESKIPPING_MISSED",
+        "English":  "MISSED!"
+    },
+    {
+        "Id":  "2005",
+        "Key":  "INGAME_SCORE_UNIT_RINGS",
+        "English":  "RINGS"
+    },
+    {
+        "Id":  "2006",
+        "Key":  "INGAME_STUNT_RINGOFFIRE_COOLDOWN",
+        "English":  "COOLDOWN!"
+    },
+    {
+        "Id":  "2007",
+        "Key":  "INGAME_STUNT_FIELDGOAL_FIELDGOAL",
+        "English":  "FIELD GOAL!"
+    },
+    {
+        "Id":  "2008",
+        "Key":  "INGAME_STUNT_FIELDGOAL_MISSED",
+        "English":  "MISSED!"
+    },
+    {
+        "Id":  "2009",
+        "Key":  "INGAME_STUNT_BASKETBALL_MISSED",
+        "English":  "MISSED!"
+    },
+    {
+        "Id":  "2010",
+        "Key":  "INGAME_STUNT_BASKETBALL_DUNK",
+        "English":  "DUNK"
+    },
+    {
+        "Id":  "2011",
+        "Key":  "INGAME_STUNT_BASKETBALL_SLAMDUNK",
+        "English":  "SLAMDUNK"
+    },
+    {
+        "Id":  "2012",
+        "Key":  "INGAME_STUNT_BASKETBALL_THUNDERDUNK",
+        "English":  "THUNDER DUNK!"
+    },
+    {
+        "Id":  "2013",
+        "Key":  "INGAME_STUNT_BASKETBALL_CHARITYSTRIPE",
+        "English":  "CHARITY STRIPE"
+    },
+    {
+        "Id":  "2014",
+        "Key":  "INGAME_STUNT_BASEBALL_HOMERUN",
+        "English":  "HOME RUN!"
+    },
+    {
+        "Id":  "2015",
+        "Key":  "INGAME_STUNT_SOCCER_GOAL",
+        "English":  "GOAL!"
+    },
+    {
+        "Id":  "2016",
+        "Key":  "INGAME_STUNT_SOCCER_MISSED",
+        "English":  "MISSED!"
+    },
+    {
+        "Id":  "2017",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_NONE",
+        "English":  ""
+    },
+    {
+        "Id":  "2018",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_JOKER",
+        "English":  "JOKER"
+    },
+    {
+        "Id":  "2019",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_HEARTS_TWO",
+        "English":  "TWO OF HEARTS"
+    },
+    {
+        "Id":  "2020",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_HEARTS_THREE",
+        "English":  "THREE OF HEARTS"
+    },
+    {
+        "Id":  "2021",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_HEARTS_FOUR",
+        "English":  "FOUR OF HEARTS"
+    },
+    {
+        "Id":  "2022",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_HEARTS_FIVE",
+        "English":  "FIVE OF HEARTS"
+    },
+    {
+        "Id":  "2023",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_HEARTS_SIX",
+        "English":  "SIX OF HEARTS"
+    },
+    {
+        "Id":  "2024",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_HEARTS_SEVEN",
+        "English":  "SEVEN OF HEARTS"
+    },
+    {
+        "Id":  "2025",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_HEARTS_EIGHT",
+        "English":  "EIGHT OF HEARTS"
+    },
+    {
+        "Id":  "2026",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_HEARTS_NINE",
+        "English":  "NINE OF HEARTS"
+    },
+    {
+        "Id":  "2027",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_HEARTS_TEN",
+        "English":  "TEN OF HEARTS"
+    },
+    {
+        "Id":  "2028",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_HEARTS_JACK",
+        "English":  "JACK OF HEARTS"
+    },
+    {
+        "Id":  "2029",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_HEARTS_QUEEN",
+        "English":  "QUEEN OF HEARTS"
+    },
+    {
+        "Id":  "2030",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_HEARTS_KING",
+        "English":  "KING OF HEARTS"
+    },
+    {
+        "Id":  "2031",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_HEARTS_ACE",
+        "English":  "ACE OF HEARTS"
+    },
+    {
+        "Id":  "2032",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_DIAMONDS_TWO",
+        "English":  "TWO OF DIAMONDS"
+    },
+    {
+        "Id":  "2033",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_DIAMONDS_THREE",
+        "English":  "THREE OF DIAMONDS"
+    },
+    {
+        "Id":  "2034",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_DIAMONDS_FOUR",
+        "English":  "FOUR OF DIAMONDS"
+    },
+    {
+        "Id":  "2035",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_DIAMONDS_FIVE",
+        "English":  "FIVE OF DIAMONDS"
+    },
+    {
+        "Id":  "2036",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_DIAMONDS_SIX",
+        "English":  "SIX OF DIAMONDS"
+    },
+    {
+        "Id":  "2037",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_DIAMONDS_SEVEN",
+        "English":  "SEVEN OF DIAMONDS"
+    },
+    {
+        "Id":  "2038",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_DIAMONDS_EIGHT",
+        "English":  "EIGHT OF DIAMONDS"
+    },
+    {
+        "Id":  "2039",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_DIAMONDS_NINE",
+        "English":  "NINE OF DIAMONDS"
+    },
+    {
+        "Id":  "2040",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_DIAMONDS_TEN",
+        "English":  "TEN OF DIAMONDS"
+    },
+    {
+        "Id":  "2041",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_DIAMONDS_JACK",
+        "English":  "JACK OF DIAMONDS"
+    },
+    {
+        "Id":  "2042",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_DIAMONDS_QUEEN",
+        "English":  "QUEEN OF DIAMONDS"
+    },
+    {
+        "Id":  "2043",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_DIAMONDS_KING",
+        "English":  "KING OF DIAMONDS"
+    },
+    {
+        "Id":  "2044",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_DIAMONDS_ACE",
+        "English":  "ACE OF DIAMONDS"
+    },
+    {
+        "Id":  "2045",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_SPADES_TWO",
+        "English":  "TWO OF SPADES"
+    },
+    {
+        "Id":  "2046",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_SPADES_THREE",
+        "English":  "THREE OF SPADES"
+    },
+    {
+        "Id":  "2047",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_SPADES_FOUR",
+        "English":  "FOUR OF SPADES"
+    },
+    {
+        "Id":  "2048",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_SPADES_FIVE",
+        "English":  "FIVE OF SPADES"
+    },
+    {
+        "Id":  "2049",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_SPADES_SIX",
+        "English":  "SIX OF SPADES"
+    },
+    {
+        "Id":  "2050",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_SPADES_SEVEN",
+        "English":  "SEVEN OF SPADES"
+    },
+    {
+        "Id":  "2051",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_SPADES_EIGHT",
+        "English":  "EIGHT OF SPADES"
+    },
+    {
+        "Id":  "2052",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_SPADES_NINE",
+        "English":  "NINE OF SPADES"
+    },
+    {
+        "Id":  "2053",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_SPADES_TEN",
+        "English":  "TEN OF SPADES"
+    },
+    {
+        "Id":  "2054",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_SPADES_JACK",
+        "English":  "JACK OF SPADES"
+    },
+    {
+        "Id":  "2055",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_SPADES_QUEEN",
+        "English":  "QUEEN OF SPADES"
+    },
+    {
+        "Id":  "2056",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_SPADES_KING",
+        "English":  "KING OF SPADES"
+    },
+    {
+        "Id":  "2057",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_SPADES_ACE",
+        "English":  "ACE OF SPADES"
+    },
+    {
+        "Id":  "2058",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_CLUBS_TWO",
+        "English":  "TWO OF CLUBS"
+    },
+    {
+        "Id":  "2059",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_CLUBS_THREE",
+        "English":  "THREE OF CLUBS"
+    },
+    {
+        "Id":  "2060",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_CLUBS_FOUR",
+        "English":  "FOUR OF CLUBS"
+    },
+    {
+        "Id":  "2061",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_CLUBS_FIVE",
+        "English":  "FIVE OF CLUBS"
+    },
+    {
+        "Id":  "2062",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_CLUBS_SIX",
+        "English":  "SIX OF CLUBS"
+    },
+    {
+        "Id":  "2063",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_CLUBS_SEVEN",
+        "English":  "SEVEN OF CLUBS"
+    },
+    {
+        "Id":  "2064",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_CLUBS_EIGHT",
+        "English":  "EIGHT OF CLUBS"
+    },
+    {
+        "Id":  "2065",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_CLUBS_NINE",
+        "English":  "NINE OF CLUBS"
+    },
+    {
+        "Id":  "2066",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_CLUBS_TEN",
+        "English":  "TEN OF CLUBS"
+    },
+    {
+        "Id":  "2067",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_CLUBS_JACK",
+        "English":  "JACK OF CLUBS"
+    },
+    {
+        "Id":  "2068",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_CLUBS_QUEEN",
+        "English":  "QUEEN OF CLUBS"
+    },
+    {
+        "Id":  "2069",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_CLUBS_KING",
+        "English":  "KING OF CLUBS"
+    },
+    {
+        "Id":  "2070",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_CLUBS_ACE",
+        "English":  "ACE OF CLUBS"
+    },
+    {
+        "Id":  "2071",
+        "Key":  "INGAME_STUNT_DARTS_SINGLE",
+        "English":  "SINGLE"
+    },
+    {
+        "Id":  "2072",
+        "Key":  "INGAME_STUNT_DARTS_DOUBLE",
+        "English":  "DOUBLE"
+    },
+    {
+        "Id":  "2073",
+        "Key":  "INGAME_STUNT_DARTS_TRIPLE",
+        "English":  "TRIPLE"
+    },
+    {
+        "Id":  "2074",
+        "Key":  "INGAME_STUNT_DARTS_INNERBULL",
+        "English":  "INNER BULLSEYE"
+    },
+    {
+        "Id":  "2075",
+        "Key":  "INGAME_STUNT_DARTS_OUTERBULL",
+        "English":  "OUTER BULLSEYE"
+    },
+    {
+        "Id":  "2076",
+        "Key":  "INGAME_STUNT_DARTS_MISSED",
+        "English":  "MISSED!"
+    },
+    {
+        "Id":  "2077",
+        "Key":  "INGAME_STUNT_BOWLING_STRIKE",
+        "English":  "STRIKE!"
+    },
+    {
+        "Id":  "2078",
+        "Key":  "INGAME_STUNT_BOWLING_SPARE",
+        "English":  "SPARE"
+    },
+    {
+        "Id":  "2079",
+        "Key":  "TITLE_PARTYMODE_PLAYERNAME",
+        "English":  "PLAYER %d NAME"
+    },
+    {
+        "Id":  "2080",
+        "Key":  "INGAME_MENU_TEXT_NETWORK_WAITING_FOR_PLAYER",
+        "English":  "WAITING FOR PLAYER..."
+    },
+    {
+        "Id":  "2081",
+        "Key":  "INGAME_STUNT_TUTORIAL",
+        "English":  "TUTORIAL"
+    },
+    {
+        "Id":  "2091",
+        "Key":  "INGAME_SCORE_FASTESTLAP",
+        "English":  "FASTEST LAP"
+    },
+    {
+        "Id":  "2092",
+        "Key":  "INGAME_SCORE_NEWLAPRECORD",
+        "English":  "NEW LAP RECORD!"
+    },
+    {
+        "Id":  "2094",
+        "Key":  "INGAME_ROUND",
+        "English":  "ROUND"
+    },
+    {
+        "Id":  "2095",
+        "Key":  "INGAME_SCORE",
+        "English":  "SCORE"
+    },
+    {
+        "Id":  "2096",
+        "Key":  "INGAME_HEIGHT",
+        "English":  "HEIGHT"
+    },
+    {
+        "Id":  "2097",
+        "Key":  "INGAME_TARGET",
+        "English":  "TARGET"
+    },
+    {
+        "Id":  "2098",
+        "Key":  "INGAME_BULLSEYE",
+        "English":  "BULLSEYE"
+    },
+    {
+        "Id":  "2099",
+        "Key":  "INGAME_DISTANCE",
+        "English":  "DISTANCE"
+    },
+    {
+        "Id":  "2100",
+        "Key":  "INGAME_TIME",
+        "English":  "TIME"
+    },
+    {
+        "Id":  "2101",
+        "Key":  "INGAME_REMAINING",
+        "English":  "REMAINING"
+    },
+    {
+        "Id":  "2104",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_VALUE",
+        "English":  "VALUE"
+    },
+    {
+        "Id":  "2105",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_CONNECT",
+        "English":  "CONNECT"
+    },
+    {
+        "Id":  "2106",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_SUIT",
+        "English":  "SUIT"
+    },
+    {
+        "Id":  "2107",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_STRAIGHT",
+        "English":  "STRAIGHT"
+    },
+    {
+        "Id":  "2108",
+        "Key":  "INGAME_STUNT_ROYALFLUSH_FLUSH",
+        "English":  "FLUSH"
+    },
+    {
+        "Id":  "2116",
+        "Key":  "INGAME_CRASHCAM_FOLLOWCAR",
+        "English":  "CAR CAM"
+    },
+    {
+        "Id":  "2117",
+        "Key":  "INGAME_CRASHCAM_FOLLOWPLAYER",
+        "English":  "DRIVER CAM"
+    },
+    {
+        "Id":  "2119",
+        "Key":  "INGAME_WRECKED",
+        "English":  "IS WRECKED"
+    },
+    {
+        "Id":  "2120",
+        "Key":  "INGAME_WRECKED_PLAYER",
+        "English":  "YOU\u0027RE WRECKED!"
+    },
+    {
+        "Id":  "2122",
+        "Key":  "INGAME_FINALLAP",
+        "English":  "FINAL LAP!"
+    },
+    {
+        "Id":  "2123",
+        "Key":  "TITLE_FLATOUT2",
+        "English":  "FlatOut 2"
+    },
+    {
+        "Id":  "2124",
+        "Key":  "INGAME_PAUSED",
+        "English":  "PAUSED"
+    },
+    {
+        "Id":  "2125",
+        "Key":  "ICON_REPLAY_PLAY",
+        "English":  "PLAY"
+    },
+    {
+        "Id":  "2126",
+        "Key":  "ICON_REPLAY_FASTFORWARD",
+        "English":  "FAST FORWARD"
+    },
+    {
+        "Id":  "2127",
+        "Key":  "ICON_BACKTOLOBBY",
+        "English":  "BACK TO LOBBY"
+    },
+    {
+        "Id":  "2128",
+        "Key":  "INGAME_START_NEXT_ROUND",
+        "English":  "START NEXT ROUND"
+    },
+    {
+        "Id":  "2129",
+        "Key":  "ICON_REPLAY_SLOWMOTION",
+        "English":  "SLOW MOTION"
+    },
+    {
+        "Id":  "2130",
+        "Key":  "INGAME_NEXT_PLAYER",
+        "English":  "NEXT PLAYER"
+    },
+    {
+        "Id":  "2131",
+        "Key":  "INGAME_START_RACE",
+        "English":  "START RACE"
+    },
+    {
+        "Id":  "2132",
+        "Key":  "TITLE_CREATEPROFILE",
+        "English":  "CREATE PROFILE"
+    },
+    {
+        "Id":  "2138",
+        "Key":  "TITLE_REWARD",
+        "English":  "REWARD:"
+    },
+    {
+        "Id":  "2139",
+        "Key":  "INGAME_OPPONENT_DISQUALIFIED",
+        "English":  "RAN OUT OF TIME"
+    },
+    {
+        "Id":  "2140",
+        "Key":  "INGAME_PLAYER_DISQUALIFIED",
+        "English":  "OUT OF TIME"
+    },
+    {
+        "Id":  "2141",
+        "Key":  "INGAME_DERBY_INSTRUCTIONS",
+        "English":  "Welcome to the derby! Earn points from crashes, wrecking and ultimately by surviving. Remember to hit something before contact timer runs out or you\u0027ll be disqualified!"
+    },
+    {
+        "Id":  "2154",
+        "Key":  "INGAME_MENU_ITEM_RETRY_STUNT",
+        "English":  "RETRY STUNT"
+    },
+    {
+        "Id":  "2155",
+        "Key":  "INGAME_MENU_TITLE_RETRY_STUNT",
+        "English":  "RETRY STUNT"
+    },
+    {
+        "Id":  "2156",
+        "Key":  "INGAME_MENU_ITEM_RETRY_DERBY",
+        "English":  "RETRY DERBY"
+    },
+    {
+        "Id":  "2157",
+        "Key":  "INGAME_MENU_TITLE_RETRY_DERBY",
+        "English":  "RETRY DERBY"
+    },
+    {
+        "Id":  "2158",
+        "Key":  "INGAME_STUNTRESULTS_TITLE",
+        "English":  "STUNT RESULTS"
+    },
+    {
+        "Id":  "2159",
+        "Key":  "INGAME_DERBYRESULTS_TITLE",
+        "English":  "DERBY RESULTS"
+    },
+    {
+        "Id":  "2160",
+        "Key":  "INGAME_EVENTRESULTS_TITLE",
+        "English":  "EVENT RESULTS"
+    },
+    {
+        "Id":  "2161",
+        "Key":  "INGAME_START_DERBY",
+        "English":  "START DERBY"
+    },
+    {
+        "Id":  "2162",
+        "Key":  "INGAME_START_STUNT",
+        "English":  "START STUNT"
+    },
+    {
+        "Id":  "2163",
+        "Key":  "INGAME_MENU_ITEM_CONTINUE_STUNT",
+        "English":  "CONTINUE STUNT"
+    },
+    {
+        "Id":  "2164",
+        "Key":  "INGAME_MENU_ITEM_CONTINUE_DERBY",
+        "English":  "CONTINUE DERBY"
+    },
+    {
+        "Id":  "2176",
+        "Key":  "INGAME_QUITRACE",
+        "English":  "QUIT RACE"
+    },
+    {
+        "Id":  "2177",
+        "Key":  "INGAME_QUITDERBY",
+        "English":  "QUIT DERBY"
+    },
+    {
+        "Id":  "2178",
+        "Key":  "INGAME_QUITSTUNT",
+        "English":  "QUIT STUNT"
+    },
+    {
+        "Id":  "2179",
+        "Key":  "INGAME_CONTINUECUP",
+        "English":  "CONTINUE CUP"
+    },
+    {
+        "Id":  "2180",
+        "Key":  "INGAME_BACKTOMENU",
+        "English":  "BACK TO MENU"
+    },
+    {
+        "Id":  "2181",
+        "Key":  "UI_COLOUR",
+        "English":  "COLOUR"
+    },
+    {
+        "Id":  "2182",
+        "Key":  "GARAGE_SELL_CAR_LASTCAR",
+        "English":  "You cannot sell your last car."
+    },
+    {
+        "Id":  "2183",
+        "Key":  "TITLE_EXTRAS_ENTERCODE",
+        "English":  "Enter Code"
+    },
+    {
+        "Id":  "2185",
+        "Key":  "MENU_KEYBOARD_SPACE",
+        "English":  "SPACE"
+    },
+    {
+        "Id":  "2193",
+        "Key":  "TITLE_SELECT_EVENT",
+        "English":  "SELECT EVENT"
+    },
+    {
+        "Id":  "2194",
+        "Key":  "TITLE_SELECT_DERBY",
+        "English":  "SELECT DERBY"
+    },
+    {
+        "Id":  "2196",
+        "Key":  "GARAGE_SELL_CAR_CURRENTCAR",
+        "English":  "You cannot sell the car you are currently using in a cup."
+    },
+    {
+        "Id":  "2200",
+        "Key":  "INGAME_BOWLING_PINS",
+        "English":  "PINS"
+    },
+    {
+        "Id":  "2201",
+        "Key":  "INGAME_CURRENT_STANDINGS",
+        "English":  "CURRENT STANDINGS"
+    },
+    {
+        "Id":  "2208",
+        "Key":  "ICON_MULTIPLAYER_PC",
+        "English":  "ONLINE"
+    },
+    {
+        "Id":  "2211",
+        "Key":  "UI_CHAT",
+        "English":  "CHAT"
+    },
+    {
+        "Id":  "2212",
+        "Key":  "TITLE_CHAT",
+        "English":  "CHAT"
+    },
+    {
+        "Id":  "2213",
+        "Key":  "ICON_VOICE_SETTINGS",
+        "English":  "VOICE SETTINGS"
+    }
+]

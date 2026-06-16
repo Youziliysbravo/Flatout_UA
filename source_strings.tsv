@@ -1,0 +1,2233 @@
+Id	Key	English
+0	PS2_NET_YES	YES
+1	PS2_NET_NO	NO
+2	PS2_NET_OK	OK
+3	PS2_NET_NO_ADAPTER	No network adaptor (Ethernet/modem) (for PlayStation®2) detected. You will not be able to play this title online.
+4	PS2_NET_CONNECTION_LOST	Connection to network lost. Please try again.
+5	PS2_NET_REBOOT_REQUIRED	A reboot is required to load this network configuration.
+6	PS2_NET_CONNECTION_TIMED_OUT	Connection timed out. Please try connecting again at a later time.
+7	PS2_NET_ERROR_CONFIGURATION	Error in the network configuration. Please check your network configuration and try again.
+8	PS2_NET_CABLE_DISCONNECTED	The network cable is not connected. Please check your network cables and try again.
+9	PS2_NET_COULD_NOT_AUTH	Could not authenticate user ID and password. Please check your network configuration and try again.
+10	PS2_NET_LAUNCH_NETGUI	EDIT NETWORK CONFIGURATION
+11	PS2_NET_CORRUPT_NETCONF	This Your Network Configuration file is corrupt and cannot be used. Select 'Edit Network Configuration' to correct the problem (all your unsaved progress will be lost).
+12	PS2_NET_WRONG_CONSOLE	This Your Network Configuration file was created on another console and cannot be used. Select 'Edit Network Configuration' to create a new one (all your unsaved progress will be lost).
+13	PS2_NET_CONF_NOT_FOUND	Your Network Configuration file was not found. Please insert a memory card (8MB)(for PlayStation®2) with a Your Network Configuration file into MEMORY CARD slot 1, or select 'Edit Network Configuration' to create a new one (all your unsaved progress will be lost).
+14	PS2_NET_DNS_TRY_AGAIN	There was no response from the DNS server. Please check your network configuration.
+15	PS2_NET_DNS_NO_RECOVERY	There was an error in the response from the DNS server. Please check your network configuration.
+16	PS2_NET_DNS_NO_DATA	There was an error in the response from the DNS server. Please check your network configuration.
+17	PS2_NET_DNS_OTHERS	There was a DNS error. Please check your network configuration.
+18	PS2_NET_EISCONN	Connection to the DNAS server failed.
+19	PS2_NET_ETIMEOUT	Connection timed out. Please try connecting again at a later time.
+20	PS2_NET_ECONNREFUSED	Connection to the DNAS server failed.
+21	PS2_NET_ENETUNREACH	Connection to the DNAS server failed.
+22	PS2_NET_ENOTCONN	Connection to the DNAS server failed.
+23	PS2_NET_ENOBUFS	There was a connection error.
+24	PS2_NET_EMFILE	There was a connection error.
+25	PS2_NET_EBADF	There was a connection error.
+26	PS2_NET_EINVAL	There was a connection error.
+27	PS2_NET_OTHERS	There was a connection error.
+28	PS2_NET_ECONNRESET	Connection to the DNAS server failed.
+29	PS2_GLUE_ABORT	Network connection has been aborted.
+30	PS2_DNAS2_UNEXPECTED	An authentication error has occurred.
+31	PS2_DNAS2_SS_SERVER_BUSY	The network authentication server is busy. Please try again later.
+32	PS2_DNAS2_SS_BEFORE_SERVICE	This software title is not in service.
+33	PS2_DNAS2_SS_OUT_OF_SERVICE	This software title is not in service.
+34	PS2_DNAS2_SS_END_OF_SERVICE	The network authentication server is not in service.
+35	PS2_DNAS2_SS_SESSION_TIME_OUT	Connection to the network authentication server has timed out. Please try again later.
+36	PS2_DNAS2_SS_INVALID_SERVER	A network authentication system error has occurred.
+37	PS2_DNAS2_SS_INTERNAL_ERROR	A network authentication system error has occurred.
+38	PS2_DNAS2_SS_EXTERNAL_ERROR	A network authentication system error has occurred.
+39	PS2_DNAS2_SS_INVALID_PS2	A PlayStation®2 hardware information error has occurred.
+40	PS2_DNAS2_SS_INVALID_MEDIA	A PlayStation®2 disc information error has occurred.
+41	PS2_DNAS2_SS_INVALID_AUTHDATA	A PlayStation®2 disc information error has occurred.
+42	PS2_DNAS2_SS_INVALID_HDD_BINDING	A PlayStation®2 hardware information error has occurred.
+43	PS2_DNAS_HEADER	DNAS Error (%i)
+44	PROFILE_SAVING_PS2	Saving data. Do not remove memory card (8MB)(for PlayStation®2), controller, or reset / switch off the console.
+45	PROFILE_SAVE_SUCCESSFUL	SAVE SUCCESSFUL.
+46	PROFILE_SAVE_PS2UNFORMAT	Memory card (8MB) (for PlayStation®2) in MEMORY CARD slot 1 is unformatted. Format memory card (8MB) (for PlayStation®2)?
+47	PROFILE_SAVE_PS2FORMAT	Formatting memory card (8MB) (for PlayStation®2) in MEMORY CARD slot 1. Do not remove memory card (8MB) (for PlayStation®2), controller, or reset/switch off console.
+48	PROFILE_SAVE_FAILED	Save failed! Check memory card (8MB) (for PlayStation®2) in MEMORY CARD slot 1 and please try again.
+49	PROFILE_NOTENOUGHSPACE_PS2	Insufficient free space on memory card (8MB) (for PlayStation®2) in MEMORY CARD slot 1. FlatOut 2 requires %dKB of free space to save data.
+50	PROFILE_NOMEMORYCARD_AUTOSAVE_WARNING	No memory card (8MB) (for PlayStation®2) inserted in MEMORY CARD slot 1. FlatOut 2 uses an Autosave feature. Insertion of a memory card (8MB) (for PlayStation®2) beyond this point may cause data to be overwritten.
+51	PROFILE_YES	YES
+52	PROFILE_NO	NO
+53	PROFILE_NOMEMORY	memory card (8MB) (for PlayStation®2) not found in MEMORY CARD slot 1.
+54	PROFILE_SAVING	SAVING...
+55	PROFILE_DISABLE_AUTOSAVE	DISABLE AUTOSAVE
+56	PROFILE_MEMORYCARD_CHANGED_PS2	DATA HAS CHANGED. OVERWRITE PREVIOUS DATA?
+57	PROFILE_LOADING_PS2	Loading data. Do not remove memory card (8MB)(for PlayStation®2), controller, or reset/switch off the console.
+58	PROFILE_LOAD_FAILED	Load failed! Check memory card (8MB) (for PlayStation®2) in MEMORY CARD slot 1 and please try again.
+59	PROFILE_LOAD_SUCCESSFUL	LOAD SUCCESSFUL.
+60	PROFILE_FORMAT_SUCCESSFUL	FORMAT SUCCESSFUL.
+61	PROFILE_FORMAT_FAILED	Format failed! Please check memory card (8MB) (for PlayStation®2) in MEMORY CARD slot 1 and try again.
+62	PROFILE_CORRUPTED_SAVE_OVERWRITE_CONFIRM_PS2	The saved game may be corrupted and must be overwritten to save your current game progression. Do you want to continue?
+63	PROFILE_CORRUPTED_SAVE_OVERWRITE_CONFIRM_XBOX	Savegame appears to be damaged and cannot be used. Press A to continue.
+64	PROFILE_SAVING_XBOX_FREE	Your Xbox doesn't have enough space to save games. You need to free %d more blocks. Press A to continue without saving or B to start the dashboard.
+65	AUTH_NOTSIGNEDIN	Not Signed In
+66	AUTH_SIGNEDIN	Signed In: 
+67	AUTH_ONLINETASK_RUNNING	Signing In...
+68	AUTH_SILENT_LOGON_DISABLED	Not Signed In
+69	AUTH_SILENT_LOGON_PASSCODE_REQUIRED	Not Signed In: Pass code Needed
+70	AUTH_SIGNIN_FAILED	Sign-In Failed
+71	LIVE_FRIEND_OPTIONS	FRIEND OPTIONS
+72	LIVE_FRIEND_PLAYEROPTIONS	PLAYER OPTIONS
+73	LIVE_FRIEND_OK	OK
+74	LIVE_FRIEND_YES	YES
+75	LIVE_FRIEND_NO	NO
+76	LIVE_FRIEND_TOJOIN_1	To join, insert the 
+77	LIVE_FRIEND_TOJOIN_2	 disc.
+78	LIVE_FRIEND_REMOVE_LIST	Are you sure you want to remove this player from your Friends List?
+79	LIVE_FRIEND_REQUEST_RECEIVED	Friend request received
+80	LIVE_FRIEND_REQUEST_SENT	Friend request sent
+81	LIVE_FRIEND_WANTS	Wants to play
+82	LIVE_FRIEND_INVITED	Invited to play
+83	LIVE_FRIEND_PLAYING	Playing 
+84	LIVE_FRIEND_AVAILABLE	Available in 
+85	LIVE_FRIEND_OFFLINE	Offline
+86	LIVE_FRIEND_VOICE	Voice: 
+87	LIVE_FRIEND_ON	On
+88	LIVE_FRIEND_OFF	Off
+89	LIVE_FRIEND_ONLINE	Online
+90	LIVE_FRIEND_REQUEST_ACCEPT	ACCEPT FRIEND REQUEST
+91	LIVE_FRIEND_REQUEST_DECLINE	DECLINE FRIEND REQUEST
+92	LIVE_FRIEND_REQUEST_BLOCK	BLOCK FRIEND REQUESTS FROM PLAYER
+93	LIVE_FRIEND_VOICEMESSAGE	LISTEN TO VOICE MESSAGE
+94	LIVE_FRIEND_REQUEST_CANCEL	CANCEL FRIEND REQUEST
+95	LIVE_FRIEND_INVITE_ACCEPT	ACCEPT GAME INVITE
+96	LIVE_FRIEND_INVITE_DECLINE	DECLINE GAME INVITE
+97	LIVE_FRIEND_INVITE_CANCEL	CANCEL GAME INVITE
+98	LIVE_FRIEND_JOIN	JOIN FRIEND
+99	LIVE_FRIEND_INVITE_SEND_VOICE	SEND GAME INVITE WITH VOICE MESSAGE
+100	LIVE_FRIEND_INVITE_SEND	SEND GAME INVITE
+101	LIVE_FRIEND_REMOVE	REMOVE FRIEND
+102	LIVE_FRIEND_REQUEST_SEND	SEND FRIEND REQUEST
+103	LIVE_FRIEND_REQUEST_SEND_VOICE	SEND FRIEND REQUEST WITH VOICE MESSAGE
+104	LIVE_FRIEND_FEEDBACK	SEND FEEDBACK
+105	LIVE_FRIEND_UNMUTE	UNMUTE PLAYER
+106	LIVE_FRIEND_MUTE	MUTE PLAYER
+107	LIVE_FRIEND_SELECT	SELECT
+108	LIVE_FRIEND_BACK	BACK
+109	LIVE_FRIEND_NAME	NAME: 
+110	LIVE_FRIEND_BLOCK	Are you sure you want to permanently block friend requests from this player?
+111	LIVE_FRIEND_STATUS	STATUS: 
+112	LIVE_FRIENDS_REQUEST_RECEIVED	Friend request received 
+113	LIVE_FRIENDS_REQUEST_SENT	Friend request sent 
+114	LIVE_FRIENDS_GAMERTAG	GAMERTAG:
+115	LIVE_FRIENDS_GAME	GAME:
+116	LIVE_FRIENDS_VOICE	VOICE:
+117	LIVE_FRIENDS_STATUS	STATUS:
+118	LIVE_FRIENDS_FRIENDS	FRIENDS
+119	LIVE_FRIENDS_OPTIONS	OPTIONS
+120	LIVE_FRIENDS_BACK	BACK
+121	LIVE_FRIENDS_EMPTY	Your friends list is empty.
+122	LIVE_FRIENDS_OK	OK
+123	LIVE_LIVEPROFILE_BACK	BACK
+124	LIVE_PLAYERS_REQUEST_RECEIVED	Friend request received
+125	LIVE_PLAYERS_REQUEST_SENT	Friend request sent
+126	LIVE_PLAYERS_WANTS	Wants to play
+127	LIVE_PLAYERS_INVITED	Invited to play
+128	LIVE_PLAYERS_PLAYING	Playing
+129	LIVE_PLAYERS_GAMETITLE	FLATOUT
+130	LIVE_PLAYERS_OPTIONS	OPTIONS
+131	LIVE_PLAYERS_ONLINE	Online
+132	LIVE_PLAYERS_OFFLINE	Offline
+133	LIVE_PLAYERS_ON	On
+134	LIVE_PLAYERS_OFF	Off
+135	LIVE_PLAYERS_GAMERTAG	GAMERTAG:
+136	LIVE_PLAYERS_GAME	GAME:
+137	LIVE_PLAYERS_VOICE	VOICE:
+138	LIVE_PLAYERS_STATUS	STATUS:
+139	LIVE_PLAYERS_TITLE	PLAYERS LIST
+140	LIVE_PLAYERS_BACK	BACK
+141	LIVE_PLAYERS_EMPTY	The players list is empty.
+142	LIVE_PLAYERS_OK	OK
+143	LIVE_FEEDBACK_CONFIRMATION	Are you sure you want to send this feedback?
+144	LIVE_FEEDBACK_GOOD	Good Attitude
+145	LIVE_FEEDBACK_GREAT	Great Session
+146	LIVE_FEEDBACK_BAD	Bad Name
+147	LIVE_FEEDBACK_CHEAT	Cheating
+148	LIVE_FEEDBACK_SCREAM	Screaming
+149	LIVE_FEEDBACK_THREATS	Threats or Harassment
+150	LIVE_FEEDBACK_CURSING	Cursing or Lewdness
+151	LIVE_FEEDBACK_OFFENSIVE	Offensive message
+152	LIVE_FEEDBACK_TITLE	PLAYER FEEDBACK
+153	LIVE_FEEDBACK_SEND	SEND FEEDBACK
+154	LIVE_FEEDBACK_BACK	BACK
+155	LIVE_FEEDBACK_YES	YES
+156	LIVE_FEEDBACK_NO	NO
+157	LIVE_VOICE_LISTEN	LISTEN TO VOICE MESSAGE
+158	LIVE_VOICE_SELECT	SELECT
+159	LIVE_VOICE_BACK	BACK
+160	LIVE_VOICE_SEND_VOICE	SEND VOICE MESSAGE
+161	LIVE_VOICE_SEND_MESSAGE	SEND MESSAGE
+162	LIVE_VOICE_SEND_FEEDBACK	SEND FEEDBACK
+163	LIVE_VOICE_MESSAGE	VOICE MESSAGE
+164	LIVE_VOICE_FROM	FROM: 
+165	LIVE_VOICE_TO	TO: 
+166	LIVE_VOICE_SUBJECT	SUBJECT: 
+167	LIVE_VOICE_INVITE	Game Invite
+168	LIVE_VOICE_FRIENDS	Friends Request
+169	LIVE_VOICE_FAILED	Voice message download failed.
+170	LIVE_VOICE_OK	OK
+171	LIVE_LOST	Connection to XBOX Live lost. Please sign in again.
+172	LIVE_OK	OK
+173	LIVE_SAMEACCOUNT	You were signed out of XBOX Live because another person signed in using your account.
+174	LIVELOBBY_YES	YES
+175	LIVELOBBY_NO	NO
+176	LIVEOPTIONS_TITLE	XBOX LIVE OPTIONS
+177	LIVEOPTIONS_SELECT	SELECT
+178	LIVEOPTIONS_BACK	BACK
+179	LIVEOPTIONS_APPEAR	APPEAR OFFLINE
+180	LIVEOPTIONS_YES	YES
+181	LIVEOPTIONS_NO	NO
+182	LIVEOPTIONS_VOICE	VOICE THROUGH SPEAKERS
+183	LIVEOPTIONS_FRIENDS	FRIENDS LIST
+184	LIVEOPTIONS_PLAYERS	PLAYERS LIST
+185	LIVEOPTIONS_SAVE	SAVE CHANGES
+186	MENU_TEXT_DISPLAYMODE_TESTSCREEN_INFO_PS2	If the image is displayed in colour and without errors, you can play in 60hz mode.
+187	MENU_ITEM_DISPLAYMODE_BACK_PS2	BACK
+188	MENU_TITLE_DISPLAYMODE_A_PS2	THIS GAME SUPPORTS 60HZ MODE.
+189	MENU_TITLE_DISPLAYMODE_B_PS2	CHOOSE YOUR PREFERRED DISPLAY MODE.
+190	MENU_ITEM_DISPLAYMODE_50_PS2	50HZ
+191	MENU_ITEM_DISPLAYMODE_60_PS2	60HZ
+192	MENU_ITEM_DISPLAYMODE_TEST_PS2	TEST
+193	MENU_TEXT_DISPLAYMODE_INFO_A_PS2	Can be viewed with all pal television sets.
+194	MENU_TEXT_DISPLAYMODE_INFO_B_PS2	Requires a television set that supports ntsc signal.
+195	MENU_TEXT_DISPLAYMODE_INFO_C_PS2	If the displayed test image is black and white, your television set is not fitted to display ntsc signal. if the displayed image is in colour and there are no anomalies in the picture, your television set can handle ntsc mode.
+196	MENU_ITEM_DISPLAYMODE_ACCEPT_PS2	ACCEPT
+197	MENU_TITLE_LANGUAGE_SELECT_PS2	SELECT YOUR LANGUAGE
+198	MENU_ITEM_LANGUAGE_ENGLISH_PS2	ENGLISH
+199	MENU_ITEM_LANGUAGE_GERMAN_PS2	DEUTSCH
+200	MENU_ITEM_LANGUAGE_FRANCE_PS2	FRANÇAIS
+201	MENU_ITEM_LANGUAGE_SPAIN_PS2	ESPAÑOL
+202	MENU_ITEM_LANGUAGE_ITALY_PS2	ITALIANO
+203	MENU_ITEM_LANGUAGE_ACCEPT_PS2	ACCEPT
+204	INGAME_RACERESULTS_DNF_TEXT	DNF
+205	INGAME_RACERESULTS_TITLE	RACE RESULTS
+206	INGAME_RACERESULTS_DRIVER_TITLE	DRIVER
+207	INGAME_RACERESULTS_CARMODEL_TITLE	CAR MODEL
+208	INGAME_RACERESULTS_DERBY_TIME_TITLE	DESTRUCTION TIME
+209	INGAME_RACERESULTS_TOTAL_TIME_TITLE	TOTAL TIME
+210	INGAME_RACERESULTS_TIMETRIAL_TITLE	RESULTS
+211	INGAME_RACERESULTS_BEST_LAP_TITLE	BEST LAP
+212	INGAME_RACERESULTS_LAP_TIMES_TITLE	LAP TIMES
+213	INGAME_MENU_TITLE_PAUSED	PAUSED
+214	INGAME_MENU_ITEM_CONTINUE_EVENT	CONTINUE EVENT
+215	INGAME_MENU_ITEM_CONTINUE_RACE	CONTINUE RACE
+216	INGAME_MENU_ITEM_RETRY_EVENT	RETRY EVENT
+217	INGAME_MENU_ITEM_RETRY_RACE	RETRY RACE
+218	INGAME_MENU_TITLE_RETRY_RACE	RETRY RACE
+219	INGAME_MENU_TITLE_RETRY_TIMETRIAL	RETRY TIME TRIAL
+220	INGAME_MENU_ITEM_SOUND_OPTIONS	SOUND OPTIONS
+221	INGAME_MENU_TITLE_SOUND_OPTIONS	SOUND OPTIONS
+222	INGAME_MENU_ITEM_OPTIONS_MUSIC_VOLUME	MUSIC VOLUME
+223	INGAME_MENU_ITEM_OPTIONS_SFX_VOLUME	SFX VOLUME
+224	INGAME_MENU_ITEM_BACK	BACK
+225	INGAME_MENU_ITEM_EXIT_TO_MENU	EXIT TO MENU
+226	INGAME_MENU_TITLE_EXIT_TO_MENU	EXIT TO MENU
+227	INGAME_MENU_ITEM_CONFIRMATION_NO	NO
+228	INGAME_MENU_ITEM_CONFIRMATION_YES	YES
+229	INGAME_MENU_TITLE_RACE_START	RACE START
+230	INGAME_MENU_TEXT_BUTTON_TO_START_XBOX	START
+231	INGAME_MENU_TEXT_BUTTON_TO_START_PC	PRESS ENTER TO START
+232	INGAME_MENU_TEXT_BUTTON_TO_RETURN_PC	PRESS ENTER TO RETURN
+233	INGAME_MENU_TEXT_BUTTON_TO_QUIT_PC	PRESS ENTER TO QUIT
+234	INGAME_MENU_TEXT_BUTTON_TO_QUIT_XBOX	QUIT
+235	INGAME_MENU_TEXT_BUTTON_TO_RETURN_XBOX	RETURN
+236	INGAME_MENU_TEXT_NETWORK_NO_OTHER_PLAYERS_PS2	No other players in the game. check your network connection.
+237	INGAME_MENU_TEXT_NETWORK_HOST_DISCONNECTED_PS2	Connection to host lost. check your network connection.
+238	INGAME_MENU_TEXT_BUTTON_TO_RETURN_PS2	RETURN
+239	INGAME_MENU_TEXT_BUTTON_TO_QUIT_PS2	QUIT
+240	INGAME_MENU_TEXT_BUTTON_TO_START_PS2	START
+241	INGAME_MENU_TEXT_NETWORK_WAITING_FOR_PLAYERS_TO_FINISH	WAITING FOR OTHER PLAYERS TO FINISH
+242	INGAME_MENU_TEXT_NETWORK_WAITING_FOR_PLAYERS	WAITING FOR PLAYERS...
+243	INGAME_MENU_TEXT_NETWORK_WAITING_FOR_HOST	WAITING FOR HOST...
+244	INGAME_MENU_TEXT_NETWORK_HOST_DISCONNECTED	THE HOST DISCONNECTED.
+245	INGAME_MENU_TEXT_NETWORK_NO_OTHER_PLAYERS	NO OTHER PLAYERS IN THE GAME.
+246	INGAME_MENU_TEXT_NETWORK_UPLOADING_RESULTS	UPLOADING RACE RESULTS...
+247	INGAME_MENU_TEXT_NETWORK_EXIT_CONFIRMATION	ARE YOU SURE YOU WANT TO EXIT THE SESSION?
+248	INGAME_RESULTS	RESULTS
+249	INGAME_STUNTINFO_TITLE_AWARDS	AWARDS
+250	INGAME_STUNTINFO_CONTINUE	CONTINUE
+251	INGAME_TITLE_INFO_DERBY	DESTRUCTION DERBY
+252	INGAME_TEXT_INFO_DERBY	YOU CAN ONLY WIN THE DERBY BY DESTROYING ALL THE OTHER CARS. YOUR REWARD DEPENDS ON THE AMOUNT OF TIME YOU SPEND ON DESTROYING ALL THE OTHER CARS. THE LONGER IT TAKES, THE SMALLER THE REWARD. YOUR NITRO METER INDICATES THE DAMAGE YOUR CAR RECEIVES. YOU LOSE IF THE DAMAGE REACHES THE TOP OF THE METER.
+253	INGAME_TITLE_INFO_DAMAGE	DAMAGE
+254	INGAME_STUNTINFO_TITLE_LONGJUMP	LONGJUMP
+255	INGAME_STUNTINFO_TITLE_DARTS	DARTS
+256	INGAME_STUNTINFO_TITLE_BOWLING	BOWLING
+257	INGAME_STUNTINFO_TITLE_HIGHJUMP	HIGHJUMP
+258	INGAME_STUNTINFO_TITLE_CLOWN	CLOWN
+259	INGAME_STUNTINFO_TITLE_BULLSEYE	BULLSEYE
+260	INGAME_TITLE_INFO_ANGLE	ANGLE
+261	FRIEND_EXITGAME	This will end the current game and your current race progress will be lost. Are you sure ?
+262	PROFILE_LOADING_XBOX_DAMAGED	SAVEGAME APPEARS TO BE DAMAGED AND CANNOT BE USED. PRESS A TO CONTINUE.
+263	PC_CONTROLLER_KEYBOARD	KEYBOARD
+264	INGAME_SCORE_UNIT_YARDS	YARDS
+265	LIVE_FRIEND_TOO_MANY	You already have 100 Friends. You need to remove a Friend before you can add a new Friend.
+266	UPGRADE_CAT_ENGINE	ENGINE
+267	UPGRADE_CAT_ENGINE_DESC	Engine upgrades improve power output, strength and engine responsiveness in race conditions.
+268	UPGRADE_CAT_GEARBOX	GEARBOX
+269	UPGRADE_CAT_GEARBOX_DESC	A key element for delivering power efficiently. Reduces power loss and gives increased strength.
+270	UPGRADE_CAT_EXHAUST	EXHAUST
+271	UPGRADE_CAT_EXHAUST_DESC	Improving exhaust flow is one of the best known ways for increasing engine power.
+272	UPGRADE_CAT_SUSPENSION	SUSPENSION
+273	UPGRADE_CAT_SUSPENSION_DESC	Suspension is vital for keeping the car under control in the most extreme situations.
+274	UPGRADE_CAT_TIRESBRAKES	TIRES & BRAKES
+275	UPGRADE_CAT_TIRESBRAKES_DESC	Power requires control. Better tires and brakes mean better handling and stopping power.
+276	UPGRADE_CAT_BODY	BODY
+277	UPGRADE_CAT_BODY_DESC	Preparing the car body for racing reduces weight and increases strength.
+278	UPGRADE_PORTPOLISH	PORT AND POLISH
+279	UPGRADE_PORTPOLISH_DESC	Optimizing the exhaust flow from the cylinder heads and reducing the friction it faces.
+280	UPGRADE_ENGINEBALANCING	PORT & POLISH / ENGINE BALANCING
+281	UPGRADE_ENGINEBALANCING_DESC	A properly balanced engine runs smoothly and efficiently, so reducing power loss. 
+282	UPGRADE_CHIP	CHIP & DIS
+283	UPGRADE_CHIP_DESC	A re-programmed engine control unit with digital injection control boosts both power and torque.
+284	UPGRADE_DIS	DIS
+285	UPGRADE_DIS_DESC	Digital injection control boosts power and torque through highly controlled fuel combustion.
+286	UPGRADE_FUELSTOCK	MODIFIED FUEL KIT
+287	UPGRADE_FUELSTOCK_DESC	Fuel kit delivers more fuel for the engine, increasing engine power and torque.
+288	UPGRADE_FUELRACING	RACING FUEL KIT
+289	UPGRADE_FUELRACING_DESC	Race-prepped fuel kit, increases engine power and torque even further for racing.
+290	UPGRADE_FUELPRO	FUEL & FILTER KIT
+291	UPGRADE_FUELPRO_DESC	Fuel & filter kit delivers more fuel and cleaner air for the engine, increasing engine power.
+292	UPGRADE_FILTERSTOCK	MODIFIED FILTER KIT
+293	UPGRADE_FILTERSTOCK_DESC	Kit consisting of filters for air, fuel and oil help with power output and reduces wear.
+294	UPGRADE_FILTERRACING	RACING FILTER KIT
+295	UPGRADE_FILTERRACING_DESC	Race filter kit helps the engine deliver more power through improved air and fuel flow.
+296	UPGRADE_FILTERPRO	PRO FILTER KIT
+297	UPGRADE_FILTERPRO_DESC	Professional filter kit optimizes the air and fuel flow while surviving harshest conditions.
+298	UPGRADE_TUNINGSTOCK	MODIFIED TUNING KIT
+299	UPGRADE_TUNINGSTOCK_DESC	Tuning kit improves overall engine performance.
+300	UPGRADE_TUNINGRACING	RACING TUNING KIT
+301	UPGRADE_TUNINGRACING_DESC	Racing tuning kit is designed to give you that extra edge over your opponents.
+302	UPGRADE_TUNINGPRO	PRO TUNING KIT
+303	UPGRADE_TUNINGPRO_DESC	Professional level tuning for your race engine optimizes engine power and torque.
+304	UPGRADE_TURBOSTOCK	MODIFIED TURBO
+305	UPGRADE_TURBOSTOCK_DESC	Turbocharger to deliver more power from your engine.
+306	UPGRADE_TURBORACING	RACING TURBO
+307	UPGRADE_TURBORACING_DESC	Race-class lightweight turbocharger designed to deliver significantly more power.
+308	UPGRADE_TURBOPRO	PRO TURBO
+309	UPGRADE_TURBOPRO_DESC	Professional level turbocharger for the highest level of racing.
+310	UPGRADE_TURBOKITSTOCK	MODIFIED TURBO KIT
+311	UPGRADE_TURBOKITSTOCK_DESC	Turbocharger to deliver more power from your engine.
+312	UPGRADE_TURBOKITRACING	RACING TURBO KIT
+313	UPGRADE_TURBOKITRACING_DESC	Race-class lightweight turbocharger designed to deliver significantly more power.
+314	UPGRADE_TURBOKITPRO	PRO TURBO KIT
+315	UPGRADE_TURBOKITPRO_DESC	Special professional level turbocharger for the highest level of racing.
+316	UPGRADE_NITRO1	NITRO KIT 1
+317	UPGRADE_NITRO1_DESC	Nitrous oxide system upgrade gives increased boost.
+318	UPGRADE_NITRO2	NITRO KIT 2
+319	UPGRADE_NITRO2_DESC	The nozzle upgrade increases boost.
+320	UPGRADE_NITRO3	NITRO KIT 3 
+321	UPGRADE_NITRO3_DESC	Combined nozzle and pressure upgrade for nitrous oxide system increases boost.
+322	UPGRADE_GEARBOXSTOCK	MODIFIED GEARBOX
+323	UPGRADE_GEARBOXSTOCK_DESC	Improved gear meshing reduces friction, improving power throughput and strength.
+324	UPGRADE_GEARBOXRACING	RACING GEARBOX
+325	UPGRADE_GEARBOXRACING_DESC	Low friction lightweight gears improve power and strength.
+326	UPGRADE_GEARBOXPRO	PRO GEARBOX
+327	UPGRADE_GEARBOXPRO_DESC	The choice of professional racers this gearbox is constructed from lightweight alloys.
+328	UPGRADE_CLUTCHSTOCK	MODIFIED CLUTCH
+329	UPGRADE_CLUTCHSTOCK_DESC	Clutch disc upgrade, improved strength and slight RPM limit increase
+330	UPGRADE_CLUTCHRACING	RACING CLUTCH
+331	UPGRADE_CLUTCHRACING_DESC	Race-level clutch system introducing higher RPM's, strength and faster gear changes
+332	UPGRADE_CLUTCHPRO	CLUTCH & FLYWHEEL
+333	UPGRADE_CLUTCHPRO_DESC	Complete clutch & flywheel set allows sustained high RPM's and fast gear changes.
+334	UPGRADE_FLYWHEELSTOCK	MODIFIED FLYWHEEL
+335	UPGRADE_FLYWHEELSTOCK_DESC	Lighter flywheel allows for better engine response and RPM
+336	UPGRADE_FLYWHEELRACING	RACING FLYWHEEL
+337	UPGRADE_FLYWHEELRACING_DESC	Race-level flywheel is designed for the high-rev requirements of a race engine
+338	UPGRADE_FLYWHEELPRO	PRO FLYWHEEL
+339	UPGRADE_FLYWHEELPRO_DESC	Flywheel designed to withstand the harshest race conditions and engine requirements
+340	UPGRADE_EXHAUSTSTOCK	MODIFIED EXHAUST
+341	UPGRADE_EXHAUSTSTOCK_DESC	Modified exhaust system for reduced backpressure and increased engine power.
+342	UPGRADE_EXHAUSTRACING	RACING EXHAUST
+343	UPGRADE_EXHAUSTRACING_DESC	Racing exhaust designed for mid-level racing, introducing more power and torque.
+344	UPGRADE_EXHAUSTPRO	PRO EXHAUST
+345	UPGRADE_EXHAUSTPRO_DESC	Lightweight professional level exhaust system designed for high-power race engines.
+346	UPGRADE_MANIFOLDSTOCK	MODIFIED MANIFOLD
+347	UPGRADE_MANIFOLDSTOCK_DESC	Fit the exhaust manifold system to get maximum benefit from engine power upgrades.
+348	UPGRADE_MANIFOLDRACING	RACING MANIFOLD
+349	UPGRADE_MANIFOLDRACING_DESC	Exhaust and intake manifolds for race use reduce backpressure and optimize the exhaust flow.
+350	UPGRADE_MANIFOLDPRO	PRO MANIFOLD
+351	UPGRADE_MANIFOLDPRO_DESC	Lightweight racing manifolds provide minimal backpressure for pro-level contests.
+352	UPGRADE_SHOCKSSTOCK	MODIFIED SHOCKS
+353	UPGRADE_SHOCKSSTOCK_DESC	The basic shock absorber upgrade improves car handling.
+354	UPGRADE_SHOCKSRACING	RACING SHOCKS
+355	UPGRADE_SHOCKSRACING_DESC	Shock absorber set for designed for race use improves handling and stability.
+356	UPGRADE_SHOCKSPRO	PRO SHOCKS
+357	UPGRADE_SHOCKSPRO_DESC	Shock absorber and spring set, specially balanced for high speed handling stability.
+358	UPGRADE_ARBSTOCK	MODIFIED ANTI ROLL BARS
+359	UPGRADE_ARBSTOCK_DESC	Basic anti roll bar reduces body roll in cornering, adding stability and cornering speed.
+360	UPGRADE_ARBRACING	RACING ANTI ROLL BARS
+361	UPGRADE_ARBRACING_DESC	Anti roll bar for general race use, stiffer roll damping for improved cornering ability.
+362	UPGRADE_ARBPRO	PRO ANTI ROLL BARS
+363	UPGRADE_ARBPRO_DESC	Professional anti roll bar system provides maximum stiffness for the harshest driving.
+364	UPGRADE_TIRESSTOCK	MODIFIED TIRES
+365	UPGRADE_TIRESSTOCK_DESC	Added strength and grip from an improved rubber compound.
+366	UPGRADE_TIRESRACING	RACING TIRES
+367	UPGRADE_TIRESRACING_DESC	Race prepared tires give better grip for improved cornering speeds and braking.
+368	UPGRADE_TIRESPRO	PRO TIRES
+369	UPGRADE_TIRESPRO_DESC	Professional racing tires with maximum strength and grip for high-speed cornering.
+370	UPGRADE_BRAKESSTOCK	MODIFIED BRAKES
+371	UPGRADE_BRAKESSTOCK_DESC	Air-cooled brakes give better braking and added strength.
+372	UPGRADE_BRAKESRACING	RACING BRAKES
+373	UPGRADE_BRAKESRACING_DESC	Race-level brakes for aggressive racing tactics! These allow you to brake later into corners.
+374	UPGRADE_BRAKESPRO	PRO BRAKES
+375	UPGRADE_BRAKESPRO_DESC	Ceramic brakes for the toughest racing circuits provide maximum braking power and strength.
+376	UPGRADE_BODYSTOCK	MODIFIED BODY UPGRADE
+377	UPGRADE_BODYSTOCK_DESC	Basic steel-tube body upgrade increases strength - but adds weight.
+378	UPGRADE_BODYRACING	RACING BODY UPGRADE
+379	UPGRADE_BODYRACING_DESC	Body upgrade for race-level drivers constructed from a special steel alloy provides extra strength.
+380	UPGRADE_BODYPRO	PRO BODY UPGRADE
+381	UPGRADE_BODYPRO_DESC	Lightweight, high strength body upgrade. Maximum strength but minimal extra weight.
+382	UPGRADE_CHASSISSTOCK	MODIFIED CHASSIS
+383	UPGRADE_CHASSISSTOCK_DESC	Basic chassis upgrade provides stiffening and extra strength.
+384	UPGRADE_CHASSISRACING	RACING CHASSIS
+385	UPGRADE_CHASSISRACING_DESC	Improved chassis upgrade, stiff and durable for all the abuse you meet in races.
+386	UPGRADE_CHASSISPRO	PRO CHASSIS
+387	UPGRADE_CHASSISPRO_DESC	Professional level chassis upgrade using special metal alloys. Lightweight, yet very strong.
+388	UPGRADE_ROLLCAGESTOCK	MODIFIED ROLLCAGE
+389	UPGRADE_ROLLCAGESTOCK_DESC	Stiffer rollcage for added driver protection
+390	UPGRADE_ROLLCAGERACING	RACING ROLLCAGE
+391	UPGRADE_ROLLCAGERACING_DESC	Officially approved for race use, this rollcage is designed for racing enthusiasts
+392	UPGRADE_ROLLCAGEPRO	ROLLCAGE
+393	UPGRADE_ROLLCAGEPRO_DESC	Race-bred anti roll bar system, maximum stiffness for the harshest driving. 
+394	UPGRADE_BODYLWSTOCK	BASIC WEIGHT REDUCTION
+395	UPGRADE_BODYLWSTOCK_DESC	Basic weight reduction removes unnecessary weight from your car for improved handling and speed
+396	UPGRADE_BODYLWRACING	RACING WEIGHT REDUCTION
+397	UPGRADE_BODYLWRACING_DESC	Reducing weight to race-standards brings you an extra edge over the opponents
+398	UPGRADE_BODYLWPRO	WEIGHT REDUCTION
+399	UPGRADE_BODYLWPRO_DESC	Weight reduction by composite materials, this option is necessary for maximum overall performance.
+400	AI1_RACE_COMMENT	“Hey, that was some impressive driving, but I figure you could do better. Ever thought about tryin' to start a career?”
+401	AI2_RACE_COMMENT	"“Sheer luck, that's what your skill amounts to. Career drivin's a whole different ball game compared to this lil' Sunday drivin' school. I betcha you wouldn't last two seconds when it comes to real racin'."""
+402	AI3_RACE_COMMENT	 “Nice piece of driving back there. Keep your head straight and you'll go far. You've got the talent to make a career out for yourself so why not seize the chance?”
+403	AI4_RACE_COMMENT	"“Hah, that was some wild racin'! I'll reckon you'll go far if you ever end up gettin' into a career. Hey, it's worth a shot!"""
+404	AI5_RACE_COMMENT	“When you ever feel like racing for real, go for a career. With your talents, it won't do you much good, but smashing cockroaches like you is somethin' I'll be looking forward to.”
+405	AI6_RACE_COMMENT	“Heyy, good going there in the track. You could make it big by buildin' a career for yourself, but don't sweat it. Go pro when you feel like it, ain't no biggie.”
+406	AI7_RACE_COMMENT	"“That's… good driving lad! Not as good as me… but anyway. Maybe you oughta go for career in drivin'. You know, race cars and all that. For the money."""
+407	AI1_CUP_WIN_COMMENT1	“Not much of a challenge there, but it's good money nevertheless. Your act was a bit rough on the edges, but you'll get there.”
+408	AI1_CUP_WIN_COMMENT2	“Another win for the belt. This time you got floored, but shape up your skills and you might beat me …some day.”
+409	AI2_CUP_WIN_COMMENT1	“Hah, you all suckers drive like infantiles. Ever heard of a gas pedal? Stop muckin' about and put your money where your mouth is.”
+410	AI2_CUP_WIN_COMMENT2	“Bah, I've seen better drivers in nursing homes. You're supposed to turn in the corners, not plow right through ‘em. If you don't mind, I'll go get my prize.”
+411	AI3_CUP_WIN_COMMENT1	“Excellent! Thanks all for being such good sports out there. Sadly there's only one winner.”
+412	AI3_CUP_WIN_COMMENT2	“Good one, although my car needs some fixes, thanks to a few of you. Still, no hassles as long as the payroll's steady.” 
+413	AI4_CUP_WIN_COMMENT1	“Wohoo! I reckon I had you all walkin' the fence back there …and I still got some parts left hanging in my car! See you in the upcomin' races!”
+414	AI4_CUP_WIN_COMMENT2	“Sweet! Never thought I'd make it. Some crashes were a wee bit close to my likin', but pickin' up the cup prize never felt better.”
+415	AI5_CUP_WIN_COMMENT1	“Maybe you oughta try a different career. Be a farmer or somethin'. Doesn't do much good bein' a lousy roadblock.”
+416	AI5_CUP_WIN_COMMENT2	“Yeah! See, you all bunch of losers. There's whole lotta smack talk, but when the pays due, who's the man? I'll see what's up in the upcoming races, but wouldn't hold my breath.”
+417	AI6_CUP_WIN_COMMENT1	“Hah, it sure pays to be a winner. Maybe I'll spend the money on my farm back home or prop up for the upcoming races. See you in the lanes!”
+418	AI6_CUP_WIN_COMMENT2	“Nice goin', smooth drivin'. There was a grand wreck rollin' on the road, flames and all. Might be mistaken, but I reckon seein' the name ‘Smith' on the car.”
+419	AI7_CUP_WIN_COMMENT1	“Great! Didn't really think I'd make it. Well, everyone usually makes it, but I've started to wonder… Might've dislocated something back there, feels kinda strange. Time for some corrective surgery… somewhere.”
+420	AI7_CUP_WIN_COMMENT2	“Yes, that's one for the belt. Ever heard of a snowball in hell? That's me. The snowball. But now I'm a well earnin' snowball!”
+421	AI1_CUP_LOSE_COMMENT1	“I'd knew you'll go far, but you still have a lot of mileage in front of you. See you in the upcoming events.”
+422	AI1_CUP_LOSE_COMMENT2	“Well, that wasn't completely unexpected, you've shown promise. Now keep it up and we'll have an excellent competition ahead of us.”
+423	AI2_CUP_LOSE_COMMENT1	“If that ain't pure luck I don't know what is. Someone tampered with my engine, this should've been my win. I'm so pissed I can't see straight!”
+424	AI2_CUP_LOSE_COMMENT2	“Well, that was a real shoddy performance. I've never liked you from the start and you'll get what's due soon enough. Enjoy the prize, it won't last.”
+425	AI3_CUP_LOSE_COMMENT1	“Well, we all got beat pretty good, but don't think you're invincible. You have long ways to go so keep your head straight and eyes on the road.”
+426	AI3_CUP_LOSE_COMMENT2	“That was probably the lowest point in my career. I felt it'd be an easy win, but it just didn't go my way. Enjoy.”
+427	AI4_CUP_LOSE_COMMENT1	“Darn tootin', that's some good ol' driving back there. Good race there, had some wrong tires in my old wagon. Maybe next time…”
+428	AI4_CUP_LOSE_COMMENT2	“Hmpf, got knocked around bad. Where's the sportsmanship these days? I'll get ya'all soon.”
+429	AI5_CUP_LOSE_COMMENT1	“Sheesh, if you ever want to see a real sub-par performance that actually wins a cup, this was it. This whole cup was a real crapshoot, couldn't care less what ya do with your cash…” 
+430	AI5_CUP_LOSE_COMMENT2	“Piss poor performance, that's what that whole cup was ‘bout. Watch you back boy, might be your top notch car ain't that top notch after I'm through with it.”
+431	AI6_CUP_LOSE_COMMENT1	“Yeah! See, you all bunch of losers. There's whole lotta smack talk, but when the pays due, who's the man? I'll see what's up in the upcoming races, but wouldn't hold my breath.”
+432	AI6_CUP_LOSE_COMMENT2	“Maybe you oughta try a different career. Be a farmer or somethin'. Doesn't do much good bein' a lousy roadblock.”
+433	AI7_CUP_LOSE_COMMENT1	“Bah! Stupid car. Didn't see that one coming. Next I knew, I was passed out in the middle of the road.”
+434	AI7_CUP_LOSE_COMMENT2	“I was probably off sleeping when the actual race took place. Enjoy the money, though you could loan me some. For the car, you know.”  
+435	LOADINGSCREEN_LOADING	LOADING
+436	MENU_KEYBOARD_DONE	DONE
+437	MENU_KEYBOARD_DELETE	DELETE
+438	MENU_KEYBOARD_ACCENTS	ACCENTS
+439	MENU_KEYBOARD_ALPHABET	ALPHABET
+440	TITLE_MAINMENU	MAIN MENU
+441	TITLE_SINGLEPLAYER	SINGLE PLAYER
+442	TITLE_CAREER	CAREER
+443	TITLE_SELECTEVENT	SELECT EVENT TYPE
+444	TITLE_RACETYPE	SELECT RACE TYPE
+445	TITLE_SELECTRACE	SELECT RACE
+446	TITLE_CARSHOP	SELECT CAR SHOP
+447	TITLE_GARAGE	GARAGE
+448	TITLE_GARAGE_TOTALPRICE	TOTAL PRICE
+449	TITLE_GARAGE_UPGRADES	UPGRADES
+450	TITLE_GARAGE_CAR	CAR
+451	TITLE_GARAGE_CARSTAT_CLASS	CLASS
+452	TITLE_GARAGE_CARSTAT_DRIVE	DRIVE
+453	TITLE_GARAGE_CARSTAT_BRAKES	BRAKES
+454	TITLE_GARAGE_CARSTAT_ACCELERATION	ACCELERATION
+455	TITLE_GARAGE_CARSTAT_TOPSPEED	TOP SPEED
+456	TITLE_GARAGE_CARSTAT_STEERING	HANDLING
+457	TITLE_GARAGE_CARSTAT_DURABILITY	STRENGTH
+458	TITLE_GARAGE_CARSTAT_NITRO	NITRO
+459	TITLE_GARAGE_CARSTAT_PRICE	PRICE
+460	TITLE_GARAGE_STATS_DISTANCE	DISTANCE TRAVELED
+461	TITLE_GARAGE_STATS_MONEYSPENT	MONEY SPENT ON UPGRADES
+462	TITLE_GARAGE_STATS_AMOUNTOFCRASHBONUS	AMOUNT OF CRASH BONUSES COLLECTED
+463	TITLE_GARAGE_STATS_TIMESCARUSED	TIMES USED IN RACE
+464	TITLE_UPGRADESHOP	UPGRADE SHOP
+465	TITLE_RACERESULTS	RACE SUMMARY
+466	TITLE_TOPDRIVERS	TOP DRIVERS
+467	TITLE_AICOMMENT	DRIVER COMMENTARY
+468	TITLE_PARTYMODE	PARTY MODE
+469	TITLE_PLAYERNAME	PLAYER NAME
+470	TITLE_STUNTCARSELECTION	SELECT STUNT CAR
+471	TITLE_SELECTSTUNT	SELECT STUNT
+472	TITLE_OPTIONS	OPTIONS
+473	TITLE_SELECTPROFILE	SELECT PROFILE
+474	TITLE_EXTRAS	EXTRAS
+475	TITLE_HIGHSCORES	HIGHSCORES
+476	TITLE_MULTIPLAYER	MULTIPLAYER
+477	TITLE_LANGUAGE	SELECT LANGUAGE
+478	TITLE_TUTORIALS	TUTORIALS
+479	TITLE_AIPROFILES	DRIVER PROFILES
+480	TITLE_CARS	CARS
+481	TITLE_CONCEPTART	CONCEPT ART
+482	TITLE_VIDEOS	VIDEOS
+483	TITLE_LIVE_LOGIN	SIGN IN
+484	TITLE_LIVE_MAIN	XBOX LIVE MAIN
+485	TITLE_LIVE_OPTIMATCH	OPTIMATCH
+486	TITLE_LIVE_CREATEMATCH	CREATE MATCH
+487	TITLE_LIVE_LOBBY	LOBBY
+488	TITLE_LIVE_PLAYERDETAILS	PLAYER DETAILS
+489	TITLE_MULTIPLAYER_PLAYERPROFILE	PLAYER PROFILE
+490	TITLE_LIVE_UPGRADE	CHANGE UPGRADES
+491	TITLE_LIVE_SESSIONDETAILS	SESSION DETAILS
+492	TITLE_MULTIPLAYER_VIEWTOURNAMENT	EVENT QUEUE
+493	TITLE_MULTIPLAYER_VIEWRANKING	SESSION RANKING
+494	TITLE_LIVE_GAMEOPTIONS	GAME OPTIONS
+495	TITLE_LIVE_BUILD_EDITRACE	EDIT RACE
+496	TITLE_LIVE_BUILD	BUILD EVENT
+497	TITLE_LIVE_PRESETS	SELECT PRESETS
+498	TITLE_LIVE_EDITQUEUE	EDIT QUEUE
+499	TITLE_LIVE_OPTIONS	XBOX LIVE OPTIONS
+500	TITLE_LIVE_LEADERBOARDS	LEADERBOARDS
+501	TITLE_TOPDRIVERS_BESTWRECKER	BEST WRECKER
+502	TITLE_TOPDRIVERS_BLASTMASTER	BLAST MASTER
+503	TITLE_TOPDRIVERS_FASTESTLAP	FASTEST LAP
+504	TITLE_TOPDRIVERS_DAREDEVIL	BULLDOZER
+505	TITLE_NAME	NAME
+506	TITLE_CAR	CAR
+507	TITLE_FRAGS	FRAGS
+508	TITLE_POINTS	POINTS
+509	TITLE_DISTANCE	DISTANCE
+510	TITLE_LAP_TIME	LAP TIME
+511	TITLE_TIME	TIME
+512	TITLE_SCORE	SCORE
+513	TITLE_RANK	RANK
+514	TITLE_UPGRADES	UPGRADES
+515	TITLE_RESULTS	RESULTS
+516	TITLE_GAME	GAME
+517	TITLE_STATUS	STATUS
+518	HEADER_LIVE_LEADERBOARDS_OVERALL	OVERALL RANKINGS
+519	HEADER_LIVE_LEADERBOARDS_RACES	RACES
+520	HEADER_LIVE_LEADERBOARDS_STUNTS	STUNTS
+521	HEADER_LIVE_LEADERBOARDS_DERBIES	DERBIES
+522	HEADER_LIVE_LEADERBOARDS_MIXED	MIXED
+523	HEADER_LIVE_LOGIN_SELECTGAMERTAG	SELECT GAMERTAG
+524	HEADER_LIVE_LOGIN_INPUTPASSWORD	INPUT PASS CODE FOR
+525	HEADER_LIVE_BUILD_EVENTS	EVENTS
+526	HEADER_LIVE_BUILD_PRESETS	PRESETS
+527	HEADER_LIVE_BUILD_EDITQUEUE	EDIT EVENTS
+528	HEADER_MULTIPLAYER_LOBBY_VIEWRANKING	SESSION RANKING
+529	HEADER_LIVE_FRIENDS	FRIENDS
+530	HEADER_LIVE_PLAYERS	PLAYERS
+531	HEADER_LIVE_VOICEMESSAGETO	VOICE MESSAGE TO
+532	INGAME_SCORE_LAP_TITLE2	Lap
+533	INGAME_SCORE_UNIT_POINTS	POINTS
+534	INGAME_SCORE_UNIT_KPH	KM/H
+535	INGAME_SCORE_UNIT_MPH	MPH
+536	INGAME_RACERESULTS_STUNTMODE_TITLE	FINAL SCORES
+537	INGAME_RACERESULTS_STUNTMODE_HIGHSCORE_TITLE	NEW HIGHSCORE!
+538	INGAME_MENU_ITEM_CONTINUE_REPLAY	CONTINUE REPLAY
+539	INGAME_MENU_TITLE_RETRY_EVENT	RETRY EVENT
+540	ICON_MULTIPLAYER_CONTINUE	CONTINUE
+541	HEADER_MULTIPLAYER_RACERANKING	RACE RANKING
+542	HEADER_MULTIPLAYER_STUNTRANKING	STUNT RANKING
+543	HEADER_MULTIPLAYER_DERBYRANKING	DERBY RANKING
+544	HEADER_MULTIPLAYER_MIXEDRANKING	MIXED RANKING
+545	INGAME_MENU_ITEM_VIEW_REPLAY	VIEW REPLAY
+546	MULTIPLAYER_GAMETYPE_ANY	ANY
+547	INGAME_MENU_TITLE_ROUND_START	ROUND
+548	INGAME_UI_PREVCAR	PREVIOUS CAR
+549	INGAME_UI_NEXTCAR	NEXT CAR
+550	INGAME_UI_TRACKCAM	NEXT CAM
+551	INGAME_UI_RACECAM	RACE CAM
+552	INGAME_UI_VIEWTABLE	VIEW TABLE
+553	INGAME_UI_VIEWRACE	VIEW RACE
+554	UI_CARINFO	CAR INFO
+555	UI_PROFILE	PROFILE
+556	UI_BACK	BACK
+557	UI_SELECT	SELECT
+558	UI_OK	OK
+559	UI_YES	YES
+560	UI_NO	NO
+561	MULTIPLAYER_FOUNDGAMES_CARS	CARS
+562	MULTIPLAYER_FOUNDGAMES_UPGRADES	UPGRADES
+563	MULTIPLAYER_FOUNDGAMES_TRACKS	TRACKS
+564	MULTIPLAYER_FOUNDGAMES_NITRO	NITRO MULTIPLIER
+565	MULTIPLAYER_FOUNDGAMES_RANKED	RANKED GAME
+566	MULTIPLAYER_FOUNDGAMES_LANGUAGE	LANGUAGE
+567	MULTIPLAYER_FOUNDGAMES_CROSSHATCH	#
+568	MULTIPLAYER_FOUNDGAMES_HOST	HOST
+569	MULTIPLAYER_FOUNDGAMES_GAMETYPE	GAME TYPE
+570	MULTIPLAYER_FOUNDGAMES_STATUS	STATUS
+571	MULTIPLAYER_FOUNDGAMES_PLAYERS	PLAYERS
+572	MULTIPLAYER_RANKED	RANKED GAME
+573	MULTIPLAYER_NITRO	NITRO MULTIPLIER
+574	MULTIPLAYER_PLAYERS	PLAYERS
+575	MULTIPLAYER_RESERVEDFORFRIENDS	RESERVED FOR FRIENDS
+576	MULTIPLAYER_JOININBETWEEN	JOIN IN-BETWEEN TRACKS
+577	MULTIPLAYER_VOICECOMMS	VOICE COMMS
+578	MULTIPLAYER_GAMETYPE_RACE_DESCRIPTION	Includes only race events and if the game is ranked, it will improve your race rank.
+579	MULTIPLAYER_GAMETYPE_STUNT_DESCRIPTION	Includes only stunt events and if the game is ranked, it will improve your stunt rank.
+580	MULTIPLAYER_GAMETYPE_DERBY_DESCRIPTION	Includes only derby events and if the game is ranked, it will improve your derby rank.
+581	MULTIPLAYER_GAMETYPE_MIXED_DESCRIPTION	Includes all kinds of events and if the game is ranked, it will improve your mixed rank.
+582	MULTIPLAYER_GAMEMODE_RACE_DESCRIPTION	Races driven in regular tracks for certain amount of laps
+583	MULTIPLAYER_GAMEMODE_PONGRACE_DESCRIPTION	Races driven in regular tracks where a player has to turn around after passing the finish line and drive to the opposite direction
+584	MULTIPLAYER_GAMEMODE_WRECKINGDERBY_DESCRIPTION	Derby event where actions are scored based on damage dealt, cars destroyed and surviving into the top 3
+585	MULTIPLAYER_GAMEMODE_SURVIVORDERBY_DESCRIPTION	Derby event where anything goes, last man standing wins the game. Includes a 40 second timer where a player is disqualified if he doesn't collide with a player within 40 seconds.
+586	MULTIPLAYER_GAMEMODE_FRAGDERBY_DESCRIPTION	Derby event played until the round time expires. In Frag Derby, players score frags by destroying cars and lose frags by resetting their cars. The winner is the player with the most frags at the end of the round.
+587	MULTIPLAYER_GAMEMODE_TAG_DESCRIPTION	Derby event where part of players are hunters and the rest are prey. Hunters give tags to prey by hitting them and then exchange roles. The player with the least tags at the end of the game round is the winner.
+588	MULTIPLAYER_CARTYPE_ANY_DESCRIPTION	Use all cars available, including bonus cars
+589	MULTIPLAYER_CARTYPE_DERBY_DESCRIPTION	Use only derby cars
+590	MULTIPLAYER_CARTYPE_RACING_DESCRIPTION	Use only race cars
+591	MULTIPLAYER_CARTYPE_STREET_DESCRIPTION	Use only street cars
+592	MULTIPLAYER_NITRO_200_DESCRIPTION	Double Nitro
+593	MULTIPLAYER_NITRO_100_DESCRIPTION	Regular Nitro
+594	MULTIPLAYER_NITRO_50_DESCRIPTION	Half Nitro
+595	MULTIPLAYER_NITRO_0_DESCRIPTION	No Nitro
+596	MULTIPLAYER_UPGRADES_0_DESCRIPTION	No upgrades
+597	MULTIPLAYER_UPGRADES_50_DESCRIPTION	Half upgrades
+598	MULTIPLAYER_UPGRADES_100_DESCRIPTION	Full upgrades
+599	MULTIPLAYER_UPGRADES_ANY_DESCRIPTION	Players can choose their own upgrade level - Good for handicaps between players of different skill
+600	MULTIPLAYER_RESERVEDFORFRIENDS_DESCRIPTION	Reserve player slots to players in your friends list
+601	MULTIPLAYER_RANKED_YES_DESCRIPTION	All events are ranked and can increase or decrease player's ranking
+602	MULTIPLAYER_RANKED_NO_DESCRIPTION	No events are ranked, players will not gain or lose rank
+603	MULTIPLAYER_LANGUAGE_ENGLISH_DESCRIPTION	Main language used in session is English
+604	MULTIPLAYER_LANGUAGE_FRENCH_DESCRIPTION	Main language used in session is French
+605	MULTIPLAYER_LANGUAGE_ITALIAN_DESCRIPTION	Main language used in session is Italian
+606	MULTIPLAYER_LANGUAGE_SPANISH_DESCRIPTION	Main language used in session is Spanish
+607	MULTIPLAYER_LANGUAGE_GERMAN_DESCRIPTION	Main language used in session is German
+608	MULTIPLAYER_PLAYERS_DESCRIPTION	Amount of players accepted to this game session
+609	LIVE_PROFILE_OVERALLRANK	OVERALL RANK
+610	LIVE_PROFILE_RACINGRANK	RACING RANK
+611	LIVE_PROFILE_DERBYRANK	DERBY RANK
+612	LIVE_PROFILE_STUNTRANK	STUNT RANK
+613	LIVE_PROFILE_MIXEDRANK	MIXED RANK
+614	LIVE_PROFILE_RACINGTIME	RACING TIME
+615	LIVE_PROFILE_FAVOURITECAR	FAVOURITE CAR
+616	LIVE_PROFILE_CARSWRECKED	CARS WRECKED
+617	LIVE_PROFILE_WINS	WINS
+618	LIVE_PROFILE_WINS_RACES	RACES
+619	LIVE_PROFILE_WINS_PONG	PONG RACES
+620	LIVE_PROFILE_WINS_WRECKINGDERBY	WRECKING DERBY
+621	LIVE_PROFILE_WINS_SURVIVORDERBY	SURVIVOR DERBY
+622	LIVE_PROFILE_WINS_FRAGDERBY	FRAG DERBY
+623	LIVE_PROFILE_WINS_TAG	TAG!
+624	LIVE_PROFILE_WINS_BOWLING	BOWLING
+625	LIVE_PROFILE_WINS_FIELDGOAL	FIELD GOAL
+626	LIVE_PROFILE_WINS_SOCCER	SOCCER
+627	LIVE_PROFILE_WINS_CURLING	CURLING
+628	LIVE_PROFILE_WINS_HIGHJUMP	HIGH JUMP
+629	LIVE_PROFILE_WINS_STONESKIPPING	STONE SKIPPING
+630	LIVE_PROFILE_WINS_DARTS	DARTS
+631	LIVE_PROFILE_WINS_BLACKJACK	BLACKJACK
+632	LIVE_PROFILE_WINS_SKIJUMP	SKI JUMP
+633	LIVE_PROFILE_WINS_BOWLING2	BOWLING
+634	LIVE_PROFILE_WINS_BASKETBALL	BASKETBALL
+635	LIVE_PROFILE_WINS_BASEBALL	BASEBALL
+636	MULTIPLAYER_PROFILE_OVERALLRANK	OVERALL RANK / POINTS
+637	MULTIPLAYER_PROFILE_RACINGRANK	RACE POS / RANK
+638	MULTIPLAYER_PROFILE_DERBYRANK	DERBY POS / RANK
+639	MULTIPLAYER_PROFILE_STUNTRANK	STUNT POS / RANK
+640	MULTIPLAYER_PROFILE_MIXEDRANK	MIXED POS / RANK
+641	MULTIPLAYER_PROFILE_RACERECORDS	RACE RECORDS
+642	MULTIPLAYER_PROFILE_DERBYRECORDS	DERBY RECORDS
+643	MULTIPLAYER_PROFILE_STUNTRECORDS	STUNT RECORDS
+644	MULTIPLAYER_LOBBY_VIEWRANKING_CROSSHATCH	#
+645	LIVE_LOBBY_VIEWRANKING_NAME	NAME
+646	LIVE_LOBBY_VIEWRANKING_CAR	CAR
+647	LIVE_LOBBY_VIEWRANKING_POINTS	POINTS
+648	LIVE_LOBBY_VIEWTOURNAMENT_EVENT	EVENTS
+649	LIVE_BUILD_WRECKINGDERBY	Players earn points by ramming into cars, destroying them and by being in the top 3 survivors. The player with the most points after only one player remains is the winner.
+650	LIVE_BUILD_SURVIVORDERBY	Players ram into cars, trying to damage and destroy them. A hit must be made within 40 seconds or the player is disqualified. After each hit, the timer resets. The last player with a working car is the winner. 
+651	LIVE_BUILD_FRAGDERBY	Players race until the round time expires. The player with the most cars destroyed (frags) is the winner. Resetting the car deducts one frag from the player.
+652	LIVE_BUILD_RACE	Regular race events with customizable amount of laps
+653	LIVE_BUILD_PONGRACE	Players race regular race tracks. After crossing the finish line, the players turn around and race into the opposite direction. Amount of turns can be customized.
+654	LIVE_BUILD_TAG	In Tag! players are either hunters or prey. After a hunter collides with a prey, the prey is given a tag and turns into a hunter. The original hunter then turns back into prey and so on. The game ends after the round time expires and the player with the least tags is the winner.
+655	LIVE_BUILD_LAPS	LAPS
+656	LIVE_BUILD_TURNS	TURNS
+657	LIVE_BUILD_TIME	TIME
+658	LIVE_BUILD_DELETE	DELETE
+659	LIVE_STATUS_LOGGEDIN	LOGGED IN:
+660	LIVE_STATUS_DISCONNECTED	DISCONNECTED
+661	LIVE_LOBBY_SESSIONDETAILS_GAMETYPE	GAME TYPE
+662	LIVE_LOBBY_SESSIONDETAILS_GAMEMODE	GAME MODE
+663	LIVE_LOBBY_SESSIONDETAILS_RANKED	RANKED
+664	LIVE_LOBBY_SESSIONDETAILS_CARTYPE	CAR TYPE
+665	LIVE_LOBBY_SESSIONDETAILS_UPGRADES	UPGRADES
+666	LIVE_LOBBY_SESSIONDETAILS_NITRO	NITRO MULTIPLIER
+667	LIVE_LOBBY_SESSIONDETAILS_PLAYERS	PLAYERS
+668	LIVE_LOBBY_SESSIONDETAILS_RESERVEDFORFRIENDS	RESERVED FOR FRIENDS
+669	LIVE_LOBBY_SESSIONDETAILS_LANGUAGE	LANGUAGE
+670	ICON_MAIN_SINGLEPLAYER	SINGLE PLAYER
+671	ICON_MAIN_PARTYMODE	PARTY MODE
+672	ICON_MAIN_INSTANTACTION	INSTANT ACTION
+673	ICON_MAIN_HIGHSCORE	HIGHSCORES
+674	ICON_MAIN_OPTIONS	OPTIONS
+675	ICON_MAIN_CHANGEPROFILE	CHANGE PROFILE
+676	ICON_MAIN_EXTRAS	EXTRAS
+677	ICON_MAIN_MULTIPLAYER	MULTIPLAYER
+678	ICON_MAIN_QUITGAME	QUIT GAME
+679	ICON_CAREER	CAREER
+680	ICON_SINGLERACE	SINGLE RACE
+681	ICON_CAREER_GORACE	GO RACE
+682	ICON_CAREER_GARAGE	GARAGE
+683	ICON_CAREER_GARAGE_GETIN	GET IN
+684	ICON_CAREER_GARAGE_CARSTATS	CAR STATS
+685	ICON_CAREER_GARAGE_SELLCAR	SELL CAR
+686	ICON_CAREER_STATISTICS	STATISTICS
+687	ICON_CAREER_CARSHOP	CAR SHOP
+688	ICON_CAREER_UPGRADESHOP	UPGRADE SHOP
+689	ICON_CAREER_RESIGNCUP	RESIGN CUP
+690	ICON_CAREER_DERBY	DERBY CHAMPIONSHIP
+691	ICON_CAREER_RACING	RACE CHAMPIONSHIP
+692	ICON_CAREER_STREET	STREET CHAMPIONSHIP
+693	ICON_CAREER_FINALS	FINALS
+694	ICON_PARTY_ADDPLAYER	ADD PLAYER
+695	ICON_PARTY_REMOVEPLAYER	REMOVE PLAYER
+696	ICON_OPTIONS_GAMEOPTIONS	GAME OPTIONS
+697	ICON_OPTIONS_SOUNDOPTIONS	SOUND OPTIONS
+698	ICON_OPTIONS_CONTROLLEROPTIONS	CONTROLLER OPTIONS
+699	ICON_OPTIONS_CONFIGURECONTROLS	CONFIGURE CONTROLS
+700	ICON_PROFILE_CREATENEWPROFILE	CREATE NEW PROFILE
+701	ICON_PROFILE_MALE	MALE
+702	ICON_PROFILE_FEMALE	FEMALE
+703	ICON_PROFILE_NORMAL	NORMAL
+704	ICON_PROFILE_HARDCORE	HARDCORE
+705	ICON_EXTRAS_TUTORIALS	TUTORIALS
+706	ICON_EXTRAS_AIPROFILES	AI PROFILES
+707	ICON_EXTRAS_CARS	CARS
+708	ICON_EXTRAS_CONCEPTART	CONCEPT ART
+709	ICON_EXTRAS_VIDEOS	VIDEOS
+710	ICON_MULTIPLAYER_XBOXLIVE	XBOX LIVE
+711	INGAME_WARNING_WRONG_WAY	WRONG WAY
+712	INGAME_WARNING_RESET_WITH_BUTTON	RESET
+713	INGAME_WARNING_OUT_OF_TRACK	OUT OF TRACK
+714	INGAME_WARNING_CURRENT_PROGRESS	YOU WILL LOSE YOUR CURRENT RACE PROGRESS!
+715	INGAME_SCORE_TOTALTIME_TITLE	TOTAL TIME
+716	INGAME_SCORE_LAPTIME_TITLE	LAP TIME
+717	INGAME_SCORE_BESTTIME_TITLE	BEST TIME
+718	INGAME_SCORE_POSITION_TITLE	POSITION
+719	INGAME_SCORE_FAILED_TITLE	FAILED!
+720	INGAME_SCORE_LAP_TITLE	LAP
+721	INGAME_SCORE_UNIT_METERS	METERS
+722	ICON_MULTIPLAYER_SPLITSCREEN	SPLITSCREEN
+723	ICON_MULTIPLAYER_SYSTEMLINK	SYSTEM LINK
+724	ICON_MULTIPLAYER_LAN	LAN
+725	ICON_MULTIPLAYER_PS2ONLINE	ONLINE
+726	ICON_LIVE_QUICKMATCH	QUICK MATCH
+727	ICON_LIVE_OPTIMATCH	OPTIMATCH
+728	ICON_LIVE_CREATEMATCH	CREATE MATCH
+729	ICON_LIVE_OPTIONS	OPTIONS
+730	ICON_LIVE_FRIENDS	FRIENDS LIST
+731	ICON_LIVE_PLAYERS	PLAYER LIST
+732	ICON_LIVE_SCOREBOARDS	SCOREBOARDS
+733	ICON_LIVE_LOGOUT	SIGN OUT
+734	ICON_LIVE_HEADSET	Xbox Communicator
+735	ICON_LIVE_TV	TV Speakers
+736	ICON_LIVE_APPEARONLINE	APPEAR ONLINE
+737	ICON_LIVE_APPEAROFFLINE	APPEAR OFFLINE
+738	ICON_MULTIPLAYER_CHANGECAR	CHANGE CAR
+739	ICON_MULTIPLAYER_CHANGEUPGRADE	CHANGE UPGRADE
+740	ICON_MULTIPLAYER_PLAYERDETAILS	PLAYER DETAILS
+741	ICON_MULTIPLAYER_SESSIONDETAILS	SESSION DETAILS
+742	ICON_MULTIPLAYER_VIEWQUEUE	VIEW EVENT QUEUE
+743	ICON_MULTIPLAYER_VIEWRANKING	VIEW SESSION RANKING
+744	ICON_MULTIPLAYER_READY	READY
+745	ICON_MULTIPLAYER_UNREADY	UNREADY
+746	ICON_MULTIPLAYER_UPGRADE_0	0
+747	ICON_MULTIPLAYER_UPGRADE_50	50
+748	ICON_MULTIPLAYER_UPGRADE_100	100
+749	ICON_MULTIPLAYER_KICK	KICK PLAYER
+750	ICON_LIVE_BUILD_PRESETS	PRESETS
+751	ICON_LIVE_BUILD_ADDTRACK	ADD TRACKS
+752	ICON_LIVE_BUILD_EDITTRACK	EDIT QUEUE
+753	ICON_LIVE_BUILD_RACES	RACES
+754	ICON_LIVE_BUILD_STUNTS	STUNTS
+755	ICON_LIVE_BUILD_DERBIES	DERBIES
+756	ICON_LIVE_BUILD_REGULARRACE	REGULAR RACES
+757	ICON_LIVE_BUILD_PONGRACE	PONG RACES
+758	ICON_LIVE_BUILD_WRECKINGDERBY	WRECKING DERBY
+759	ICON_LIVE_BUILD_SURVIVORDERBY	SURVIVOR DERBY
+760	ICON_LIVE_BUILD_FRAGDERBY	FRAG DERBY
+761	ICON_LIVE_BUILD_TAG	TAG
+762	ICON_LIVE_PLAYER_CANCELFRIENDREQUEST	CANCEL FRIEND REQUEST
+763	ICON_LIVE_PLAYER_JOINFRIEND	JOIN FRIEND'S GAME
+764	ICON_LIVE_PLAYER_REMOVEFRIEND	REMOVE FRIEND
+765	ICON_LIVE_PLAYER_SENDGAMEINVITEVOICE	GAME INVITE WITH VOICE MESSAGE
+766	ICON_LIVE_PLAYER_ACCEPTGAMEINVITE	ACCEPT GAME INVITE
+767	ICON_LIVE_PLAYER_DECLINEGAMEINVITE	DECLINE GAME INVITE
+768	ICON_LIVE_PLAYER_DECLINEFRIENDREQUEST	DECLINE FRIEND REQUEST
+769	ICON_LIVE_PLAYER_BLOCKFRIENDREQUEST	BLOCK FRIEND REQUEST
+770	ICON_LIVE_PLAYER_SENDGAMEINVITE	SEND GAME INVITE
+771	ICON_MULTIPLAYER_PLAYER_MUTE	MUTE
+772	ICON_MULTIPLAYER_PLAYER_UNMUTE	UNMUTE
+773	ICON_LIVE_PLAYER_PROFILE	PLAYER PROFILE
+774	ICON_LIVE_PLAYER_SENDFEEDBACK	SEND FEEDBACK
+775	ICON_LIVE_VOICEMESSAGE_PLAY	PLAY
+776	ICON_LIVE_VOICEMESSAGE_STOP	STOP
+777	ICON_LIVE_VOICEMESSAGE_RECORD	RECORD
+778	ICON_LIVE_VOICEMESSAGE_SEND	SEND
+779	INTRO_STUNT_CURLING_1	Launch three drivers and aim for center of the curling ring to get maximum points. You can knock your own markers to change their score.
+780	INTRO_STUNT_CURLING_2	Accelerate to launch speed while driving down the toboggan run. 
+781	INTRO_STUNT_CURLING_3	Press and hold the LAUNCH button to increase the launch angle. Release the button to set the angle and launch.
+782	INTRO_STUNT_CURLING_4	In flight, use the aerobatics controls to maneuver your driver. Maneuvering reduces your airspeed. Press the LAUNCH button to give your driver a small upwards nudge.
+783	INTRO_STUNT_HIGHJUMP_1	Launch the driver as high as possible into the High Jump net. Final score is your best out of three attempts.
+784	INTRO_STUNT_HIGHJUMP_2	Drive down the runway as fast as possible while avoiding the barrels.
+785	INTRO_STUNT_HIGHJUMP_3	Press and hold the LAUNCH button to increase the launch angle. Release the button to set the angle and launch your driver. Do not cross the fault line or your try is forfeit.
+786	INTRO_STUNT_HIGHJUMP_4	In-flight, use the aerobatics controls to maneuver your driver. Maneuvering reduces your airspeed. Press the LAUNCH button to give your driver a small upwards nudge. For maximum height benefit, use it before your driver reaches the apex of its flight.
+787	INTRO_STUNT_STONESKIPPING_1	Launch your driver as far into the swimming pool as possible. Press the LAUNCH button as close to the water surface as possible to skip across the surface and increase the distance you travel. Well timed skips yield bonus points.
+788	INTRO_STUNT_STONESKIPPING_2	Drive down the runway as fast as possible.
+789	INTRO_STUNT_STONESKIPPING_3	Press and hold the LAUNCH button to increase the launch angle. Release the button to set the angle and launch your driver. A small launch angle makes skipping easier.
+790	INTRO_STUNT_STONESKIPPING_4	Press the LAUNCH button as you near the water surface. The closer you get to the water before pressing the longer the skip jump. Get as many skips as possible before sinking.
+791	INTRO_STUNT_DARTS_1	Launch your driver at the designated area of the dart board. Hitting the highlighted bonus sector yields the best points.
+792	INTRO_STUNT_DARTS_2	Drive down the runway and accelerate to launch speed.
+793	INTRO_STUNT_DARTS_3	Press and hold the LAUNCH button to increase the launch angle. Release the button to set the angle and launch your driver. Do not cross the fault line or your try is forfeit.
+794	INTRO_STUNT_DARTS_4	In-flight, use the aerobatics controls to maneuver your driver. Maneuvering reduces your airspeed. Press the LAUNCH button to give your driver a small upwards nudge.
+795	INTRO_STUNT_RING_1	Launch your driver through as many fiery rings as possible. For maximum points fly through the center of the rings.
+796	INTRO_STUNT_RING_2	Drive down the runway and accelerate to launch speed.
+797	INTRO_STUNT_RING_3	Press and hold the LAUNCH button to increase the launch angle. Release the button to set the angle and launch your driver. Do not cross the fault line or your try is forfeit.
+798	INTRO_STUNT_RING_4	Use the aerobatics controls to maneuver through the rings. Press the LAUNCH button to give your driver a small upwards nudge. To fly through all the rings it is essential to time the nudge correctly.
+799	INTRO_STUNT_ROYALFLUSH_1	Build the best straight flush possible. Consecutive cards yield bonus points, with an extra bonus if the cards are of the same suit. A full five card straight and flush provide an additional 10 points each.
+800	INTRO_STUNT_ROYALFLUSH_2	Drive down the runway and accelerate to launch speed. The cards will turn around when you reach the center ramp.
+801	INTRO_STUNT_ROYALFLUSH_3	Press and hold the LAUNCH button to increase the launch angle. Release the button to set the angle and launch your driver. Do not cross the fault line or your try is forfeit.
+802	INTRO_STUNT_ROYALFLUSH_4	In-flight, use the aerobatics controls to maneuver your driver. Maneuvering reduces your airspeed. Press the LAUNCH button to give your driver a small upwards nudge.
+803	INTRO_STUNT_SKIJUMP_1	Drive down the ski platform and launch your driver as far as possible. Total score is the sum of the distances jumped in two attempts.
+804	INTRO_STUNT_SKIJUMP_2	Drive down the runway as fast as possible.
+805	INTRO_STUNT_SKIJUMP_3	Press and hold the LAUNCH button to alter the launch angle. Release the button to set the angle and launch your driver. If your car hits the ground before you launch, your try is forfeit.
+806	INTRO_STUNT_SKIJUMP_4	In-flight, use the aerobatics controls to maneuver your driver. Maneuvering reduces your airspeed. Press the LAUNCH button to give your driver a small upwards nudge.
+807	INTRO_STUNT_BOWLING_1	Launch your driver into the bowling alley and hit as many pins as possible. There are five rounds, with two tries per round. Bonus points are awarded for spares and strikes.
+808	INTRO_STUNT_BOWLING_2	Drive down the runway and accelerate to launch speed.
+809	INTRO_STUNT_BOWLING_3	Press and hold the LAUNCH button to increase the launch angle. Release the button to set the angle and launch your driver. Low to medium angle usually yields best results. Do not cross the fault line or your try is forfeit.
+810	INTRO_STUNT_BOWLING_4	In-flight, use the aerobatics controls to maneuver your driver. Maneuvering reduces your airspeed.  For that extra push, press the LAUNCH button to nudge just as you are reaching the pins.
+811	INTRO_STUNT_BASKETBALL_1	Launch your driver through the basketball hoops to score points. The points given by the hoop are shown above it. After a hoop is scored, it is closed and yields no more points. Bonus points can be earned by slamming your driver through the hoop hard enough.
+812	INTRO_STUNT_BASKETBALL_2	Drive down the runway and accelerate to launch speed.
+813	INTRO_STUNT_BASKETBALL_3	Press and hold the LAUNCH button to increase the launch angle. Release the button to set the angle and launch your driver. Do not cross the fault line or your try is forfeit.
+814	INTRO_STUNT_BASKETBALL_4	In-flight, use the aerobatics controls to maneuver your driver. Maneuvering reduces your airspeed. Press the LAUNCH button to give your driver a small upwards nudge.
+815	INTRO_STUNT_FIELDGOAL_1	Launch your driver through the field goal as fast as possible. The score is based on the time taken. If you miss the goal your score is zero. The best score from three attempts counts.
+816	INTRO_STUNT_FIELDGOAL_2	Drive down the football field as fast as possible. Avoid the obstacles and accelerate to launch speed.
+817	INTRO_STUNT_FIELDGOAL_3	Press and hold the LAUNCH button to increase the launch angle. Release the button to set the angle and launch your driver. If you drive into the touchdown area or over the edges of the field, you fail.
+818	INTRO_STUNT_FIELDGOAL_4	In-flight, use the aerobatics controls to maneuver your driver. Maneuvering reduces your airspeed. Press the LAUNCH button to give your driver a small upwards nudge.
+819	INTRO_STUNT_BASEBALL_1	Launch your driver aiming for the tip of the baseball bat. Hitting the bat will bounce your driver back towards the baseball field. Points are scored for hit quality and flight distance. A 50 point bonus is awarded for a home run. The best score from three attempts counts.
+820	INTRO_STUNT_BASEBALL_2	Accelerate down the baseball launch ramp and aim for the tip of the baseball bat.
+821	INTRO_STUNT_BASEBALL_3	Press and hold the LAUNCH button to increase the launch angle. Release the button to set the angle and launch your driver. Driving over the edge or missing the bat scores zero.
+822	INTRO_STUNT_BASEBALL_4	Press the LAUNCH button to nudge your driver upwards. Time this carefully to get the best distance increase. Use aerobatic controls to avoid the baseball gloves.
+823	INTRO_STUNT_SOCCER_1	Launch your driver towards the soccer goal. Aim for one of the four corners. The closer to the corner you hit, the better your score.
+824	INTRO_STUNT_SOCCER_2	Drive down the soccer launch ramp and aim towards the goal.
+825	INTRO_STUNT_SOCCER_3	Press and hold the LAUNCH button to increase the launch angle. Release the button to set the angle and launch your driver. Driving over the edge and hitting the ground forfeits your turn.
+826	INTRO_STUNT_SOCCER_4	The goalie and the players will deflect your driver, so try to maneuver around them. Use the aerobatic controls to maneuver your driver and press the LAUNCH button to nudge upwards for additional control. Using aerobatics reduces your airspeed.
+827	PS2_ESRB	ESRB NOTICE: Game Experience May Change During Online Play.
+828	FRIEND_TOO_MANY	You already have 100 Friends. You need to remove a Friend before you can add a new Friend.
+829	FEEDBACK_CONFIRMATION	Are you sure you want to send this feedback?
+830	FEEDBACK_YES	YES
+831	FEEDBACK_NO	NO
+832	LIVELOBBY_CLIENT_LEAVE	Are you sure you want to leave the current game?
+833	LINKLOBBY_CLIENT_LEAVE	Are you sure you want to leave the current game?
+834	AUTH_CREATENEW_CONFIRMATION	To create a new Xbox Live account you must return to the Xbox Dashboard. Do you want to continue?
+835	PC_GRAPHICS	GRAPHICS DETAIL
+836	PC_GRAPHICS_TEXTURE	TEXTURE QUALITY
+837	PC_GRAPHICS_TRACK	TRACK DETAIL
+838	PC_GRAPHICS_VIEW	VIEW DISTANCE
+839	PC_CONTROLLER	CONFIGURE CONTROLLER
+840	PC_CONTROLLER_WHEEL	WHEEL
+841	PC_CONTROLLER_JOYSTICK	JOYSTICK
+842	PC_CONTROLLER_GAMEPAD	GAMEPAD
+843	PC_CONTROLLER_FORCEFEEDBACK	FORCE FEEDBACK
+844	PC_CONTROLLER_FORCELEVEL	FORCE LEVEL
+845	PC_CONTROLLER_SENSITIVITY	SENSITIVITY
+846	PC_CONTROLLER_DEADZONE	DEAD ZONE
+847	PC_LANGUAGE	Language
+848	PC_CONF_VIDEO	Video
+849	PC_CONF_VIDEO_RENDER	Render Device
+850	PC_CONF_VIDEO_DISPLAY	Display Mode
+851	PC_CONF_ANISOTROPY	Anisotropy
+852	PC_CONF_ANTIALIASING	Antialiasing
+853	PC_CONF_ANTIALIASING_NONE	None
+854	PC_CONF_ANTIALIASING_SAMPLES	Samples
+855	PC_CONF_MIPMAPPING	Mipmapping
+856	PC_CONF_MIPMAPPING_LINEAR	Linear
+857	PC_CONF_MIPMAPPING_NEAREST	Nearest
+858	PC_CONF_VIDEO_REFRESH	Refresh Rate
+859	PC_CONF_VIDEO_REFRESH_DEFAULT	Default
+860	PC_CONF_VIDEO_TRIPLE	Triple Buffering
+861	PC_CONF_VIDEO_SHADERS	Vertex/Pixel Shaders
+862	PC_CONF_AUDIO	Audio
+863	PC_CONF_AUDIO_SOUND	Sound Output
+864	PC_CONF_AUDIO_NOSOUND	No Sound
+865	PC_CONF_AUDIO_SPEAKERS	Speaker Type
+866	PC_CONF_AUDIO_MONO	Mono
+867	PC_CONF_AUDIO_STEREO	Stereo
+868	PC_CONF_AUDIO_HEADPHONES	Headphones
+869	PC_CONF_AUDIO_QUAD	Quad
+870	PC_CONF_AUDIO_SURROUND	Surround
+871	PC_CONF_AUDIO_DOLBYDIGITAL	5.1 Surround
+872	PC_CONF_AUDIO_MIXINGRATE	Mixing Rate
+873	PC_CONF_AUDIO_SOUNDDRIVER	Sound Driver
+874	PC_CONF_AUDIO_3D	Hardware 3D
+875	PC_CONF_OK	OK
+876	PC_CONF_CANCEL	CANCEL
+877	PC_MULTIPLAYER_LAN	LAN
+878	PC_MULTIPLAYER_LAN_2	Local Area Network
+879	PC_BROWSER_VIEW	View readme
+880	PC_BROWSER_INSTALL	Install
+881	PC_BROWSER_INSTALL_2	Install game
+882	PC_BROWSER_CONFIGURATION	Configuration
+883	PC_BROWSER_START	Start Game
+884	PC_BROWSER_PLAY	Play Game
+885	PC_BROWSER_UNINSTALL	Uninstall
+886	PC_BROWSER_EXIT	Exit
+887	PC_INGAME_RESET	PRESS RESET
+888	PC_CONTROLLER_ESC	ESC
+889	PC_CONTROLLER_ENTER	ENTER
+890	PC_CONTROLLER_SPACE	SPACE
+891	PC_CONTROLLER_CONTROL	CONTROL
+892	PC_CONTROLLER_SHIFT	SHIFT
+893	PC_GRAPHICS_VISUAL	VISUAL
+894	PC_CONTROLLER_BUTTON	Button
+895	PC_INGAME_BUTTON	Press button to start
+896	PC_CONTROLLER_BUTTON_LEFT	LEFT
+897	PC_CONTROLLER_BUTTON_RIGHT	RIGHT
+898	PC_BROWSER_SETUPGAME	Setup game
+899	PC_CONF_AUDIO_DOPPLER	DOPPLER EFFECTS
+900	PC_FIREWALL_CONF	Firewall Configuration
+901	PC_FIREWALL_START	If you have a firewall, you might need to configure it now. If you have a personal firewall a configuration window will be shown. If you have a hardware firewall, you need to open the following ports: UPD: %i, UDP: %i. Press OK to continue.
+902	PC_FIREWALL_END	Press OK when the firewall is configured.
+903	INGAME_STUNT_STONESKIPPING_PERFECT	PERFECT
+904	INGAME_STUNT_STONESKIPPING_GREAT	GREAT
+905	INGAME_STUNT_STONESKIPPING_GOOD	GOOD
+906	INGAME_STUNT_STONESKIPPING_POOR	POOR
+907	INGAME_STUNT_STONESKIPPING_SUNK	SUNK!
+908	INGAME_CRASHBONUS_CRASHFLYBY	CRASH FLY-BY
+909	INGAME_CRASHBONUS_SUPERFLIP	SUPER FLIP
+910	INGAME_CRASHBONUS_WHAMMO	SLAM
+911	INGAME_CRASHBONUS_POWERHIT	POWER HIT
+912	INGAME_CRASHBONUS_BLASTOUT	BLAST OUT!
+913	INGAME_CRASHBONUS_RAGDOLLED	CRASH OUT!
+914	INGAME_CRASHBONUS_WRECKED	WRECKED!
+915	TUTORIAL_CRASH_HEADER	CRASH BONUS:
+916	TUTORIAL_CRASH_CRASHFLYBY_TITLE	CRASH FLY-BY
+917	TUTORIAL_CRASH_CRASHFLYBY_TEXT	Crash into a car and catapult it into the air for three seconds to get the Crash Fly-by bonus.
+918	TUTORIAL_CRASH_SUPERFLIP_TITLE	SUPER FLIP
+919	TUTORIAL_CRASH_SUPERFLIP_TEXT	Smash into a car and toss it onto its roof to get the Super Flip bonus. Subsequent flips in the crash are not rewarded.
+920	TUTORIAL_CRASH_WHAMMOPOWERBLAST_TITLE	SLAM, POWERHIT, BLAST-OUT
+921	TUTORIAL_CRASH_WHAMMOPOWERBLAST_TEXT	Dish out a high power impact to a car for a hit bonus. Hit bonuses range from Slam (lowest) to Blast-Out (highest).
+922	TUTORIAL_CRASH_RAGDOLLED_TITLE	CRASH OUT!
+923	TUTORIAL_CRASH_RAGDOLLED_TEXT	Crash into other cars hard enough to send their driver flying and earn the Crash Out! bonus.
+924	TUTORIAL_CRASH_WRECKED_TITLE	WRECKED!
+925	TUTORIAL_CRASH_WRECKED_TEXT	Destroy a competitor's car to get the Wrecked! bonus. 
+926	TUTORIAL_TOP_HEADER	TOP DRIVERS: 
+927	TUTORIAL_TOP_WRECKER_TITLE	TOP DRIVERS: BEST WRECKER
+928	TUTORIAL_TOP_WRECKER_TEXT	Do the most damage to competitors' cars and destroy them to be the Best Wrecker!
+929	TUTORIAL_TOP_BLAST_TITLE	TOP DRIVERS: BLAST MASTER
+930	TUTORIAL_TOP_BLAST_TEXT	Deal out the hardest hits and get the most Blast-Out bonuses to show that you are the ultimate Blast Master!
+931	TUTORIAL_TOP_FASTEST_TITLE	TOP DRIVERS: FASTEST LAP
+932	TUTORIAL_TOP_FASTEST_TEXT	Burn the nitro, cut the corners and drive FlatOut to get the Fastest Lap!
+933	TUTORIAL_TOP_DAREDEVIL_TITLE	TOP DRIVERS: BULLDOZER
+934	TUTORIAL_TOP_DAREDEVIL_TEXT	Smash the surroundings and destroy the most scenery to win the Bulldozer title!
+935	TUTORIAL_NITRO_HEADER	GETTING NITRO: 
+936	TUTORIAL_NITRO_OPPONENTS_TITLE	NITRO: CRASH INTO AN OPPONENT
+937	TUTORIAL_NITRO_OPPONENTS_TEXT	Gain nitro by crashing into other cars. The more ferocious the impact, the more nitro awarded!
+938	TUTORIAL_NITRO_OBJECTS_TITLE	NITRO: ROADSIDE OBJECTS
+939	TUTORIAL_NITRO_OBJECTS_TEXT	Gain nitro by crashing into roadside objects. The more objects you hit, the more nitro rewarded.
+940	TUTORIAL_NITRO_RAGDOLL_TITLE	NITRO: CRASH-OUT!
+941	TUTORIAL_NITRO_RAGDOLL_TEXT	You get a fixed amount of nitro when your driver flies out as a result of a big crash.
+942	TUTORIAL_NITRO_BIGAIR_TITLE	NITRO: BIG AIR
+943	TUTORIAL_NITRO_BIGAIR_TEXT	Jump high and long to generate nitro. The longer the airtime, the more nitro gained. 
+944	TUTORIAL_RESET_HEADER	RESETTING: 
+945	TUTORIAL_RESET_RBUTTON_TITLE	RESET BUTTON
+946	TUTORIAL_RESET_RBUTTON_TEXT	If you flip your car, crash, come off the track, or your driver crashes through the windshield, press the RESET button to reset your position back on the track with a rolling start.
+947	TUTORIAL_RESET_ROFTEN_TITLE	RESET OFTEN
+948	TUTORIAL_RESET_ROFTEN_TEXT	If you drive out of the track, crash badly or drive slow enough, use the brake to stop and press the RESET button. This is often much faster than trying to drive back.
+949	TUTORIAL_RAGDOLL_HEADER	RAGDOLLING:
+950	TUTORIAL_RAGDOLL_TITLE	WINDSHIELD CRASHES
+951	TUTORIAL_RAGDOLL_TEXT	Big crashes can cause driver Crash-Out's, where the driver is thrown through the windshield. To decrease the chances of Crash-Out's, upgrade the strength of your car.
+952	TUTORIAL_TIPS_HEADER	DRIVING TIPS:
+953	TUTORIAL_TIPS_POWERSLIDE_TITLE	POWERSLIDE
+954	TUTORIAL_TIPS_POWERSLIDE_TEXT	Release throttle, turn and reapply throttle to powerslide. Powersliding enables you to maintain your speed and momentum and drive FlatOut!
+955	TUTORIAL_TIPS_NITROTURN_TITLE	NITRO CORNERING
+956	TUTORIAL_TIPS_NITROTURN_TEXT	Use the nitro to keep your car on the road during tight cornering. This will allow you to corner at speeds not normally possible and recover from coming into a corner too fast.
+957	TUTORIAL_TIPS_HUGGING_TITLE	HUG THE CORNERS
+958	TUTORIAL_TIPS_HUGGING_TEXT	Hug the inside of corners to maintain maximum speed when taking consecutive turns.
+959	TUTORIAL_TIPS_BRAKE_TITLE	USE THE BRAKE!
+960	TUTORIAL_TIPS_BRAKE_TEXT	Learn to brake at the right time without losing too much speed. Sometimes it's faster to brake before a corner than to drive it flat out. Applying the brakes midair helps to lose the speed efficiently after landing.
+961	TUTORIAL_TIPS_FASTSTART_TITLE	FAST START
+962	TUTORIAL_TIPS_FASTSTART_TEXT	For the best start avoid full throttle. Instead, use around 30-50% acceleration during the countdown before flooring the pedal.
+963	TUTORIAL_TIPS_HITEMHIGH_TITLE	HIT 'EM HIGH
+964	TUTORIAL_TIPS_HITEMHIGH_TEXT	Use other cars as impact absorbers when crashing into obstacles. Slam into other cars to take corners at higher speeds.
+965	TUTORIAL_TIPS_LEANON_TITLE	SOMEBODY TO LEAN ON
+966	TUTORIAL_TIPS_LEANON_TEXT	Use the terrain to your advantage! Lean on your opponents to keep them from overtaking you or simply shove them into the nearest tree!
+967	TUTORIAL_MISC_HEADER	MISCELLANEOUS: 
+968	TUTORIAL_MISC_CRASHCAM_TITLE	CHANGING CRASH CAMERA
+969	TUTORIAL_MISC_CRASHCAM_TEXT	After a Crash-Out, press the NITRO button to switch between Driver Cam or Car Cam.
+970	TUTORIAL_MISC_SLOWDOWN_TITLE	SLOWING DOWN THE CRASH CAMERA
+971	TUTORIAL_MISC_SLOWDOWN_TEXT	Hold down the throttle to enable slow-motion after a Crash-Out. Release the throttle to revert back to normal time.
+972	TUTORIAL_MISC_HUD_TITLE	HUD TUNING
+973	TUTORIAL_MISC_HUD_TEXT	Customize the in-game messages and HUD elements shown via the Options menu. The Stunt tutorials can be turned off there as well.
+974	TUTORIAL_STUNTS_HEADER	RAGDOLL STUNTS: 
+975	TUTORIAL_STUNTS_CONTROLLER_TITLE	USE ANY CONTROLLER IN PARTY MODE
+976	TUTORIAL_STUNTS_CONTROLLER_TEXT	Any controller that is plugged in can be used in Party Mode. However, the controller used cannot be changed during gameplay.
+977	TUTORIAL_STUNTS_AFTERTOUCH_TITLE	CONTROL FLIGHT PATH WITH AEROBATICS
+978	TUTORIAL_STUNTS_AFTERTOUCH_TEXT	Use steering to control your driver's direction during flight. But beware; using aerobatics increases drag, which slows you down!
+979	TUTORIAL_STUNTS_NUDGE_TITLE	NUDGE IT UP
+980	TUTORIAL_STUNTS_NUDGE_TEXT	Press the LAUNCH button to exert a small upward force on your driver. This move can only be used once per launch.
+981	TUTORIAL_CURLING_HEADER	CURLING:
+982	TUTORIAL_CURLING_SMARTKNOCKS_TITLE	SCHOOL OF SMART KNOCKS
+983	TUTORIAL_CURLING_SMARTKNOCKS_TEXT	Plan ahead how to fit all the stones in the smallest area possible. Use your later throws to knock your own stones towards the center. In multiplayer, knock out other players stones to reduce their scores.
+984	TUTORIAL_CURLING_AEROBATICS_TITLE	AEROBATICS IS YOUR FRIEND
+985	TUTORIAL_CURLING_AEROBATICS_TEXT	Use the aerobatics to place a stone just where you want it. Aftertouching downwards can land your driver faster and slow it down after landing. Add the final touch by nudging and moving with aerobatics after your driver has hit the ground.
+986	TUTORIAL_CURLING_SMARTDRIVIN_TITLE	SMART DRIVIN'
+987	TUTORIAL_CURLING_SMARTDRIVIN_TEXT	Avoid making unnecessary turns on the toboggan run. It is very slippery and can easily throw your car off course, so only make careful, slight corrections. Aim to end up in the center of the launch area to avoid launching sideways.
+988	TUTORIAL_HIGHJUMP_HEADER	HIGH JUMP:
+989	TUTORIAL_HIGHJUMP_SMARTDRIVIN_TITLE	SMART DRIVIN'
+990	TUTORIAL_HIGHJUMP_SMARTDRIVIN_TEXT	After passing a barrel row start turning to avoid the next set as soon as possible - this way you can use gentler turns and so keep your speed high through the slalom course.
+991	TUTORIAL_HIGHJUMP_LITTLEHIGHER_TITLE	JUST A LITTLE HIGHER
+992	TUTORIAL_HIGHJUMP_LITTLEHIGHER_TEXT	Launch as late as possible at a high angle and nudge early to reach the best altitude possible. Passing the apex of the jump before hitting the net isn't necessarily a bad thing.
+993	TUTORIAL_HIGHJUMP_AEROBATICS_TITLE	AVOID THE AEROBATICS
+994	TUTORIAL_HIGHJUMP_AEROBATICS_TEXT	Avoid using aerobatics in High Jump. Using aerobatics increases drag, which slows your driver down. Speed is everything in this stunt! However, it's better to use aerobatics than to crash into something!
+995	TUTORIAL_STONESKIPPING_LAUNCHLATE_TITLE	LAUNCH LATE
+996	TUTORIAL_STONESKIPPING_LAUNCHLATE_TEXT	Accelerate and let the car fall from the edge. Launch at a high angle just before hitting the water.
+997	TUTORIAL_STONESKIPPING_LAUNCHEARLY_TITLE	LAUNCH EARLY
+998	TUTORIAL_STONESKIPPING_LAUNCHEARLY_TEXT	Accelerate and launch well before the ramp edge. Launch with a high angle to pass over the Stone-Skipping text. Getting the first skip this way is harder than when launching late, but the benefits may be greater.
+999	TUTORIAL_STONESKIPPING_TUNESKIPS_TITLE	FINE-TUNE YOUR SKIPS
+1000	TUTORIAL_STONESKIPPING_TUNESKIPS_TEXT	Time your skips so that the torso of your driver just hits the water when you skip. Use aerobatics to avoid obstacles in the pool, but remember this reduces your air speed.
+1001	TUTORIAL_RINGOFFIRE_HEADER	RING OF FIRE: 
+1002	TUTORIAL_RINGOFFIRE_ONEMORERING_TITLE	ONE MORE RING
+1003	TUTORIAL_RINGOFFIRE_ONEMORERING_TEXT	It is usually better to fly through many rings rather than aiming for style points in only a few rings. Each ring passed is worth 100p, whereas style points per ring are usually less than this.
+1004	TUTORIAL_RINGOFFIRE_AEROBATICS_TITLE	AEROBATICS IS YOUR FRIEND
+1005	TUTORIAL_RINGOFFIRE_AEROBATICS_TEXT	You need to use aerobatics to pass through all the rings. Mastering aerobatic controls and nudge usage is the best way to improve your score. Remember though, aerobatics slow your driver down so use them sparingly.
+1006	TUTORIAL_RINGOFFIRE_LAUNCHEARLY_TITLE	LAUNCH EARLY
+1007	TUTORIAL_RINGOFFIRE_LAUNCHEARLY_TEXT	Remember that the launch line is the point at which you must have launched, not necessarily the best point to let fly from. Sometimes launching a bit earlier pays off, especially in the Ring of Fire.
+1008	TUTORIAL_DARTS_HEADER	DARTS: 
+1009	TUTORIAL_DARTS_FROMABOVE_TITLE	DARTS FROM ABOVE
+1010	TUTORIAL_DARTS_FROMABOVE_TEXT	Two words: downward aerobatics. Aim a bit higher than you actually need and use downward aerobatics to hit the target. Using this technique means you avoid launching too low. However, if you are too low, use the nudge to save the day!
+1011	TUTORIAL_DARTS_CENTERLINE_TITLE	CENTERLINE PRACTICE
+1012	TUTORIAL_DARTS_CENTERLINE_TEXT	Practice managing the driver height and hitting the centerline targets. All of the most valuable targets (double 20, triple 20, bullseye) lie on the same vertical line through the center of the board.
+1013	TUTORIAL_DARTS_DESPERATE_TITLE	DESPERATE SAVES
+1014	TUTORIAL_DARTS_DESPERATE_TEXT	Your skill in desperate saves is what makes or breaks you as a Darts player. Not going to reach that single throw target? See if you can get the inner ring (between bullseye and triple ring) version of it. Going to miss the double or triple you were going for? Give up early and get some other below it.
+1015	TUTORIAL_ROYALFLUSH_HEADER	ROYAL FLUSH: 
+1016	TUTORIAL_ROYALFLUSH_BEALERT_TITLE	BE ALERT
+1017	TUTORIAL_ROYALFLUSH_BEALERT_TEXT	There's only half a deck here. The card you wished for isn't necessarily there, so keep a backup plan. Are there any other cards present that would help your straight-flush-to-come?
+1018	TUTORIAL_ROYALFLUSH_DESPERATE_TITLE	DESPERATE SAVES
+1019	TUTORIAL_ROYALFLUSH_DESPERATE_TEXT	Missed the royal flush? Secure a straight, with as many cards from the same suit as possible. Missed the straight too? Get the highest cards with connection bonuses possible. There's a way to get 93 points without a straight, or a flush.
+1020	TUTORIAL_ROYALFLUSH_BONUSES_TITLE	CONNECTION BONUSES
+1021	TUTORIAL_ROYALFLUSH_BONUSES_TEXT	The first connection (two consecutive cards) is worth 1p. 2nd is worth 2p, 3rd 4p and so on. If the connecting cards are also of the same suit, that's another 1p from the first flush connect, 2p from the 2nd, 4p from the 3rd and so on.
+1022	TUTORIAL_ROYALFLUSH_DETAILS_TITLE	DETAILS, DETAILS
+1023	TUTORIAL_ROYALFLUSH_DETAILS_TEXT	The total score is the point value of the hand + connection bonuses + 10p if straight + 10p if flush. Maximum point value for the hand is 69p. Maximum connection bonuses are 27p. The maximum total score for a hand is 100p.
+1024	TUTORIAL_SKIJUMP_HEADER	SKI JUMP: 
+1025	TUTORIAL_SKIJUMP_FASTERCLOSER_TITLE	FASTER, CLOSER, FURTHER
+1026	TUTORIAL_SKIJUMP_FASTERCLOSER_TEXT	Gather as much speed as possible before launching. Get close to the end line before launching. Experiment with different launch angles to find the best one.
+1027	TUTORIAL_SKIJUMP_NOSKIS_TITLE	NO SKIS FOR ME, PLEASE
+1028	TUTORIAL_SKIJUMP_NOSKIS_TEXT	Avoid colliding with the skis before hitting the ground. Aerobatics around them is possible, but slows you down. Steer your car instead and aim to launch at an angle that narrowly avoids them. 
+1029	TUTORIAL_FIELDGOAL_HEADER	FIELD GOAL: 
+1030	TUTORIAL_FIELDGOAL_ESSENCE_TITLE	THE ESSENCE OF FAST GOALS
+1031	TUTORIAL_FIELDGOAL_ESSENCE_TEXT	Know when to launch your driver. With the car your speed increases all the time as you accelerate but your driver only slows down after the initial launch. Driving close to the goal often pays off - if you avoid crashing into players.
+1032	TUTORIAL_FIELDGOAL_RISKREWARD_TITLE	RISK VS. REWARD
+1033	TUTORIAL_FIELDGOAL_RISKREWARD_TEXT	It pays off to drive close to the goal before launching if you can avoid the players. It also gets harder to score when close to goal. The driver gets an initial speed boost from the launch, so launching before reaching the end-line pays off.
+1034	TUTORIAL_FIELDGOAL_MADSKILLZ_TITLE	MAD THROWING SKILLZ
+1035	TUTORIAL_FIELDGOAL_MADSKILLZ_TEXT	Launch your driver at as low an angle as possible. Use the nudge just after the driver has reached its apex to compensate for gravity and make it fly straight forward. Avoid aerobatics. 
+1036	TUTORIAL_BOWLING_HEADER	BOWLING: 
+1037	TUTORIAL_BOWLING_SMARTDRIVIN_TITLE	SMART DRIVIN'
+1038	TUTORIAL_BOWLING_SMARTDRIVIN_TEXT	Steer as smoothly as possible avoid the bowling balls. Gentle turns allow you to go faster - and the faster your driver speed the easier it is to score strikes.
+1039	TUTORIAL_BOWLING_BOUNCEAROUND_TITLE	BOUNCE AROUND
+1040	TUTORIAL_BOWLING_BOUNCEAROUND_TEXT	For strikes, aim at the ground in front of the first pin and use the nudge immediately after hitting the ground to bounce your driver through the pins. Use aerobatics as you go for the perfect angle!
+1041	TUTORIAL_BOWLING_SPINKICK_TITLE	SPIN KICK
+1042	TUTORIAL_BOWLING_SPINKICK_TEXT	Aim the car a bit to the right (or left) from the first pin and use aerobatics left (or right) to make the driver turn a little in the air. If you aim the flight correctly and nudge, you can spin kick the pins down. Combining this with bounce maneuver makes performing strikes a breeze.
+1043	TUTORIAL_BASKETBALL_HEADER	BASKETBALL: 
+1044	TUTORIAL_BASKETBALL_FASTERCLOSER_TITLE	FASTER, CLOSER, HIGHER, FURTHER
+1045	TUTORIAL_BASKETBALL_FASTERCLOSER_TEXT	Hitting the 10 point hoop requires skill and a bit of luck. Launch as close to the end-line as you can. Experiment with different launch angles to find the best one. You need higher angles to hit the hoops further back.
+1046	TUTORIAL_BASKETBALL_PLAYSMART_TITLE	PLAY SMART
+1047	TUTORIAL_BASKETBALL_PLAYSMART_TEXT	Remember Basketball is all about the total score. Get the surefire hoops from the easier baskets first and see if your opponents are missing with their hoops. You may not need the high point hoops to win!
+1048	TUTORIAL_BASKETBALL_FEARRIM_TITLE	FEAR THE BACK OF THE RIM
+1049	TUTORIAL_BASKETBALL_FEARRIM_TEXT	The metal block attaching the rim to the backboard should be avoided. Although this may seem like a small target, it can be quite easy to accidentally land your driver on it. If you do, try to wiggle off the block and into the hoop using the aerobatics and nudge.
+1050	TUTORIAL_BASEBALL_HEADER	BASKETBALL: 
+1051	TUTORIAL_BASEBALL_HIGHLOW_TITLE	FLY HIGH, HIT LOW
+1052	TUTORIAL_BASEBALL_HIGHLOW_TEXT	To get the best distances, it is more important to control the angle your driver hits the bat than it is to hit the exact hotspot. Even a slight deviation from the centerline can send your driver tumbling.
+1053	TUTORIAL_BASEBALL_AEROBATICS_TITLE	TACTICAL AEROBATICS
+1054	TUTORIAL_BASEBALL_AEROBATICS_TEXT	Correct aerobatics usage is the key to homeruns and top baseball scores. Use aerobatics sparingly, do just enough to ensure you get a good hit.
+1055	TUTORIAL_BASEBALL_NUDGEFURTHER_TITLE	A NUDGE FURTHER
+1056	TUTORIAL_BASEBALL_NUDGEFURTHER_TEXT	Nudge quickly after striking the bat to get the maximum extra distance. If you launch low, nudge before hitting the bat to correct your driver altitude and approach angle.
+1057	TUTORIAL_SOCCER_HEADER	SOCCER:
+1058	TUTORIAL_SOCCER_400_TITLE	MAX POINTS
+1059	TUTORIAL_SOCCER_400_TEXT	The top score in Soccer is 400. Achieve this by scoring in all four corners as accurately as possible. You don't necessarily have to start accelerating instantly, watch for the goalkeeper's movements.
+1060	TUTORIAL_SOCCER_GOALKEEPER_TITLE	GOALKEEPER
+1061	TUTORIAL_SOCCER_GOALKEEPER_TEXT	Watch out for the goalkeeper, he reacts when you get close to him. Beat him by diving into the goal as far as away as possible from him - or dive between his legs!
+1062	TUTORIAL_SOCCER_AEROBATICS_TITLE	AEROBATICS
+1063	TUTORIAL_SOCCER_AEROBATICS_TEXT	Aerobatics is a lifesaver in Soccer. Use it to avoid the players and finally the goalkeeper. Even if aerobatics decrease your speed this usually doesn't hamper your ability to reach the goal.
+1064	TUTORIAL_DERBY_HEADER	DERBIES:
+1065	TUTORIAL_DERBY_HITS_TITLE	GO FOR POWERFUL HITS
+1066	TUTORIAL_DERBY_HITS_TEXT	Get maximum velocity relative to your target before you hit. The higher your speed, the more damage inflicted.
+1067	TUTORIAL_DERBY_WRECKING_TITLE	WRECKING DERBY
+1068	TUTORIAL_DERBY_WRECKING_TEXT	Contests in the Derby Arenas are scored by damage inflicted, wrecks caused and being in the top 3.
+1069	TUTORIAL_DERBY_TACTICS_TITLE	TACTICS
+1070	TUTORIAL_DERBY_TACTICS_TEXT	There are multiple ways to win the derby. You get points for damage done, kills and surviving to the final three. Although you get bonus points for being in the last three, this isn't always necessary if you've dealt out loads of damage.
+1071	AI1_NAME	JACK BENTON
+1072	AI2_NAME	KATIE JACKSON
+1073	AI3_NAME	SOFIA MARTINEZ
+1074	AI4_NAME	SALLY TAYLOR
+1075	AI5_NAME	JASON WALKER
+1076	AI6_NAME	RAY CARTER
+1077	AI7_NAME	FRANK MALCOV
+1078	AI1_BIO	Fast, aggressive and skilled, these are the words you hear often when there’s talk about Jack Benton. Few can match the speed of this 28-year old driver, and even fewer will survive the crashes with him. Racing has been Jack's whole life since he was ten, it’s his second nature. He spends lots of his free time practicing and aims for perfection. Jack will do whatever it takes to win. Jack is determined, experienced and cool, though he does display his sharp wit and humor occasionally, especially in company of ladies. This could be a reason why Jack came to blows with Jason Walker on a night out in bar, which ended up with Jason short of a few teeth and a girlfriend. During races, Jack keeps his cool and doesn’t tangle up in unnecessary crashing for the sake of it. Instead, he bides his time and utilizes all the possible aspects in the race to his advantage. He is quick to react and before you know it, you’ll be left behind his exhaust fumes. Jack is a restless soul, doing odd jobs around the globe, trying out some dangerous hobbies and living a carefree lifestyle. Jack has gotten quite good at ring of fire events where he flings his body superbly through the flaming hoops. Still, the most relaxing place for Jack is behind a steering wheel, going flatout.
+1079	AI2_BIO	34-year old former president of the Casual Driver’s Club, Sally Taylor found out that her driving style is better suited for race tracks than for rush-hour traffic. During her years sitting in the traffic jams, she has grown impatient and is quick to react to ever-changing situations. This makes her a dangerous and unpredictable opponent in the race tracks. What Sally lacks in her driving skills, she puts up in aggressiveness. Sally is known to ram against a fellow driver just for the sake of it and this usually creates situations where Sally can take ground while leaving the other racers tumbling on the road. Sally has a great deal of arrogance and generally thinks less of her opponents. It would be wise to avoid Sally or make sure she isn't racing near the top three... Unless you enjoy seeing the top drivers turn to lawnmowers and drive anywhere except in the road. Sally's crackpot nature makes her proficient in ski jump and her aggressive side is displayed in the field goal stunt arena.
+1080	AI3_BIO	If there is someone who can threaten Jack Benton’s win, it is the 29-year old Sofia Martinez. Sofia hails from Latin America and brings her calculating nature into the race tracks. While her style is completely different from Jack's, she still often finishes first. Whereas Benton's style is aggressive and calculating, Sofia’s is based on sheer driving skill and tactics. She picks the best lanes and sticks to them, trying to avoid contact where it is unnecessary. Sofia can be seen as rough, distant and outspoken, but generally she is the most professional of all racers in FlatOut. Most of the time she holds up her public image as the coolest racer around, but occasionally her private life charm and warmth comes through. Sofia's calculating nature gives her a natural advantage in royal flush, where she continually comes up with the highest combination of cards. 
+1081	AI4_BIO	Katie was born in Kansas and is the youngest of all her five sisters and six brothers. She spent her childhood on her family’s farm, tending cows and chicken until the herd was ran over by a speeding race car. The tragic event changed her life profoundly and the farmer’s daughter became an overnight racer. Nowadays, the 21-year old Katie is cheerful and easygoing most of the time, but may be a bit slow in the head occasionally. She often gets in trouble at the race track, either because of her lack of skills or by ill judgment of the situation ahead. These ‘accidents’ often lead other racers to think of Katie as silly and bothersome, not someone that is fit for the rough race tracks of FlatOut. Still, her presence brings livelier atmosphere among the rest of the racers. Katie's physique is excellent for high jumping and her fearless mentality has prepped her for the baseball events where she also prevails.
+1082	AI5_BIO	Jason Walker is a former 27-year old bouncer from Ohio who became a race driver mostly to get his revenge on the top cat of racing, Jack Benton. Jason inherited his first car from his late father, who was a catholic priest until a job related accident left him decapitated. Few years ago, Benton stopped by the bar Jason was working in and amongst other things had a chat with Jason’s girlfriend. Jason was left picking his teeth from the floor and Jack left with a new girlfriend. Jason is a short-sighted and aggressive driver, often utilizing various ways of bullying his opponents into submission. During races, Jason is known to battle aggressively throughout the race, often claiming a lane and sticking to it no matter what. Especially on close quarters where positions are quick to change, Jason can go totally off his rocker and ram everyone off the track, no matter the consequences.  
+1083	AI6_BIO	Ray is 27 and has collected a fine line of old motorbikes and old American cars. He got his first motorbike in the age of fourteen while living in Jamaica with his traveling family and has been racing ever since. His motto “Live and let drive” sums up his driving style perfectly. While he enjoys taking risks, he always tries to ensure that his driving doesn’t endanger the other competitors. Ray is calm and laid-back, almost casual in his driving style. He isn’t in the race for the competition, but just for enjoying himself and can easily leave the race track for the other, more competing racers. Ray is also a natural in the bowling arena and rules over the basketball court. Still, after the dust has cleared, Ray can often be seen in the top three. On his spare time he likes to spend time with his friends, collect and repair motor vehicles and listen to his extensive collection of reggae.
+1084	AI7_BIO	Frank Malcov is a 32-year old former top driver who hit his head and shattered his hand in a race accident, after getting bumped off the track by Jack Benton. Since the accident, Malcov hasn’t been able to win a single race. While it is clear to others that Malcov's career as a race driver is over, he still firmly believes that with practice he’ll be able to make a comeback. Malcov has a strong presence to him, but often displays himself as a well-meaning, but incoherent person. In the race track, Malcov still retains some of his former killer instincts and can be quick to react to the ever-changing nature of the race, but usually ends up roof first into the nearby gutter because of his way of overestimating his skills. Malcov is rarely seen in the top ranks anymore. Malcov's accident led to interesting developments in his stunt career. His body shape is very aerodynamic and therefore he excels in curling and stone skipping, but is lousy at high jump, ring of fire and ski jump events.  
+1085	UNLOCK_WINDERBY	1st IN EVERY DERBY CUP
+1086	UNLOCK_WINRACING	1st IN EVERY RACE CUP
+1087	UNLOCK_WINSTREET	1st IN EVERY STREET CUP
+1088	TITLE_CAREVOLUTION	CAR EVOLUTION
+1089	ICON_GAMESPY_QUICKRACE	QUICK RACE
+1090	ICON_GAMESPY_OPTIMATCH	OPTIMATCH
+1091	ICON_GAMESPY_CREATEGAME	CREATE GAME
+1092	ICON_GAMESPY_OPTIONS	OPTIONS
+1093	ICON_GAMESPY_BUDDYS	BUDDYS LIST
+1094	ICON_GAMESPY_PLAYERS	PLAYER LIST
+1095	ICON_GAMESPY_SCOREBOARDS	SCOREBOARDS
+1096	ICON_GAMESPY_OPTIONS_HEADSET	HEADSET
+1097	ICON_GAMESPY_OPTIONS_TV	TV SPEAKERS
+1098	ICON_GAMESPY_OPTIONS_APPEARONLINE	APPEAR ONLINE
+1099	ICON_GAMESPY_OPTIONS_APPEAROFFLINE	APPEAR OFFLINE
+1100	ICON_GAMESPY_LOBBY_CHANGECAR	CHANGE CAR
+1101	ICON_GAMESPY_LOBBY_CHANGEUPGRADE	CHANGE UPGRADE
+1102	ICON_GAMESPY_LOBBY_PLAYERDETAILS	PLAYER DETAILS
+1103	ICON_GAMESPY_LOBBY_SESSIONDETALS	SESSION DETAILS
+1104	ICON_GAMESPY_LOBBY_VIEWQUEUE	VIEW EVENT QUEUE
+1105	ICON_GAMESPY_LOBBY_VIEWRANKING	VIEW SESSION RANKING
+1106	ICON_GAMESPY_LOBBY_READY	READY
+1107	ICON_GAMESPY_LOBBY_UNREADY	UNREADY
+1108	ICON_GAMESPY_LOBBY_UPGRADE_0	0
+1109	ICON_GAMESPY_LOBBY_UPGRADE_50	50
+1110	ICON_GAMESPY_LOBBY_UPGRADE_100	100
+1111	ICON_GAMESPY_LOBBY_KICK	KICK PLAYER
+1112	ICON_GAMESPY_BUILD_PRESETS	PRESETS
+1113	ICON_GAMESPY_BUILD_ADDTRACK	ADD TRACKS
+1114	ICON_GAMESPY_BUILD_EDITTRACK	EDIT QUEUE
+1115	ICON_GAMESPY_BUILD_RACES	RACES
+1116	ICON_GAMESPY_BUILD_STUNTS	STUNTS
+1117	ICON_GAMESPY_BUILD_DERBIES	DERBIES
+1118	ICON_GAMESPY_BUILD_REGULARRACE	REGULAR RACES
+1119	ICON_GAMESPY_BUILD_PONGRACE	PONG RACES
+1120	ICON_GAMESPY_BUILD_WRECKINGDERBY	WRECKING DERBY
+1121	ICON_GAMESPY_BUILD_SURVIVORDERBY	SURVIVOR DERBY
+1122	ICON_GAMESPY_BUILD_FRAGDERBY	FRAG DERBY
+1123	ICON_GAMESPY_BUILD_TAG	TAG
+1124	ICON_GAMESPY_PLAYER_CANCELBUDDYREQUEST	CANCEL BUDDY REQUEST
+1125	ICON_GAMESPY_PLAYER_JOINBUDDY	JOIN BUDDY'S GAME
+1126	ICON_GAMESPY_PLAYER_REMOVEBUDDY	REMOVE BUDDY
+1127	ICON_GAMESPY_PLAYER_SENDGAMEINVITEVOICE	GAME INVITE WITH VOICE MESSAGE
+1128	ICON_GAMESPY_PLAYER_ACCEPTGAMEINVITE	ACCEPT GAME INVITE
+1129	ICON_GAMESPY_PLAYER_DECLINEGAMEINVITE	DECLINE GAME INVITE
+1130	ICON_GAMESPY_PLAYER_DECLINEBUDDYREQUEST	DECLINE BUDDY REQUEST
+1131	ICON_GAMESPY_PLAYER_BLOCKBUDDYREQUEST	BLOCK BUDDY REQUEST
+1132	ICON_GAMESPY_PLAYER_SENDGAMEINVITE	SEND GAME INVITE
+1133	ICON_GAMESPY_PLAYER_MUTE	MUTE
+1134	ICON_GAMESPY_PLAYER_UNMUTE	UNMUTE
+1135	ICON_GAMESPY_PLAYER_PROFILE	PLAYER PROFILE
+1136	ICON_GAMESPY_PLAYER_SENDFEEDBACK	SEND FEEDBACK
+1137	ICON_GAMESPY_VOICEMESSAGE_PLAY	PLAY
+1138	ICON_GAMESPY_VOICEMESSAGE_STOP	STOP
+1139	ICON_GAMESPY_VOICEMESSAGE_RECORD	RECORD
+1140	ICON_GAMESPY_VOICEMESSAGE_SEND	SEND
+1141	ICON_GAMESPY_SELECTACCOUNT	SELECT ACCOUNT
+1142	ICON_GAMESPY_CREATENEWACCOUNT	CREATE NEW ACCOUNT
+1143	ICON_GAMESPY_LOGIN_SELECTPROFILE	SELECT PROFILE
+1144	ICON_GAMESPY_LOGIN_ACCOUNTOPTIONS	ACCOUNT OPTIONS
+1145	ICON_GAMESPY_LOGIN_CREATENEWPROFILE	CREATE NEW PROFILE
+1146	ICON_GAMESPY_CONNECTIONTYPE_ISDN	ISDN
+1147	ICON_GAMESPY_CONNECTIONTYPE_MODEM	MODEM
+1148	ICON_GAMESPY_CONNECTIONTYPE_CABLE	CABLE
+1149	ICON_GAMESPY_CONNECTIONTYPE_DSL	DSL
+1150	ICON_GAMESPY_CONNECTIONTYPE_T1	T1
+1151	ICON_GAMESPY_CONNECTIONTYPE_T3LAN	T3 / LAN
+1152	GAMESPY_ACCOUNT_ENTERPASSWORD2	PLEASE ENTER A PASSWORD
+1153	GAMESPY_ACCOUNT_PROFILE_NAME	PLEASE ENTER A PROFILE NAME
+1154	GAMESPY_ACCOUNT_PROFILEAVAILABLE1	THE PROFILE NAME
+1155	GAMESPY_ACCOUNT_PROFILEAVAILABLE2	"IS NOT AVAILABLE.
+PLEASE ENTER A NEW PROFILE NAME."
+1156	GAMESPY_ACCOUNT_DELETE_CONFIRM	ARE YOU SURE YOU WANT TO DELETE ACCOUNT
+1157	GAMESPY_ACCOUNT_PASSWORD_AGAIN	"INCORRECT PASSWORD!#1
+
+PLEASE ENTER YOUR PASSWORD AGAIN"
+1158	GAMESPY_ACCOUNT_NOVALIDPROFILE	"NO VALID PROFILES FOUND 
+PLEASE ENTER A NEW PROFILE NAME."
+1159	GAMESPY_PROFILE_DELETE_CONFIRM	ARE YOU SURE YOU WANT TO DELETE PROFILE
+1160	GAMESPY_ACCOUNT_NOMATCH	THE PASSWORDS YOU ENTERED DO NOT MATCH. PLEASE ENTER THE PASSWORDS AGAIN
+1161	GAMESPY_ACCOUNTOPTIONS_PROFILENAME	PROFILE NAME
+1162	GAMESPY_ACCOUNTOPTIONS_DONE	DONE
+1163	GAMESPY_ACCOUNTOPTIONS_NEWSLETTER	PLEASE SEND DAILY NEWSLETTER
+1164	GAMESPY_ACCOUNTOPTIONS_NEWSLETTER_YES	YES
+1165	GAMESPY_ACCOUNTOPTIONS_NEWSLETTER_NO	NO
+1166	GAMESPY_ACCOUNTOPTIONS_STOREPASSWORD	STORE PASSWORD
+1167	GAMESPY_ACCOUNTOPTIONS_STOREPASSWORD_YES	YES
+1168	GAMESPY_ACCOUNTOPTIONS_STOREPASSWORD_NO	NO
+1169	GAMESPY_ACCOUNTOPTIONS_VERIFYPASSWORD	VERIFY PASSWORD
+1170	GAMESPY_ACCOUNTOPTIONS_PASSWORD	PASSWORD
+1171	GAMESPY_ACCOUNTOPTIONS_EMAIL	E-MAIL
+1172	GAMESPY_LOGIN_CONNECTIONTYPE	"In order to optimize the game server data sent to your PlayStation®2, we need to know your connection type.
+ Incorrect connection information will cause GameSpy to function improperly."
+1173	GAMESPY_CREATEACCOUNT_NOACCOUNT	No GameSpy account was found for
+1174	GAMESPY_CREATEACCOUNT_NOACCOUNT2	Would you like to create a free GameSpy ID account?
+1175	GAMESPY_ACCOUNT_ENTERPASSWORD	"Enter password to your 
+new GameSpy ID account and confirm it"
+1176	GAMESPY_ACCOUNT_INTRO	GameSpy ID is a single login that will give you access to all the systems across the GameSpy Network.Everything from using GameSpy to posting in our forums and downloading gaming files! Getting a GameSpy ID account is free and easy! Enter your e-mail address below and create a new account or search for available accounts.
+1177	GAMESPY_ACCOUNT_WELCOME	"Your GameSpy id account was found in the database. Please enter your account password. Remember, passwords are case sensitive, so ""abcd"" is not the same as ""ABCD""."
+1178	GAMESPY_PROFILE_OVERALLRANK	OVERALL RANK
+1179	GAMESPY_PROFILE_RACINGRANK	RACING RANK
+1180	GAMESPY_PROFILE_DERBYRANK	DERBY RANK
+1181	GAMESPY_PROFILE_STUNTRANK	STUNT RANK
+1182	GAMESPY_PROFILE_MIXEDRANK	MIXED RANK
+1183	GAMESPY_PROFILE_RACINGTIME	RACING TIME
+1184	GAMESPY_PROFILE_FAVOURITECAR	FAVOURITE CAR
+1185	GAMESPY_PROFILE_CARSWRECKED	CARS WRECKED
+1186	GAMESPY_PROFILE_WINS	WINS
+1187	GAMESPY_PROFILE_WINS_RACES	RACES
+1188	GAMESPY_PROFILE_WINS_PONG	PONG RACES
+1189	GAMESPY_PROFILE_WINS_WRECKINGDERBY	WRECKING DERBY
+1190	GAMESPY_PROFILE_WINS_SURVIVORDERBY	SURVIVOR DERBY
+1191	GAMESPY_PROFILE_WINS_FRAGDERBY	FRAG DERBY
+1192	GAMESPY_PROFILE_WINS_TAG	TAG!
+1193	GAMESPY_PROFILE_WINS_BOWLING	BOWLING
+1194	GAMESPY_PROFILE_WINS_FIELDGOAL	FIELD GOAL
+1195	GAMESPY_PROFILE_WINS_SOCCER	SOCCER
+1196	GAMESPY_PROFILE_WINS_CURLING	CURLING
+1197	GAMESPY_PROFILE_WINS_HIGHJUMP	HIGH JUMP
+1198	GAMESPY_PROFILE_WINS_STONESKIPPING	STONE SKIPPING
+1199	GAMESPY_PROFILE_WINS_DARTS	DARTS
+1200	GAMESPY_PROFILE_WINS_BLACKJACK	BLACKJACK
+1201	GAMESPY_PROFILE_WINS_SKIJUMP	SKI JUMP
+1202	GAMESPY_PROFILE_WINS_BOWLING2	BOWLING
+1203	GAMESPY_PROFILE_WINS_BASKETBALL	BASKETBALL
+1204	GAMESPY_PROFILE_WINS_BASEBALL	BASEBALL
+1205	GAMESPY_PROFILE_COMPARE_OVERALLRANK	OVERALL RANK
+1206	GAMESPY_PROFILE_COMPARE_RACINGRANK	RACING RANK
+1207	GAMESPY_PROFILE_COMPARE_DERBYRANK	DERBY RANK
+1208	GAMESPY_PROFILE_COMPARE_STUNTRANK	STUNT RANK
+1209	GAMESPY_PROFILE_COMPARE_MIXEDRANK	MIXED RANK
+1210	GAMESPY_PROFILE_COMPARE_RACERECORDS	RACE RECORDS
+1211	GAMESPY_PROFILE_COMPARE_DERBYRECORDS	DERBY RECORDS
+1212	GAMESPY_PROFILE_COMPARE_STUNTRECORDS	STUNT RECORDS
+1213	GAMESPY_LOBBY_VIEWRANKING_NAME	NAME
+1214	GAMESPY_LOBBY_VIEWRANKING_CAR	CAR
+1215	GAMESPY_LOBBY_VIEWRANKING_POINTS	POINTS
+1216	GAMESPY_LOBBY_VIEWTOURNAMENT_EVENT	EVENTS
+1217	GAMESPY_BUILD_WRECKINGDERBY	Players earn points by ramming into cars, destroying them and by being in the top 3 survivors. The player with the most points after only one player remains is the winner.
+1218	GAMESPY_BUILD_SURVIVORDERBY	Players ram into cars, trying to damage and destroy them. A hit must be made within 40 seconds or the player is disqualified. After each hit, the timer resets. The last player with a working car is the winner. 
+1219	GAMESPY_BUILD_FRAGDERBY	Players race until the round time expires. The player with the most cars destroyed (frags) is the winner. Resetting the car deducts one frag from the player.
+1220	GAMESPY_BUILD_RACE	Regular race events with customizable amount of laps
+1221	GAMESPY_BUILD_PONGRACE	Players race regular race tracks. After crossing the finish line, the players turn around and race into the opposite direction. Amount of turns can be customized.
+1222	GAMESPY_BUILD_TAG	In Tag! players are either hunters or prey. After a hunter collides with a prey, the prey is given a tag and turns into a hunter. The original hunter then turns back into prey and so on. The game ends after the round time expires and the player with the least tags is the winner.
+1223	GAMESPY_BUILD_LAPS	LAPS
+1224	GAMESPY_BUILD_TURNS	TURNS
+1225	GAMESPY_BUILD_TIME	TIME
+1226	GAMESPY_BUILD_DELETE	DELETE
+1227	GAMESPY_STATUS_LOGGEDIN	LOGGED IN:
+1228	GAMESPY_STATUS_DISCONNECTED	DISCONNECTED
+1229	GAMESPY_LOBBY_SESSIONDETAILS_GAMETYPE	GAME TYPE
+1230	GAMESPY_LOBBY_SESSIONDETAILS_GAMEMODE	GAME MODE
+1231	GAMESPY_LOBBY_SESSIONDETAILS_RANKED	RANKED
+1232	GAMESPY_LOBBY_SESSIONDETAILS_CARTYPE	CAR TYPE
+1233	GAMESPY_LOBBY_SESSIONDETAILS_UPGRADES	UPGRADES
+1234	GAMESPY_LOBBY_SESSIONDETAILS_NITRO	NITRO MULTIPLIER
+1235	GAMESPY_LOBBY_SESSIONDETAILS_PLAYERS	PLAYERS
+1236	GAMESPY_LOBBY_SESSIONDETAILS_RESERVEDFORBUDDYS	RESERVED FOR BUDDIES
+1237	GAMESPY_LOBBY_SESSIONDETAILS_LANGUAGE	LANGUAGE
+1238	TITLE_GAMESPY_FINDGAMES	FIND GAMES
+1239	TITLE_GAMESPY_PS2ONLINELOGIN	ONLINE LOGIN
+1240	TITLE_GAMESPY_ENTEREMAIL	ENTER E-MAIL
+1241	TITLE_GAMESPY_SELECTACCOUNT	SELECT ACCOUNT
+1242	TITLE_GAMESPY_ENTERPASSWORD	ENTER PASSWORD
+1243	TITLE_GAMESPY_SELECTPROFILE	SELECT PROFILE
+1244	TITLE_GAMESPY_CHANGEOPTIONS	CHANGE OPTIONS
+1245	HEADER_GAMESPY_LOGIN_SELECTGAMERTAG	SELECT LOGIN
+1246	HEADER_GAMESPY_BUILD_EDITQUEUE	EDIT EVENTS
+1247	HEADER_GAMESPY_FRIENDS	BUDDIES
+1248	HEADER_GAMESPY_INPUTEMAIL	ENTER YOUR E-MAIL ADDRESS
+1249	HEADER_GAMESPY_ACCOUNT_NEWACCOUNT	NEW GAMESPY ID ACCOUNT
+1250	HEADER_GAMESPY_ACCOUNT_HI	HI <account name>
+1251	HEADER_GAMESPY_ACCOUNT_PROFILES	PROFILES
+1252	HEADER_GAMESPY_LOGIN_ENTERPROFILE	ENTER PROFILE NAME
+1253	UI_DELETEPROFILE	DELETE
+1254	UI_VIBRATION	VIBRATION
+1255	TITLE_PROFILE_MONEY	MONEY
+1256	TITLE_PROFILE_CURRENTCAR	CURRENT CAR
+1257	TITLE_PROFILE_CURRENTCLASS	CURRENT CLASS
+1258	TITLE_PROFILE_CUPSPASSED	CUPS PASSED
+1259	TITLE_PROFILE_CARSUNLOCKED	CARS UNLOCKED
+1260	TITLE_PROFILE_GAMEPROGRESS	GAME PROGRESS
+1261	ICON_SPLITSCREEN_PRESETS	PRESETS
+1262	ICON_SPLITSCREEN_ADD	ADD TRACKS
+1263	ICON_SPLITSCREEN_EDIT	EDIT QUEUE
+1264	ICON_SPLITSCREEN_CONTINUE	CONTINUE
+1265	ICON_PARTY_PRESETS	PRESETS
+1266	ICON_PARTY_ADDSTUNT	ADD STUNTS
+1267	ICON_PARTY_EDITSTUNT	EDIT QUEUE
+1268	ICON_PARTY_CONTINUE	CONTINUE
+1269	ICON_PARTY_GORACE	GO RACE
+1270	ICON_SPLITSCREEN_ADDPLAYER	ADD PLAYER
+1271	ICON_SPLITSCREEN_REMOVEPLAYER	REMOVE PLAYER
+1272	ICON_SPLITSCREEN_GORACE	GO RACE
+1273	TITLE_GAMESPY_LOGIN	LOGIN
+1274	TITLE_GAMESPY_MAIN	GAMESPY MAIN
+1275	TITLE_GAMESPY_OPTIMATCH	FIND GAMES
+1276	TITLE_GAMESPY_CREATEGAME	CREATE GAME
+1277	TITLE_GAMESPY_LOBBY	LOBBY
+1278	TITLE_GAMESPY_PLAYERDETAILS	PLAYER DETAILS
+1279	TITLE_GAMESPY_PLAYERPROFILE	PLAYER PROFILE
+1280	TITLE_GAMESPY_UPGRADES	CHANGE UPGRADES
+1281	TITLE_GAMESPY_SESSIONDETAILS	SESSION DETAILS
+1282	TITLE_GAMESPY_VIEWTOURNAMENT	TOURNAMENT QUEUE
+1283	TITLE_GAMESPY_VIEWRANKING	SESSION RANKING
+1284	TITLE_GAMESPY_GAMEOPTIONS	GAME OPTIONS
+1285	TITLE_GAMESPY_BUILD_EDITRACE	EDIT RACE
+1286	TITLE_GAMESPY_BUILD	BUILD EVENT
+1287	TITLE_GAMESPY_PRESETS	SELECT PRESETS
+1288	TITLE_GAMESPY_EDITQUEUE	EDIT QUEUE
+1289	TITLE_GAMESPY_ONLINEOPTIONS	ONLINE OPTIONS
+1290	TITLE_GAMESPY_LEADERBOARDS	HIGHSCORES
+1291	HEADER_GAMESPY_LEADERBOARDS_OVERALL	OVERALL RANKINGS
+1292	HEADER_GAMESPY_LEADERBOARDS_RACES	RACES
+1293	HEADER_GAMESPY_LEADERBOARDS_STUNTS	STUNTS
+1294	HEADER_GAMESPY_LEADERBOARDS_DERBIES	DERBIES
+1295	HEADER_GAMESPY_LEADERBOARDS_MIXED	MIXED
+1296	HEADER_GAMESPY_LOGIN_SELECTLOGIN	SELECT LOGIN
+1297	HEADER_GAMESPY_LOGIN_INPUTPASSWORD	INPUT PASSWORD FOR
+1298	HEADER_GAMESPY_BUILD_EVENTS	EVENTS
+1299	HEADER_GAMESPY_BUILD_PRESETS	PRESETS
+1300	HEADER_GAMESPY_LOBBY_VIEWRANKING	SESSION RANKING
+1301	HEADER_GAMESPY_BUDDIES	BUDDIES
+1302	HEADER_GAMESPY_PLAYERS	PLAYERS
+1303	HEADER_GAMESPY_VOICEMESSAGETO	VOICE MESSAGE TO
+1304	CONFIG_HANDBRAKE	HANDBRAKE
+1305	CONFIG_NITRO	NITRO
+1306	CONFIG_GEARDOWN	GEAR DOWN
+1307	CONFIG_GEARUP	GEAR UP
+1308	CONFIG_PAUSE	PAUSE
+1309	CONFIG_STEERING	STEERING
+1310	CONFIG_CAMERA	CAMERA
+1311	CONFIG_RAGDOLL	NITRO / DRIVER LAUNCH
+1312	CONFIG_RESET	RESET
+1313	CONFIG_BRAKE	BRAKE / REVERSE
+1314	CONFIG_THROTTLE	THROTTLE
+1315	CONFIG_LOOK	LOOK BACK
+1316	CONFIG_THROTTLEBRAKE	THROTTLE / BRAKE
+1317	OPTIONS_METERS	METERS
+1318	OPTIONS_HUD	HUD
+1319	OPTIONS_BONUSES	SHOW BONUSES
+1320	OPTIONS_INTRODUCTIONS	SHOW INTRODUCTIONS
+1321	OPTIONS_METERS_KPH	KMH
+1322	OPTIONS_METERS_MPH	MPH
+1323	OPTIONS_ON	ON
+1324	OPTIONS_OFF	OFF
+1325	OPTIONS_HUD_ALL	ALL
+1326	OPTIONS_HUD_SPEED	SPEEDOMETER
+1327	OPTIONS_HUD_STATS	STATS
+1328	OPTIONS_HUD_NONE	NONE
+1329	OPTIONS_SFXVOLUME	SFX VOLUME
+1330	OPTIONS_MUSICVOLUME	MUSIC VOLUME
+1331	OPTIONS_MASTERVOLUME	MASTER VOLUME
+1332	OPTIONS_CHANNELS	CHANNELS
+1333	OPTIONS_CHANNELS_STEREO	STEREO
+1334	OPTIONS_CHANNELS_MONO	MONO
+1335	OPTIONS_CHANNELS_SURROUND	Dolby® Pro Logic II
+1336	ICON_OPTIONS_LAYOUT_1	PRESET 1
+1337	ICON_OPTIONS_LAYOUT_2	PRESET 2
+1338	ICON_OPTIONS_LAYOUT_3	PRESET 3
+1339	ICON_OPTIONS_LAYOUT_4	PRESET 4
+1340	OPTIONS_ACCEPT	ACCEPT
+1341	PS2_NET_CONF_NO_VALID	No valid network configuration was found. please insert a memory card (8MB)(for PlayStation®2) with Your Network Configuration file which includes a valid broadband network configuration into MEMORY CARD slot 1, or select 'Edit Network Configuration' to create a new configuration (all your unsaved progress will be lost).
+1342	AUTH_GUEST	Guest
+1343	AUTH_LOST	Network connection lost. Do you want to start the troubleshooter?
+1344	AUTH_YES	YES
+1345	AUTH_NO	NO
+1346	AUTH_CONNECT	Your Xbox console cannot connect to Xbox Live. Press A to start the troubleshooter or B to cancel.
+1347	AUTH_UPDATE	A required update is available for the Xbox Live service. You cannot connect to Xbox Live until the update is installed.
+1348	AUTH_UPDATE_OK	UPDATE
+1349	AUTH_CANCEL	CANCEL
+1350	AUTH_ACCOUNT_NO	This account is not current. You need to update the account in Account Recovery.
+1351	AUTH_RECOVERY	ACCOUNT RECOVERY
+1352	AUTH_BUSY	The Xbox Live service is very busy. Please try again later.
+1353	AUTH_TRYAGAIN	TRY AGAIN
+1354	AUTH_LOGIN	Login Failed. Do you want to start the troubleshooter?
+1355	AUTH_MESSAGE_IMPORTANT	You have an important message from Xbox Live. You must read this message before you can sign in.
+1356	AUTH_MESSAGE_READ	READ MESSAGE
+1357	AUTH_MESSAGE_NEW	You have a new Xbox Live message. Would you like to read it now?
+1358	AUTH_PASSCODE	Enter pass code
+1359	AUTH_PASSCODE_INCORRECT	Incorrect pass code
+1360	AUTH_CONTROLLER	Connect controller
+1361	AUTH_WAITING	Waiting for others
+1362	AUTH_SIGNIN	SIGN IN
+1363	AUTH_ACCOUNT	New Account
+1364	AUTH_PLAYER1	Player 1
+1365	AUTH_START_2	"Press ""start"" "
+1366	LIVE_LOBBY_NOWUNRANKED	THIS GAME IS NOW UNRANKED
+1367	LIVE_LOBBY_NOWUNRANKED_CHOOSE	Would you like to continue in this session or find and join to a new ranked game session?
+1368	UI_FINDRANKED	FIND RANKED GAMES
+1369	UI_CONTINUE	CONTINUE
+1370	LIVE_FAILED	Create game failed, do you want to retry?
+1371	UI_TRACKINFO	TRACK INFO
+1372	UI_CREATEGAME	CREATE GAME
+1373	UI_SEND	SEND
+1374	UI_DELETE	DELETE
+1375	UI_REFRESH	REFRESH
+1376	UI_FINDGAMES	FIND GAMES
+1377	UI_EVENTHELP	EVENT HELP
+1378	UI_COMPARE	COMPARE
+1379	TITLE_LINK_FOUNDGAMES	FOUND GAMES
+1380	TITLE_LAN_FOUNDGAMES	FOUND GAMES
+1381	TITLE_GAMESPY_FOUNDGAMES	FOUND GAMES
+1382	TITLE_MULTIPLAYER_GAMEOPTIONS	GAME OPTIONS
+1383	MULTIPLAYER_LOBBY_QUITGAME	Are you sure you want to leave this game session?
+1384	LIVE_LOGIN_CREATENEWACCOUNT	CREATE NEW ACCOUNT
+1385	AUTH_INVALID_ACCOUNT	This account is not current. Press A to update the account in Account Recovery or B to cancel.
+1386	AUTH_SIGNOUT	Are you sure you want to sign out?
+1387	AUTH_DUPLICATE	You were signed out of Xbox Live because another person signed in using your account. Press A to continue.
+1388	AUTH_CABLE	Cable removed
+1389	MULTIPLAYER_GAMEMODE_PONGRACE	PONG RACE
+1390	MULTIPLAYER_GAMEMODE_RACE	RACE
+1391	MULTIPLAYER_GAMEMODE_WRECKINGDERBY	WRECKING DERBY
+1392	MULTIPLAYER_GAMEMODE_SURVIVORDERBY	SURVIVOR DERBY
+1393	MULTIPLAYER_GAMEMODE_TAG	TAG
+1394	MULTIPLAYER_GAMEMODE_FRAGDERBY	FRAG DERBY
+1395	MULTIPLAYER_GAMEMODE	GAME MODE
+1396	MULTIPLAYER_GAMETYPE	GAME TYPE
+1397	MULTIPLAYER_GAMETYPE_RACE	RACE
+1398	MULTIPLAYER_GAMETYPE_STUNT	STUNT
+1399	MULTIPLAYER_GAMETYPE_DERBY	DERBY
+1400	MULTIPLAYER_GAMETYPE_MIXED	MIXED
+1401	MULTIPLAYER_HOST	HOST
+1402	MULTIPLAYER_PLAYER	Player
+1403	MULTIPLAYER_GAME	GAME
+1404	MULTIPLAYER_ROUNDTIME	ROUND TIME
+1405	MULTIPLAYER_TIMELIMIT	TIME LIMIT
+1406	MULTIPLAYER_LAPS	LAP(S)
+1407	MULTIPLAYER_TAG_HUNTERS	HUNTERS
+1408	MULTIPLAYER_TRACKTYPE	TRACK TYPE
+1409	MULTIPLAYER_RANKEDGAME	RANKED GAME
+1410	MULTIPLAYER_TURNS	TURNS
+1411	MULTIPLAYER_TRACK	TRACK
+1412	MULTIPLAYER_MISC	MISC
+1413	MULTIPLAYER_EVENT	EVENT
+1414	MULTIPLAYER_NAME	NAME
+1415	MULTIPLAYER_CAR	CAR
+1416	MULTIPLAYER_RANK	RANK
+1417	MULTIPLAYER_TRACKTYPE_FOREST	FOREST
+1418	MULTIPLAYER_TRACKTYPE_FIELDS	FIELD
+1419	MULTIPLAYER_TRACKTYPE_DESERT	DESERT
+1420	MULTIPLAYER_TRACKTYPE_CITY	CITY
+1421	MULTIPLAYER_TRACKTYPE_CANAL	CANAL
+1422	MULTIPLAYER_TRACKTYPE_ARENA	ARENA
+1423	MULTIPLAYER_TRACKTYPE_NASCAR	OVAL
+1424	MULTIPLAYER_TRACKTYPE_RACING	RACING
+1425	MULTIPLAYER_TRACKTYPE_STUNT	STUNT
+1426	MULTIPLAYER_TRACKTYPE_DERBY	DERBY
+1427	MULTIPLAYER_CARTYPE	CAR TYPE
+1428	MULTIPLAYER_CARTYPE_DERBY	DERBY
+1429	MULTIPLAYER_CARTYPE_RACING	RACE
+1430	MULTIPLAYER_CARTYPE_STREET	STREET
+1431	MULTIPLAYER_CARTYPE_ANY	ANY
+1432	MULTIPLAYER_RESERVED	RESERVED FOR FRIENDS
+1433	MULTIPLAYER_LANGUAGE	LANGUAGE
+1434	MULTIPLAYER_LANGUAGE_ANY	ANY
+1435	MULTIPLAYER_LANGUAGE_ENGLISH	ENGLISH
+1436	MULTIPLAYER_LANGUAGE_GERMAN	GERMAN
+1437	MULTIPLAYER_LANGUAGE_FRENCH	FRENCH
+1438	MULTIPLAYER_LANGUAGE_SPANISH	SPANISH
+1439	MULTIPLAYER_LANGUAGE_ITALIAN	ITALIAN
+1440	MULTIPLAYER_UPGRADES	UPGRADES
+1441	MULTIPLAYER_UPGRADES_CHOICE	SELECTABLE
+1442	MULTIPLAYER_CHANGINGCAR	Changing car
+1443	MULTIPLAYER_POINTS	POINTS
+1444	MULTIPLAYER_RANKS	RANKS
+1445	MULTIPLAYER_NOSESSION	This game session is no longer available.
+1446	MULTIPLAYER_HOSTCHANGEOPTIONS	Host has changed game options
+1447	OPTIRESULTS_NOGAME	We are sorry no games were found matching your criteria. Would you like to create a new game, or search again?
+1448	OPTIRESULTS_SEARCH	SEARCH AGAIN
+1449	GAMESPYRESULTS_NOTJOIN	This game session is no longer available.
+1450	GAMESPYRESULTS_TRY	TRY AGAIN
+1451	GAMESPYRESULTS_ANOTHER	SELECT ANOTHER GAME
+1452	STUNTEVENT_BOWLING	BOWLING
+1453	STUNTEVENT_FIELDGOAL	FIELD GOAL
+1454	STUNTEVENT_SOCCER	SOCCER
+1455	STUNTEVENT_CURLING	CURLING
+1456	STUNTEVENT_HIGHJUMP	HIGH JUMP
+1457	STUNTEVENT_STONESKIPPING	STONE-SKIPPING
+1458	STUNTEVENT_DARTS	DARTS
+1459	STUNTEVENT_ROYALFLUSH	ROYAL FLUSH
+1460	STUNTEVENT_SKIJUMP	SKI JUMP
+1461	STUNTEVENT_BASKETBALL	BASKETBALL
+1462	STUNTEVENT_BASEBALL	BASEBALL
+1463	GAMESPY_BUDDY_REMOVE_LIST	Are you sure you wish to remove this buddy?
+1464	LIVE_CANNOTJOINFRIEND	This game session is no longer available. Press A to continue.
+1465	LIVE_IMAGINARY_FRIEND	You cannot add yourself as a friend
+1466	MULTIPLAYER_CANNOTJOINFRIEND	Cannot join buddy
+1467	MULTIPLAYER_IMAGINARYFRIEND	You cannot add yourself as a buddy
+1468	MULTIPLAYER_WASNOTFOUND	was not found
+1469	HEADER_MULTIPLAYER_ENTERNAME	ENTER GAMERTAG
+1470	HEADER_LIVE_FEEDBACKTO	FEEDBACK TO
+1471	HEADER_LIVE_VOICEMESSAGETO2	VOICE MESSAGE TO
+1472	TITLE_MULTIPLAYER_RANKINGS	RANKINGS
+1473	TITLE_MULTIPLAYER_RACERANKING	RACE RANKING
+1474	TITLE_MULTIPLAYER_STUNTRANKING	STUNT RANKING
+1475	TITLE_MULTIPLAYER_DERBYRANKING	DERBY RANKING
+1476	TITLE_MULTIPLAYER_MIXEDRANKING	MIXED RANKING
+1477	MULTIPLAYER_LOBBY_NOTREADY	Some players are not ready, do you want to start the game without them?
+1478	MULTIPLAYER_PROFILE_WINS	WINS
+1479	MULTIPLAYER_PROFILE_TIMEPLAYED	TIME PLAYED
+1480	MULTIPLAYER_PROFILE_FAVORITECAR	FAVORITE CAR
+1481	MULTIPLAYER_PROFILE_CARSWRECKED	CARS WRECKED
+1482	MULTIPLAYER_PROFILE_DISCONNECTS	DISCONNECTS
+1483	ICON_MULTIPLAYER_PLAYER_KICK	KICK PLAYER
+1484	ICON_MULTIPLAYER_PLAYER_PROFILE	PROFILE
+1485	ICON_MULTIPLAYER_RACES	RACES
+1486	ICON_MULTIPLAYER_DERBIES	DERBIES
+1487	ICON_MULTIPLAYER_STUNTS	STUNTS
+1488	ICON_MULTIPLAYER_MIXED	MIXED
+1489	ICON_MULTIPLAYER_SHOWALL	SHOW ALL
+1490	ICON_MULTIPLAYER_SHOWFRIENDS	SHOW FRIENDS
+1491	ICON_MULTIPLAYER_SHOWPLAYER	JUMP TO PLAYER
+1492	TITLE_LIVE_FEEDBACK	FEEDBACK
+1493	LIVE_FEEDBACK_POSITIVE	POSITIVE FEEDBACK
+1494	LIVE_FEEDBACK_NEGATIVE	NEGATIVE FEEDBACK
+1495	TITLE_LIVE_VOICEMESSAGE	VOICE MESSAGE
+1496	LIVE_VOICEMESSAGETO	VOICE MESSAGE TO
+1497	LIVE_VOICEMESSAGEFROM	VOICE MESSAGE FROM
+1498	ICON_MULTIPLAYER_GAMEOPTIONS	GAME OPTIONS
+1499	ICON_MULTIPLAYER_BUILDTOURNAMENT	BUILD EVENT
+1500	ICON_MULTIPLAYER_STARTRACE	START RACE
+1501	ICON_LIVE_SELECTFRIEND	SELECT FRIEND
+1502	ICON_MULTIPLAYER_SELECTBUDDY	SELECT BUDDY
+1503	ICON_LIVE_ADDFRIEND	ADD FRIEND
+1504	ICON_MULTIPLAYER_ADDBUDDY	ADD BUDDY
+1505	ICON_LIVE_PLAYER_ACCEPTFRIENDREQUEST	ACCEPT FRIEND REQUEST
+1506	ICON_LIVE_PLAYER_CANCELGAMEINVITE2	CANCEL GAME INVITE
+1507	ICON_LIVE_PLAYER_SENDFRIENDREQUESTVOICE	SEND FRIEND REQUEST WITH VOICE
+1508	ICON_LIVE_PLAYER_SENDFRIENDREQUEST	SEND FRIEND REQUEST
+1509	TITLE_GAMESPY_ENTERPROFILENAME	ENTER PROFILE NAME
+1510	HEADER_GAMESPY_ENTERPROFILENAME	ENTER PROFILE NAME
+1511	ICON_GAMESPY_FINDGAMES	FIND GAMES
+1512	ICON_GAMESPY_BUDDIES	BUDDIES LIST
+1513	ICON_GAMESPY_LOGOUT	DISCONNECT
+1514	TITLE_GAMESPY_CONFIRMPASSWORD	CONFIRM PASSWORD
+1515	TITLE_GAMESPY_CREATEACCOUNT	CREATE ACCOUNT
+1516	TITLE_GAMESPY_ENTERNEWPROFILE	ENTER NEW PROFILE
+1517	HEADER_GAMESPY_ENTERNEWPROFILE	ENTER NEW PROFILE
+1518	HEADER_GAMESPY_LOGIN_CONFIRMPASSWORD	CONFIRM PASSWORD
+1519	MULTIPLAYER_LANGUAGE_ANY_DESCRIPTION	Any language can be used in the session
+1520	MULTIPLAYER_MINUTES	MINUTES
+1521	PS2_SCEA_DNAS_EULA	"This Software uses ""DNAS"" (Dynamic Network Authentication System), a proprietary authentication system created by Sony Computer Entertainment Inc. (""SCEI""). ""DNAS"" retrieves information about a user's hardware and software for authentication, copy protection, account blocking, system, rules, or game management and other purposes. The information collected does not identify the user personally and will not be shared with any non-SCE company. A PUBLISHER CAN COMBINE THIS INFORMATION WITH PERSONALLY IDENTIFYING INFORMATION FROM THE PUBLISHER'S RECORDS IF THE USER PROVIDES THE PERSONALLY IDENTIFYING INFORMATION. BEFORE PROVIDING ANY PERSONAL INFORMATION TO A PUBLISHER, PLEASE BE SURE TO REVIEW THE PUBLISHER'S PRIVACY POLICY AND TERMS AND CONDITIONS OF USE. DO NOT PROVIDE PERSONALLY IDENTIFYING INFORMATION TO A PUBLISHER UNLESS YOU ACCEPT THE CONDITIONS OF USE AND TERMS OF THEIR PRIVACY POLICY. SCEI, Sony Computer Entertainment America (""SCEA"") and their affiliates cannot guarantee the continuous operation of the ""DNAS"" servers. SCEA shall not be liable for any delay or failure of the ""DNAS"" servers to perform. If you receive a message during login identifying a ""DNAS"" authentication error, please contact SCEA Consumer Services at 1-866-466-5333. For additional information concerning ""DNAS"", visit www.us.playstation.com/DNAS. In the event of a systems incompatibility or inoperability with DNAS, the sole liability of SCEI, SCEA and their affiliates shall be limited to the repair or replacement of the user's affected game software, console or peripherals at the option of SCEA. SCEA, its parents, affiliates, or licensed Publishers shall not be liable for any delays, system failures, authentication failures, or system outages, which may, from time to time, affect online game play or access thereto."
+1522	PS2_SCEE_DNAS_EULA	"This Software uses ""DNAS"" (Dynamic Network Authentication System), a proprietary authentication system created by Sony Computer Entertainment Inc. (""SCEI""). ""DNAS"" retrieves information about a user's hardware and software for authentication, copy protection, account blocking, system, rules, or game management and other purposes. SCEI, Sony Computer Entertainment Europe (""SCEE"") and their affiliates cannot guarantee the continuous operation of the ""DNAS"" servers. SCEE shall not be liable for any delay or failure of the ""DNAS"" servers to perform. If you receive a message during login identifying a ""DNAS"" authentication error, please contact your local PlayStation Customer Care line on the number provided in the software manual. For additional information concerning ""DNAS"", refer to PlayStation.com. In the event of a systems incompatibility or inoperability with DNAS, the sole liability of SCEI, SCEE and their affiliates shall be limited to the repair or replacement of the user's affected, game software, console or peripherals at the option of SCEE. SCEE, its parents, affiliates, or licensed Publishers shall not be liable for any delays, system failures, authentication failures, or system outages, which may, from time to time, affect online game play or access thereto."
+1523	PS2_DNAS2_SS_SERVER_BUSY2	The network authentication server is busy. Please try again later.
+1524	PS2_DNAS2_SS_BEFORE_SERVICE2	This software title is not in service.
+1525	PS2_DNAS2_SS_OUT_OF_SERVICE2	This software title is not in service.
+1526	PS2_DNAS2_SS_END_OF_SERVICE2	The network authentication server is not in service.
+1527	PS2_DNAS2_SS_SESSION_TIME_OUT2	Connection to the network authentication server has timed out. Please try again later.
+1528	PS2_DNAS2_SS_INVALID_SERVER2	A network authentication system error has occurred.
+1529	PS2_DNAS2_SS_INTERNAL_ERROR2	A network authentication system error has occurred.
+1530	PS2_DNAS2_SS_EXTERNAL_ERROR2	A network authentication system error has occurred.
+1531	PS2_DNAS2_SS_INVALID_PS22	A PlayStation®2 hardware information error has occurred.
+1532	PS2_DNAS2_SS_INVALID_MEDIA2	A PlayStation®2 disc information error has occurred.
+1533	PS2_DNAS2_SS_INVALID_AUTHDATA2	A PlayStation®2 disc information error has occurred.
+1534	PS2_DNAS2_SS_INVALID_HDD_BINDING2	A PlayStation®2 hardware information error has occurred.
+1535	PROFILE_OK	OK
+1536	PROFILE_CONTINUE	CONTINUE
+1537	PROFILE_LOAD_UNABLE	UNABLE TO LOAD PROFILE.
+1538	PROFILE_BACK	BACK
+1539	PROFILE_DASHBOARD	XBOX DASHBOARD
+1540	ERROR_CONTROLLER_DISCONNECTED_NOPAUSE	Please reconnect the controller to controller port %d.
+1541	ERROR_CONTROLLER_DISCONNECTED_PAUSE	Please reconnect the controller to controller port %d and press start to continue.
+1542	ERROR_DAMAGED_SAVE_TITLE	DAMAGED GAME
+1543	ERROR_CONTROLLER_DISCONNECTED_INMENU	Please reconnect the controller and press START to continue.
+1544	PROFILE_RETRY	RETRY
+1545	PROFILE_CHECKINGMEMORYCARD_PS2	Checking memory card (8MB)(for PlayStation®2) in MEMORY CARD slot 1. Do not remove memory card (8MB)(for PlayStation®2), controller or reset/switch off the console.
+1546	PROFILE_AUTOSAVE_WARNING_PS2	Warning: This title uses an autosave feature. Insertion of a memory card (8MB) (for PlayStation®2) beyond this point may result in data being overwritten.
+1547	ERROR_CORRUPTED_SAVE_PS2	CORRUPTED SAVE
+1548	PROFILE_CONTINUE_WITHOUT_SAVING	CONTINUE WITHOUT SAVING
+1549	PS2_SCEA_FOOTER	Please write down the error code number, and contact SCEA at 1-866-466-5333 or via SCEA's website, www.us.playstation.com.
+1550	PS2_SCEE_FOOTER_CHECK	Please check the start and end dates for this online title at PlayStation.com.
+1551	PS2_SCEE_FOOTER_GOTO	Please go to PlayStation.com for more information.
+1552	PS2_SCEE_FOOTER_CONTINUE	If you continue to experience the same problem please contact your local PlayStation Customer Care line on the number provided in the software manual.
+1553	PS2_SCEE_FOOTER_CONTACT	Please contact your local PlayStation Customer Care line on the number provided in the software manual for assistance.
+1554	PS2_SCEE_FOOTER_DISC	Try cleaning the disc using an approved method as detailed on PlayStation.com. If the problem continues to occur please contact your local PlayStation Customer Care line on the number provided in the software manual.
+1555	PS2_NET_HEADER	Network Error (%i)
+1556	PS2_NET_PROXY	Error in proxy setting.
+1557	PS2_NET_TIMEOUT	Connection timed out. Please try connecting again at a later time.
+1558	PS2_NET_SSL	Connection to the DNAS server failed.
+1559	PS2_NET_DNS_HOST_NOT_FOUND	There was an error in the response from the DNS server. Please check your network configuration.
+1560	UI_ACCEPT	ACCEPT
+1561	UI_DECLINE	DECLINE
+1562	UI_ABORT	ABORT
+1563	UI_RETRY	RETRY
+1564	UI_CANCEL	CANCEL
+1565	PS2_CONNECTION_SELECT_CREATE	Create or edit network configuration
+1566	PS2_CONNECTION_SELECT_STARTCONFIG	ARE YOU SURE YOU WANT TO START NETWORK CONFIGURATION?
+1567	GAMESPY_NOT_AVAILABLE	Online play for FlatOut 2 is temporarily unavailable due to maintenance.
+1568	INGAME_RACERESULTS_NAME	NAME
+1569	INGAME_RACERESULTS_CAR	CAR
+1570	INGAME_RACERESULTS_BESTLAP	BEST LAP
+1571	INGAME_RACERESULTS_TAGS	TAGS
+1572	INGAME_RACERESULTS_HUNTERTIME	AS HUNTER
+1573	INGAME_RACERESULTS_WRECKPOINTS	WRECK
+1574	INGAME_RACERESULTS_CRASHPOINTS	CRASH
+1575	INGAME_RACERESULTS_BONUS	BONUS
+1576	INGAME_RACERESULTS_TOTAL	TOTAL
+1577	INGAME_RACERESULTS_FRAGS	FRAGS
+1578	INGAME_RACERESULTS_RESETS	RESETS
+1579	INGAME_RACERESULTS_SURVIVALTIME	TIME
+1580	INGAME_RACERESULTS_R1	R1
+1581	INGAME_RACERESULTS_R2	R2
+1582	INGAME_RACERESULTS_R3	R3
+1583	INGAME_RACERESULTS_R4	R4
+1584	INGAME_RACERESULTS_R5	R5
+1585	INGAME_RACERESULTS_R6	R6
+1586	INGAME_RACERESULTS_ROW	ROW
+1587	INGAME_RACERESULTS_VALUE	VALUE
+1588	INGAME_RACERESULTS_SUIT	SUIT
+1589	INGAME_RACERESULTS_BEST	BEST
+1590	STUNTEVENT_RINGOFFIRE	RING OF FIRE
+1591	ICON_LIVE_VOICEMESSAGE	LISTEN TO VOICE MESSAGE
+1592	ICON_LIVE_PLAYER_CANCELGAMEINVITE	CANCEL GAME INVITE
+1593	TRACK_DESCRIPTION_FOREST	Tracks running through a wooded region featuring canyons and thick pine forests. Lumbermills and recreational areas are common sights in this wooded area.
+1594	TRACK_DESCRIPTION_FOREST_1A	Starting near the local car part shop, this circuit takes you through a few rough logging areas, detours to a small highway and then turns back to the shop.
+1595	TRACK_DESCRIPTION_FOREST_1B	Starting near Mt. Dreadmist, the road runs past the local car part shop and eventually makes it's way through the lumber yards in this area.
+1596	TRACK_DESCRIPTION_FOREST_1C	Taking a detour through lush pine tree valleys, the route runs through a major logging area.
+1597	TRACK_DESCRIPTION_FOREST_2A	Starting near the BMX stunt track, the road takes you through a narrow gorge - which can prove interesting if you are in the middle with a large bunch of cars. 
+1598	TRACK_DESCRIPTION_FOREST_2B	Evening race near the BMX stunt track, the track winds through narrow paths and amongst the cliffs. Banked roads and tight turns require extra precision.
+1599	TRACK_DESCRIPTION_FOREST_2C	Old gas stations, heavily banked roads, racing along cliffsides and a nice downhill run to the local water supply yard.
+1600	TRACK_DESCRIPTION_FIELDS	These races take place during the autumn harvest. Tracks feature muddy roads with occasional tarmac surfaces along with hay bales, barns and rural farm areas.
+1601	TRACK_DESCRIPTION_FIELDS_1A	Race track running along the outskirts of the grand Ranch, the route takes you along country roads hemmed in by farm machinery and hay bales.
+1602	TRACK_DESCRIPTION_FIELDS_1B	Lakeside route that passes through a wooden bridge under repairs, a large farm yard and barns.
+1603	TRACK_DESCRIPTION_FIELDS_1C	Race through a large ranch, featuring tight turns around barns and fields
+1604	TRACK_DESCRIPTION_FIELDS_2A	Speeding around a great lake, this race takes you into wide open farmland and recreation areas suffering from flash floods.
+1605	TRACK_DESCRIPTION_FIELDS_2B	This route takes you into the rural areas, cutting through a homely farm yard and amongst the peaceful scenery.
+1606	TRACK_DESCRIPTION_FIELDS_2C	Get ready to crash through the local greenhouse community and pass by the beach camping area.
+1607	TRACK_DESCRIPTION_ARENA	Wilder routes with banked corners and enough space for racing or derby events. Figure of eights, Ovals, Bowls.. It's all here.
+1608	TRACK_DESCRIPTION_ARENA_1	Long, wide figure of eight situated in the middle of nowhere. Large mesas surround this fun little arena.
+1609	TRACK_DESCRIPTION_ARENA_2	A looping tri-oval running through mountainous forest scenery - complete with a concrete bridge looping over itself.
+1610	TRACK_DESCRIPTION_ARENA_3	Four steeply banked bowls connected by two long straight pieces of road - all in a sparse desert wasteland.
+1611	TRACK_DESCRIPTION_ARENA_4	Oval track with gravel surface, loads of roadside objects to crash into … or introduce your opponent to!
+1612	TRACK_DESCRIPTION_ARENA_5	Figure of eight gravel track with a long history of serious crashes in the middle.
+1613	TRACK_DESCRIPTION_ARENA_6	A real crash alley with two straights set side by side with hairpin turns at both ends. Going through the straights untouched is a feat in itself.
+1614	TRACK_DESCRIPTION_CANAL	Race around canals set in the outskirts of a large city. Lots of alternative routes and shops to go through.
+1615	TRACK_DESCRIPTION_CANAL_1A	Neighborhood of small apartments situated near the canals. Alternative routes take you over rooftops and through narrow tunnels.
+1616	TRACK_DESCRIPTION_CANAL_1B	The longest canal route, this includes a drive-through parking hall, freight containers and a series of railroad structures.
+1617	TRACK_DESCRIPTION_CANAL_1C	Shortest canal route featuring open-air basketball courts and multiple canal crossings.
+1618	TRACK_DESCRIPTION_CITY	Bustling business district with parks, small shops and skyscrapers.
+1619	TRACK_DESCRIPTION_CITY_1A	Office buildings, glass towers, an underground car park and a gas station are all here to crash through.
+1620	TRACK_DESCRIPTION_CITY_1B	Race takes place amongst construction sites, truck terminals and highways built amid the city.
+1621	TRACK_DESCRIPTION_CITY_1C	This route takes you amongst narrow residential blocks, through a gigantic mall and onto the highspeed highway.
+1622	TRACK_DESCRIPTION_CITY_2A	Crash through the local mall and take a shortcut through the back alleys whilst avoiding the more respectable business districts.
+1623	TRACK_DESCRIPTION_CITY_2B	Industrialized city district dominated by massive construction sites, narrow streets and monorail connections.
+1624	TRACK_DESCRIPTION_CITY_2C	Fast paced route combining tight maintenance tunnels and the wide open areas of the construction site. 
+1625	TRACK_DESCRIPTION_DERBY	Derby areas have a wide variety of settings, from small stadiums arenas to large arenas, all offering different challenges.
+1626	TRACK_DESCRIPTION_DERBY_1	Old abandoned gas station with a real scrap yard atmosphere.
+1627	TRACK_DESCRIPTION_DERBY_2	The huge parking lot of a local supermarket has been rented for some destruction derby havoc.
+1628	TRACK_DESCRIPTION_DERBY_3	Action takes place around a skyscraper construction site set in the middle of the city. Building materials are scattered everywhere!
+1629	TRACK_DESCRIPTION_DERBY_4	A concrete bowl with an asphalt surface that includes a small 4-way jump in the middle.
+1630	TRACK_DESCRIPTION_DERBY_5	A small and muddy arena. Mounds of sand guarantee a hectic time and lots of damaged rooftops.
+1631	TRACK_DESCRIPTION_DERBY_6	Gravel track with a huge depression in the middle of the arena.
+1632	TRACK_DESCRIPTION_DESERT	Deserted oil refineries, dust, rocks and a hellish heat all feature in the barren badlands. Banked roads and small tracks make these circuits a bit more personal.
+1633	TRACK_DESCRIPTION_DESERT_1A	A wild canyon ride during a serious heatwave. An abandoned oil facility and broken bridge are the main sights here.
+1634	TRACK_DESCRIPTION_DESERT_1B	Race around an old military airplane graveyard and through abandoned flight hangars.
+1635	TRACK_DESCRIPTION_DESERT_1C	Wreck racing havoc in the outskirts of the abandoned ghost town, El Puebo.
+1636	TRACK_DESCRIPTION_NASCAR_1A	Grand oval track for flatout racing and no braking worries! 
+1637	TRACK_DESCRIPTION_NASCAR_1B	Reversed oval track for those who like to turn into the opposite direction.
+1638	TRACK_DESCRIPTION_NASCAR_1C	This circuit features a crossover in the middle of the oval track! Breakneck speeds and the dangerous crossing can make this an unhealthy experience.
+1639	TRACK_DESCRIPTION_RACING	Old racing tracks under repair provide an excellent location for fast paced destruction racing.
+1640	TRACK_DESCRIPTION_RACING_1A	A circuit on the outskirts of a large city in a dense forest setting.
+1641	TRACK_DESCRIPTION_RACING_1B	A circuit surrounded by large grandstands and high walls.
+1642	TRACK_DESCRIPTION_RACING_1C	This route runs through hills set in a rocky and arid landscape.
+1643	TRACK_DESCRIPTION_RACING_2A	Features a long mountain tunnel and views over the larger of the two lakes.
+1644	TRACK_DESCRIPTION_RACING_2B	Race route runs through steep hills and features banked curves followed by fast, long straights.
+1645	TRACK_DESCRIPTION_RACING_2C	The route crosses the small lake over a couple of bridges and gives a clear view of the large hill which dominates all racing tracks in the area.
+1646	TRACK_DESCRIPTION_CURLING	Launch your driver towards the curling ring target area - aim for the center for the best points!
+1647	TRACK_DESCRIPTION_HIGHJUMP	Vault as high as possible into the high jump net!
+1648	TRACK_DESCRIPTION_STONESKIPPING	Jump into the swimming pool and bounce across the surface as far as you can!
+1649	TRACK_DESCRIPTION_RINGOFFIRE	Jump through flaming rings … as many as you can!
+1650	TRACK_DESCRIPTION_DARTS	Hit predetermined targets on the dart board and aim for the highest score!
+1651	TRACK_DESCRIPTION_ROYALFLUSH	Form a hand of cards - aim for consecutive card values in the same suit for the highest score!
+1652	TRACK_DESCRIPTION_SKIJUMP	Accelerate down the ski jump slope and fly as far as possible!
+1653	TRACK_DESCRIPTION_FIELDGOAL	Score a field goal as fast as possible!
+1654	TRACK_DESCRIPTION_BOWLING	Good ol' 10-pin bowling, with you as the bowling ball!
+1655	TRACK_DESCRIPTION_BASKETBALL	Dunk through the highest scoring basketball hoops for the best points!
+1656	TRACK_DESCRIPTION_BASEBALL	Fly as far as possible after being struck by the baseball bat!
+1657	TRACK_DESCRIPTION_SOCCER	Aim for the four corners of the goal and try to hit them as accurately as you can while avoiding the goalkeeper!
+1658	TRACK_DESCRIPTION_STUNT	Participate in 12 wacky stunt challenges and see just how far you're willing to fly.
+1659	TRACK_DESCRIPTION_CURLING_GOAL	Goal: Sum of three attempts
+1660	TRACK_DESCRIPTION_HIGHJUMP_GOAL	Goal: Best of three attempts
+1661	TRACK_DESCRIPTION_STONESKIPPING_GOAL	Goal: Sum of three attempts
+1662	TRACK_DESCRIPTION_RINGOFFIRE_GOAL	Goal: Best of three attempts
+1663	TRACK_DESCRIPTION_DARTS_GOAL	Goal: Sum of six attempts
+1664	TRACK_DESCRIPTION_ROYALFLUSH_GOAL	Goal: Sum of five attempts
+1665	TRACK_DESCRIPTION_SKIJUMP_GOAL	Goal: Sum of two attempts
+1666	TRACK_DESCRIPTION_FIELDGOAL_GOAL	Goal: Best of three attempts
+1667	TRACK_DESCRIPTION_BOWLING_GOAL	Goal: Sum of attempts
+1668	TRACK_DESCRIPTION_BASKETBALL_GOAL	Goal: Sum of five attempts
+1669	TRACK_DESCRIPTION_BASEBALL_GOAL	Goal: Best of three attempts
+1670	TRACK_DESCRIPTION_SOCCER_GOAL	Goal: Sum of four attempts
+1671	GAMESPY_TOOMANYPROFILES	Too many profiles, the account cannot be used. You must remove profiles to below 100 or create a new account.
+1672	GAMESPY_REMOVEPROFILES	Remove Profiles
+1673	TITLE_MULTIPLAYER_CHANGEOPTIONS	Change Options
+1674	TITLE_MULTIPLAYER_SESSIONDETAILS	Session Details
+1675	MULTIPLAYER_MIXEDRACES	MIXED RACES
+1676	MULTIPLAYER_MIXEDDERBIES	MIXED DERBIES
+1677	HEADER_LIVE_VOICEMESSAGEFROM	VOICE MESSAGE FROM
+1678	WARNING_INGAME_RESTART	Are you sure you wish to restart the game? All in-game progress will be lost.
+1679	MULTIPLAYER_LOBBY_KICK_SUCCESS	was kicked from the lobby.
+1680	MULTIPLAYER_LOBBY_KICK_FAILED	Kick vote failed.
+1681	MULTIPLAYER_LOBBY_KICK	Are you sure you want to initiate a vote for kicking this player?
+1682	MULTIPLAYER_LOBBY_KICK_RESPONSE1	wants to kick
+1683	MULTIPLAYER_LOBBY_KICK_RESPONSE2	Do you feel that
+1684	MULTIPLAYER_LOBBY_KICK_RESPONSE3	should be removed from the lobby?
+1685	MULTIPLAYER_LOBBY_KICKMESSAGE	Majority of the players present voted to kick you from the lobby.
+1686	MULTIPLAYER_DERBIES	DERBIES
+1687	MULTIPLAYER_RACES	RACES
+1688	MULTIPLAYER_STUNTS	STUNTS
+1689	MULTIPLAYER_DERBYDAMAGE	DERBY DAMAGE
+1690	MULTIPLAYER_DAMAGE	DAMAGE
+1691	MULTIPLAYER_TIMEREMAINING	TIME REMAINING
+1692	MULTIPLAYER_TRACKBREAKDOWN	TRACK BREAKDOWN
+1693	CAR01_DESCRIPTION	Distant cousin to the legendary Pepper, this is a good choice due to it's agility. It's great for derbies as it is able to dart around and hit where it hurts.
+1694	CAR02_DESCRIPTION	Found in a local car yard and refitted for derby purposes, this is a solid piece for some derby racing.
+1695	CAR03_DESCRIPTION	Front wheel drive and a rather interesting exhaust solution is something to look out for in this vehicle. 
+1696	CAR04_DESCRIPTION	Frank Malcov's old car which has been through a lot. Still, this 4WD car is in modest condition and a sure horror in the derby tracks due to it's mass.
+1697	CAR05_DESCRIPTION	This jawbreaker is an absolute juggernaut in the derby ring, but rather clumsy when taking hits. It's steering is so-so, but it packs a huge punch.
+1698	CAR06_DESCRIPTION	Sporting decent reinforcements with adequate speed, this is a good all rounder for tough derby challenges.
+1699	CAR07_DESCRIPTION	Ray Carter fixed this car up with scrap parts after O'Neill wrecked it a dozen times while in one of her moods. A solid performer with rear wheel drive.
+1700	CAR08_DESCRIPTION	One of the more decent looking selections in the shop, this real wheel drive sportster is a good transition car between classes.
+1701	CAR09_DESCRIPTION	This little speciality is a top of the line derby car. With reinforced plating and decent engine, it can take on any car in the class and beat it.
+1702	CAR10_DESCRIPTION	Physically smallest of the racing class, this front wheel driver packs a nice punch amongst it's larger brothers.
+1703	CAR11_DESCRIPTION	Decent engine with a hard top, this racing class beauty is a good all-rounder for the tough class.
+1704	CAR12_DESCRIPTION	Rear wheel drive with a tough profile, this can definitely hold it's own in the fast paced racing class
+1705	CAR13_DESCRIPTION	The grunt of the racing class, this tough 4WD pickup has decent handling, powerful engine and enough power to carve a path of it's own.
+1706	CAR14_DESCRIPTION	This slim racing vehicle with it's rear wheel drive is excellent for fast paced racing and powerful acceleration. Refurbished by Ray Carter, it's bound to prove it's worth to any owner.
+1707	CAR15_DESCRIPTION	Another car discovered and refurbished by Ray Carter, who switched the plutonium powered engine to something more compact. Fast car, if a bit unstable.
+1708	CAR16_DESCRIPTION	Fast and compact sports racing car with rear wheel drive. The last car of the revered Esco Parpala. Good enough handling and nice acceleration make this one a keeper.
+1709	CAR17_DESCRIPTION	A car that can hold it's own in a tight packed races, excellent response and powerful rear wheel drive. It's bulky size can be a disadvantage in situations that require more finesse.
+1710	CAR18_DESCRIPTION	4WD pickup that has enough power to compete in the racing class, but also has enough mass to make it out of tight situations. Once the favored car of Sally Taylor.
+1711	CAR19_DESCRIPTION	With it's sleek looks and aerodynamic properties, this one's a good all rounder for the tough racing class.
+1712	CAR20_DESCRIPTION	Excellent transition car for street class competitions with top of the line aerodynamics and control. It's front wheel drive packs enough power and good steering.
+1713	CAR21_DESCRIPTION	Compact sports vehicle for all around racing in the fastest competition class. Front wheel drive and good steering, perfect condition.
+1714	CAR22_DESCRIPTION	Nicely tuned up compact for those tight spots which require more finesse in driving. Rear wheel drive, good aerodynamics and can take a beating with a few bruises.
+1715	CAR23_DESCRIPTION	One of the bigger street cars around, this old beauty paves the way for itself and leaves others in it's dust. Rear wheel drive, mediocre steering and powerful engine.
+1716	CAR24_DESCRIPTION	Slick street racer with front wheel drive, good aerodynamics and all around handling, this one's a very balanced piece for the competitive sports class.
+1717	CAR25_DESCRIPTION	Rear wheel drive with a tough profile, this can definitely hold it's own in the racing class.
+1718	CAR26_DESCRIPTION	One of the more lighter sports cars around, this one was previously owned by Sofia Martinez. Good and light handling with powerful front wheel drive makes this one of the more agile cars in the class.
+1719	CAR27_DESCRIPTION	Pickup previously owned and tuned by Jason McGuire, this tough flaming wagon sends a clear message to other competitors. Enough mass to stand on it's own and strong four wheel drive.
+1720	CAR28_DESCRIPTION	Slick, striped street car with powerful front wheel drive. Agile and light enough to handle pure racing, but perhaps a bit too light for the more tougher encounters.
+1721	CAR29_DESCRIPTION	Streamlined street car with good balancing, powerful rear wheel drive and balanced ratios.
+1722	CAR30_DESCRIPTION	Solid performer in the street class, all around good balancing in power, acceleration and stabilization of the rear wheel drive.
+1723	CAR31_DESCRIPTION	The real monster of the street class, no one wants to stay in the path of this four wheel drive powerhouse. Mediocre steering and slightly lower acceleration can make this a hazard to everyone, though.
+1724	CAR32_DESCRIPTION	Jack Benton's's early car has excellent aerodynamic form along with souped up rear wheel drive, handling and top speed.
+1725	CAR33_DESCRIPTION	Street racer with a tough attitude and power enough to hold it's own in close quarter street racing.
+1726	CAR34_DESCRIPTION	Groovy paintjob along with aesthetic looks, this rear wheel drive street car is tuned for excellent performance.
+1727	CAR35_DESCRIPTION	Modified pickup truck with twin afterburners. Designed for optimal flight path due to special windshields that leave the driver conscious after ejection and crash through.
+1728	CAR36_DESCRIPTION	Twin afterburner street car with excellent handling and super light windshield. Truly a car that excels in any event.
+1729	CAR37_DESCRIPTION	Luxury street car with twin afterburners, handles like a dream and the windshield is a joy to crash through.
+1730	CAR38_DESCRIPTION	Reinforced twin afterburners along with good aerodynamics make this car a fun ride for any event.
+1731	CAR39_DESCRIPTION	With only one afterburner, this car is still on the same line with the rest due to it's excellent aerodynamic profile and excellent handling.
+1732	CAR40_DESCRIPTION	Car meant for real old school racing. With it's slick paintjob and general aesthetics, this is simply one of the coolest cars around.
+1733	CAR41_DESCRIPTION	Old vehicle of the enigmatic Frank Malcov, one can only wonder about his past. Heat seeking missiles, mines, radars and jump sets are sadly disabled.
+1734	CAR42_DESCRIPTION	Another modified vehicle from an older era. With a supercharger like this along with a slick paintjob, owning it makes this the envy of every other racer around.
+1735	CAR43_DESCRIPTION	When big is not big enough, why not try the school bus? What it might lose in acceleration and aesthetics, it takes back with being the biggest vehicle in the road.
+1736	CAR44_DESCRIPTION	When craving for the ultimate vehicle in sheer power and speed, look no further. With this puppy, staying on the road becomes your primary concern.
+1737	CAR45_DESCRIPTION	Tired of the competition? Feel the need to ram them to kingdom come? Take this truck to the race tracks and see the opponents cower.
+1738	GAMESPY_SEARCHING	Connecting to GameSpy...
+1739	LIVE_SEARCHING	Searching for available sessions...
+1740	CAREER_WELCOME_CARSHOP	Welcome to the car shop. Here you can purchase your first car! You can only afford Derby cars, but after you earn a bit more money, you can buy cars from Race and Street classes and participate in cups within those classes.
+1741	CAREER_WELCOME_GARAGE	Welcome to the garage! Here you can enter the different races, view and purchase cars in the car shop, refit and enhance your vehicles in the upgrade shop or manage the cars you own in the car garage.
+1742	CAREER_WELCOME_UPGRADESHOP	Here you can upgrade your current car by purchasing parts from the selection. When parts have different upgrade levels, you can directly purchase the best available if you have the money.
+1743	CARSHOP_DERBY_DESCRIPTION	Cheap and durable Derby cars meant for the first class of FlatOut racing. They can take a beating and deliver a powerful punch, but aren't as fast as the rest of the cars.
+1744	CARSHOP_RACING_DESCRIPTION	Powerful Race cars from a competitive price range offer the 'best bang for buck' in the tough second class.
+1745	CARSHOP_STREET_DESCRIPTION	Tuned up sports cars for the most competitive tier of FlatOut racing. Fastest of their kind, but a little less durable.
+1746	CARSHOP_DERBY_TITLE	DERBY CAR SHOP
+1747	CARSHOP_RACING_TITLE	RACE CAR SHOP
+1748	CARSHOP_STREET_TITLE	STREET CAR SHOP
+1749	TITLE_CUPINFO	CUP INFO
+1750	TITLE_NEXTRACE	NEXT RACE
+1751	TITLE_CROSSHATCH	#
+1752	TITLE_COMPLETED	COMPLETED
+1753	UI_RACE	RACE
+1754	UI_HIGHSCORES	HIGHSCORES
+1755	TITLE_CUPMENU	CUP MENU
+1756	MESSAGE_RESIGNCUP	Are you sure you want to resign from the cup? Your progress will be lost.
+1757	ICON_CAREER_QUITCAREER	QUIT CAREER
+1758	TITLE_FINALRESULTS	FINAL RESULTS
+1759	TITLE_CUPTROPHIES	RACE TROPHIES
+1760	TITLE_CUPREWARD	CUP REWARD
+1761	SUBCLASS_BEGINNER	1
+1762	SUBCLASS_AMATEUR	2
+1763	SUBCLASS_PROFESSIONAL	3
+1764	SUBCLASS_FINALS	Finals
+1765	MESSAGE_SELECTCAR	You must first select a car from the garage.
+1766	MESSAGE_PURCHASECAR	You must first purchase a car from the car shop.
+1767	TITLE_CAREERSITUATION	Career Progress
+1768	HEADER_DERBYCLASS	Derby Class:
+1769	HEADER_RACINGCLASS	Race Class:
+1770	HEADER_STREETCLASS	Street Class:
+1771	HEADER_LASTCOMPLETEDCUP	Last Completed Race/Event
+1772	HEADER_CLASS	Class:
+1773	HEADER_LEVEL	Level:
+1774	HEADER_CUP	Track:
+1775	STATISTICS_PERSONAL	PERSONAL
+1776	STATISTICS_MONEYEARNED	MONEY EARNED
+1777	STATISTICS_MONEYEARNED_INRACESCUPS	   IN RACES AND CUPS
+1778	STATISTICS_MONEYEARNED_INCRASHES	   IN CRASHES
+1779	STATISTICS_MONEYSPENT	MONEY SPENT
+1780	STATISTICS_MONEYSPENT_ONCARS	   ON CARS
+1781	STATISTICS_MONEYSPENT_ONUPGRADES	   ON UPGRADES
+1782	STATISTICS_NUMBEROFPOS	NUMBER OF GOLD/SILVER/BRONZE POSITIONS
+1783	STATISTICS_AVERAGERACERANK	AVERAGE RACE RANK
+1784	STATISTICS_NUMBEROFCUPRESTARTS	NUMBER OF CUP RESTARTS
+1785	STATISTICS_TIMESRAGDOLLED	DRIVER CRASH-OUTS
+1786	STATISTICS_CAR	CAR
+1787	STATISTICS_DISTANCETRAVELLED	DISTANCE TRAVELED
+1788	STATISTICS_CARSOWNED	CARS OWNED
+1789	STATISTICS_CARSUNLOCKED	CARS UNLOCKED
+1790	TITLE_CAREER_STATISTICS	CAREER STATISTICS
+1791	TITLE_DERBY	Derby
+1792	TITLE_RACING	Race
+1793	TITLE_STREET	Street
+1794	TITLE_GRANDFINALS	Grand Finals
+1795	TITLE_BEGINNER	LEVEL 1
+1796	TITLE_AMATEUR	LEVEL 2
+1797	TITLE_PROFESSIONAL	LEVEL 3
+1798	TITLE_FINALS	FINALS
+1799	TITLE_CLASSSELECTION	CLASS SELECTION
+1800	TITLE_CUPSELECTION	CUP SELECTION
+1801	HEADER_COMPLETED	Completed:
+1802	TITLE_RACEPOSITION	RACE POSITION
+1803	TITLE_CUPPOINTS	CUP POINTS
+1804	TITLE_BESTLAPTIME	BEST LAP TIME
+1805	TITLE_RACEREWARDS	RACE REWARDS
+1806	TITLE_TOTAL	TOTAL
+1807	TITLE_PLAYERNAME_NONE	NONE
+1808	MESSAGE_QUALIFIED	CONGRATULATIONS, YOU HAVE QUALIFIED
+1809	MESSAGE_QUALIFIED2	FOR THE NEXT LEVEL:
+1810	MESSAGE_CONGRATULATIONS	CONGRATULATIONS!
+1811	MESSAGE_CARUNLOCKED	Car unlocked!
+1812	MESSAGE_NEWEVENT	You have unlocked a new event!
+1813	HEADER_EVENT	Event:
+1814	TITLE_DERBYCLASS	DERBY CLASS
+1815	TITLE_STREETCLASS	STREET CLASS
+1816	TITLE_RACINGCLASS	RACE CLASS
+1817	TITLE_STUNT	STUNT
+1818	TITLE_BONUS	BONUS
+1819	TITLE_RWD	RWD
+1820	TITLE_FWD	FWD
+1821	TITLE_4WD	4WD
+1822	MESSAGE_BUYCARQUERY	Would you like to purchase this car?
+1823	MESSAGE_NOTENOUGHMONEY	You do not have enough money to buy this car.
+1824	SETTING_ON	ON
+1825	SETTING_OFF	OFF
+1826	ICON_RACE	RACE
+1827	ICON_OPTIONS	OPTIONS
+1828	TITLE_GARAGE_CARSTAT_WEIGHT	WEIGHT
+1829	TITLE_GARAGE_CARSTAT_DRIVE2	DRIVE
+1830	UI_TESTCAR	TEST CAR
+1831	ICON_MULTIPLAYER_JOINGAME	JOIN GAME
+1832	ICON_MULTIPLAYER_CREATEGAME	CREATE GAME
+1833	OPTIONS_RACEMAP	RACEMAP
+1834	OPTIONS_RESET	RESET TO DEFAULTS
+1835	OPTIONS_CONTROLLER	CONTROLLER
+1836	CONFIG_STEERLEFT	STEER LEFT
+1837	CONFIG_STEERRIGHT	STEER RIGHT
+1838	TITLE_PLAYERSETUP	PLAYER SETUP
+1839	HEADER_TRACKINFORMATION	Track information:
+1840	TITLE_PROFILE_DELETE	Delete Profile? All game progress will be lost!
+1841	TITLE_PROFILE_GENDER	SELECT GENDER
+1842	TITLE_CONTINUECAREER	CONTINUE CAREER
+1843	ICON_MAINMENU	MAIN MENU
+1844	HEADER_RESULTS	Results:
+1845	ICON_SINGLESTUNT	SINGLE STUNT
+1846	ICON_SINGLEEVENT	SINGLE EVENT
+1847	EVENTSET_RACE	RACES
+1848	EVENTSET_DERBIESDIRTSOVALS	DERBIES, DIRTS & OVALS
+1849	EVENTSET_STUNTS	STUNTS
+1850	RACETRACKTYPE_FOREST	FOREST
+1851	RACETRACKTYPE_FIELDS	FIELD
+1852	RACETRACKTYPE_DESERT	DESERT
+1853	RACETRACKTYPE_CITY	CITY
+1854	RACETRACKTYPE_CANAL	CANAL
+1855	RACETRACKTYPE_ARENA	ARENA
+1856	RACETRACKTYPE_NASCAR	OVAL
+1857	RACETRACKTYPE_RACING	RACE
+1858	RACETRACKTYPE_STUNT	STUNT
+1859	RACETRACKTYPE_EVENTS	EVENTS
+1860	UI_DESCRIPTION	DESCRIPTION
+1861	PRESS_START	press START button
+1862	TITLE_SELECTCAR	SELECT CAR
+1863	TITLE_TRACKINFO	TRACK INFO
+1864	UPGRADESHOP_PURCHASED	PURCHASED
+1865	UPGRADESHOP_PRICE	PRICE
+1866	MESSAGE_NOTENOUGHMONEYUPGRADE	You don't have enough money to buy this upgrade.
+1867	MESSAGE_BUYUPGRADE	Would you like to purchase this upgrade?
+1868	ICON_GAMESPY_PLAYER_ACCEPTBUDDYREQUEST	ACCEPT BUDDY REQUEST
+1869	ICON_GAMESPY_PLAYER_CANCELGAMEINVITE	Cancel Game Invite
+1870	ICON_GAMESPY_PLAYER_SENDBUDDYREQUEST	Send Buddy Request
+1871	MULTIPLAYER_CARTYPE_STUNT_DESCRIPTION	Use only stunt cars
+1872	MULTIPLAYER_CARTYPE_STUNT	STUNT
+1873	PRESETS_OUTDOOR	Race through the fields, forests and deserts of FlatOut 2
+1874	PRESETS_FOREST	Go back to nature and compete in 6 foliage filled forest tracks
+1875	PRESETS_URBAN	Race through metropolitan cities in a 9 race series
+1876	PRESETS_DESERT	Compete amongst bluffs and towns in a desert landscape
+1877	PRESETS_CANAL	Canals and villages feature in this small 3 race session
+1878	PRESETS_RACING	Race on 6 tracks selected for maximum speed
+1879	PRESETS_FIELD	Have a field day in this 6 race session
+1880	PRESETS_MIXED1	Featuring tracks from all areas; derbies, stunts and racing
+1881	PRESETS_MIXED2	Includes tracks from all areas; derbies, stunts and racing.
+1882	PRESETS_DERBY	Discover who's the master in a series of 6 derby events
+1883	PRESETS_SPECIAL	9 special tracks that encourage a lot of wrecking!
+1884	PRESETS_STUNT	Full blown 12 event stunt challenge - See who's best of the best!
+1885	CAREER_DESCRIPTION	Participate in the grand tournament and begin a career!
+1886	SINGLERACE_DESCRIPTION	Participate in a single race on any race track of your choice.
+1887	SINGLEEVENT_DESCRIPTION	Take part in racing events on special tracks.
+1888	SINGLESTUNT_DESCRIPTION	Take part in the Ski Jump, Ring of Fire, Stone Skipping or any other of the 12 wacky stunt events.
+1889	PRESS_START_XBOX	PRESS START
+1890	GAMESPY_BUDDY_RECEIVED	Buddy request received
+1891	GAMESPY_BUDDY_SENT	Buddy request sent
+1892	HEADER_CUPPRIZES	CUP PRIZES
+1893	HEADER_1ST	1ST
+1894	HEADER_2ND	2ND
+1895	HEADER_3RD	3RD
+1896	INSTANTACTION_DESCRIPTION	Hit the road instantly with a randomly selected track and car!
+1897	CLASS_DESCRIPTION_DERBY	Good place to start your career, cheap, durable cars and destruction derby challenges
+1898	CLASS_DESCRIPTION_RACING	Take the race cars to the road and take part in additional arena events
+1899	CLASS_DESCRIPTION_STREET	Race with the fastest cars available to see who's the best in Oval arenas.
+1900	CLASS_DESCRIPTION_FINALS	Grand finals that test your mettle with cars from all classes
+1901	STUNT_AEROBATICS	Aerobatics
+1902	STUNT_NUDGE	Nudge
+1903	STUNT_SKIP	Skip
+1904	STUNT_LAUNCH	Launch
+1905	STUNT_TUTORIAL_CONTINUE_BUTTON	#OK#CONTINUE
+1906	STUNT_TUTORIAL_SKIP_BUTTON	#BACK#SKIP TUTORIAL
+1907	CAREER_CUP_COMPLETION_MESSAGE	"CONGRATULATIONS!
+YOU HAVE FINISHED IN"
+1908	CAREER_CUP_SUCK_MESSAGE	YOU PLACED
+1909	CAREER_CUP_SUCK_MESSAGE2	BETTER LUCK NEXT TIME!
+1910	GARAGE_SELL_CAR_CONFIRMATION	Are you sure you want to sell
+1911	HEADER_TH	TH
+1912	CAREER_CUP_COMPLETION_MESSAGE2	PLACE!
+1913	MULTIPLAYER_DERBYDAMAGELEVEL	DERBY DAMAGE LEVEL
+1914	MULTIPLAYER_RACEDAMAGELEVEL	RACE DAMAGE LEVEL
+1915	MULTIPLAYER_DERBYDAMAGELEVEL_50_DESCRIPTION	Half damage dealt on collision
+1916	MULTIPLAYER_DERBYDAMAGELEVEL_100_DESCRIPTION	Regular damage dealt on collision
+1917	MULTIPLAYER_DERBYDAMAGELEVEL_150_DESCRIPTION	1.5x damage dealt on collision
+1918	MULTIPLAYER_DERBYDAMAGELEVEL_200_DESCRIPTION	2x damage dealt on collision
+1919	MULTIPLAYER_RACEDAMAGELEVEL_0_DESCRIPTION	No damage dealt on collision
+1920	MULTIPLAYER_RACEDAMAGELEVEL_50_DESCRIPTION	Half damage dealt on collision
+1921	MULTIPLAYER_RACEDAMAGELEVEL_100_DESCRIPTION	Regular damage dealt on collision
+1922	MULTIPLAYER_RACEDAMAGELEVEL_150_DESCRIPTION	1.5x damage dealt on collision
+1923	MULTIPLAYER_RACEDAMAGELEVEL_200_DESCRIPTION	2x damage dealt on collision
+1924	CAREER_WELCOME	"Welcome to the Career menu!
+Here you can check the cars you have in the Garage, buy new cars from the Car Shop, upgrade existing ones in the Upgrade Shop and Go Race against the opponents and earn more money while you progress."
+1925	CAREER_GORACE_NOCARMONEY	Sorry, but you cannot participate in this class as you don't have the car appropriate for the class available. You should continue on your current class and earn a bit more money so that you can purchase a car fit for this class.
+1926	CAREER_GORACE_NOCARSELECTED	Sorry, but you cannot participate in this class unless you change your current car. You have a suitable car in your garage. Would you like to go to the Garage?
+1927	CAREER_GORACE_NOCARBOUGHT	Sorry, but you cannot participate in this class unless you purchase a car fit for this class. You have enough money to do that. Would you like to go to the car shop?
+1928	ICON_MULTIPLAYER_PLAYER	SELECT PLAYER
+1929	TITLE_PS2_NETWORK_CONFIG	NETWORK CONFIGURATION
+1930	HEADER_SELECT_NETWORK_CONFIG	SELECT NETWORK CONFIGURATION
+1931	HEADER_SELECT_ACCOUNT	SELECT ACCOUNT
+1932	HEADER_SELECT_PROFILE	SELECT PROFILE
+1933	GAMESPY_NEW_ACCOUNT	NEW GAMESPY ACCOUNT
+1934	HEADER_ACCOUNT_OPTIONS	ACCOUNT OPTIONS
+1935	GAMESPY_LOGOUT	Are you sure you want to disconnect from GameSpy?
+1936	PS2_DNAS_OPEN	Opening DNAS...
+1937	PS2_DNAS_AUTH	Authenticating DNAS data...
+1938	PS2_DNAS_ABORT	Aborting DNAS...
+1939	MULTIPLAYER_SESSIONTYPE	SESSION TYPE
+1940	MULTIPLAYER_SESSIONTYPE_SINGLERACE	SINGLE RACE
+1941	MULTIPLAYER_SESSIONTYPE_TOURNAMENT	TOURNAMENT
+1942	MULTIPLAYER_SESSIONTYPE_DESCRIPTION	Select from either single race session or a session spanning up to 12 different events
+1943	MULTIPLAYER_SESSIONTYPE_SINGLERACE_DESCRIPTION	Play a fast single session game
+1944	MULTIPLAYER_SESSIONTYPE_TOURNAMENT_DESCRIPTION	Compete in a tournament of up to 12 different events and earn cup points to determine the overall winner. Play specific ranked game types or a non-ranked free-for-all tournament! 
+1945	PS2_NET_CONNECTING	Connecting to Network...
+1946	PS2_NET_DISCONNECTING	Disconnecting from Network...
+1947	PS2_NET_AUTH	Authenticating user ID and password...
+1948	UPGRADE_STEERINGUPGPRO	PRO STEERING
+1949	UPGRADE_STEERINGUPGPRO_DESC	Professional level steering system for maximum stability in aggressive situations, accidental or not.
+1950	UPGRADE_STEERINGUPGRACING	RACING STEERING
+1951	UPGRADE_STEERINGUPGRACING_DESC	Race-prepared steering geometry assists recovery from control loss at top speeds.
+1952	UPGRADE_STEERINGUPGSTOCK	MODIFIED STEERING
+1953	UPGRADE_STEERINGUPGSTOCK_DESC	Provides added stability during cornering and when driving on uneven surfaces.
+1954	UPGRADE_SUSPENSIONPRO	PRO SUSPENSION
+1955	UPGRADE_SUSPENSIONPRO_DESC	Individually designed for each customer, this system delivers the ultimate edge for no-compromise racing.
+1956	UPGRADE_SUSPENSIONRACING	RACING SUSPENSION
+1957	UPGRADE_SUSPENSIONRACING_DESC	Suspension system designed to provide the handling required in high-speed racing classes.
+1958	UPGRADE_SUSPENSIONSTOCK	MODIFIED SUSPENSION
+1959	UPGRADE_SUSPENSIONSTOCK_DESC	The basic suspension upgrade for keeping the driver in control of the car, not the other way around!
+1960	MESSAGEBOX_BUTTON_OK	#OK#OK
+1961	MESSAGEBOX_BUTTON_YES	#OK#YES
+1962	MESSAGEBOX_BUTTON_NO	#BACK#NO
+1963	MESSAGEBOX_BUTTON_GARAGE	#EXTRA#GARAGE
+1964	MESSAGEBOX_BUTTON_CARSHOP	#EXTRA#CAR SHOP
+1965	LIVE_CROSSGAME_INVITE_ACCEPT	has received a cross-game invite. Do you want to accept the invite?
+1966	LIVE_CROSSGAME_INVITE_LOGIN	has received a cross-game invite. Enter Xbox Live to accept the invite.
+1967	GAMESPY_FORCED_DISCONNECT	Forced disconnect
+1968	GAMESPY_CONNECTION_CLOSED	Connection closed
+1969	GAMESPY_GENERIC_ERROR	A connection error has occurred. Please try again later.
+1970	LIVE_CANNOTJOINBUDDY	This game session is no longer available. Press A to continue.
+1971	VOICE_MESSAGE_FAILED	Voice message transfer failed
+1972	MULTIPLAYER_SECONDS	 SECONDS
+1973	MULTIPLAYER_NUMBEROFHUNTERS	NUMBER OF HUNTERS
+1974	PRESETS_NAME_OUTDOOR	Outdoors Tournament
+1975	PRESETS_NAME_FOREST	Forest Tournament
+1976	PRESETS_NAME_URBAN	Urban Tournament
+1977	PRESETS_NAME_DESERT	Desert Tournament
+1978	PRESETS_NAME_CANAL	Canal Tournament
+1979	PRESETS_NAME_RACING	Racing Tournament
+1980	PRESETS_NAME_FIELD	Fields Tournament
+1981	PRESETS_NAME_MIXED1	Mixed Challenge 1
+1982	PRESETS_NAME_MIXED2	Mixed Challenge 2
+1983	PRESETS_NAME_DERBY	Grand Derby Challenge
+1984	PRESETS_NAME_SPECIAL	Special Challenge
+1985	PRESETS_NAME_STUNT	Grand Stunts Challenge
+1986	MULTIPLAYER_ICON_CHANGETRACK	CHANGE TRACK
+1987	LIVE_NET_CABLE_DISCONNECTED	The network cable might be disconnected. Please check the cable and try again
+1988	GAMESPY_AVAILABILITY_CHECK	GAMESPY
+1989	PS2_DNAS_AGREEMENT	PS2 DNAS AGREEMENT
+1990	LIVE_NETWORK_BUFFERING	BUFFERING
+1991	TUTORIAL_DERBY_DAMAGE_TITLE	WATCH THE STATUS
+1992	TUTORIAL_DERBY_DAMAGE_TEXT	Keep an eye on the triangle above each car to check its damage. When green, the car is near 100% strength, at red the car is below 25% and ripe for an aggressive move.
+1993	AI1_QUICKBIO	Current top driver with the skills to prove it, Jack is hot tempered and willing to take risks.
+1994	AI2_QUICKBIO	The former casual-drivers club president is now on the verge of a nervous breakdown after too many rush-hour traffic jams. You should give her plenty of track space!
+1995	AI3_QUICKBIO	An ice cold professional racer, Sofia isn't easily lured into crashes and prides herself on racing clean.
+1996	AI4_QUICKBIO	Cheerful and not too worried about results, Sally is usually happy go lucky, but she can turn mean if her car is hit too often.
+1997	AI5_QUICKBIO	Aggressive and unpredictable, Jason has the skills to be a serious threat in any race.
+1998	AI6_QUICKBIO	Laid back driver with genuine racing talent, but sometimes seems indifferent about winning or losing. Skillful enough to win .. if he feels like it.
+1999	AI7_QUICKBIO	A once great driver from a previous era with too many crashes and collisions behind him. His behavior is erratic and age has dulled his skills. 
+2000	ICON_SINGLEDERBY	SINGLE DERBY
+2001	SINGLEDERBY_DESCRIPTION	Take part in destruction derby challenges and earn wrecking points by dealing damage, destroying cars and ultimately surviving the challenge
+2002	RACETRACKTYPE_DERBY	DERBY
+2003	INGAME_STUNT_BASEBALL_BATTED	BATTED
+2004	INGAME_STUNT_STONESKIPPING_MISSED	MISSED!
+2005	INGAME_SCORE_UNIT_RINGS	RINGS
+2006	INGAME_STUNT_RINGOFFIRE_COOLDOWN	COOLDOWN!
+2007	INGAME_STUNT_FIELDGOAL_FIELDGOAL	FIELD GOAL!
+2008	INGAME_STUNT_FIELDGOAL_MISSED	MISSED!
+2009	INGAME_STUNT_BASKETBALL_MISSED	MISSED!
+2010	INGAME_STUNT_BASKETBALL_DUNK	DUNK
+2011	INGAME_STUNT_BASKETBALL_SLAMDUNK	SLAMDUNK
+2012	INGAME_STUNT_BASKETBALL_THUNDERDUNK	THUNDER DUNK!
+2013	INGAME_STUNT_BASKETBALL_CHARITYSTRIPE	CHARITY STRIPE
+2014	INGAME_STUNT_BASEBALL_HOMERUN	HOME RUN!
+2015	INGAME_STUNT_SOCCER_GOAL	GOAL!
+2016	INGAME_STUNT_SOCCER_MISSED	MISSED!
+2017	INGAME_STUNT_ROYALFLUSH_NONE	
+2018	INGAME_STUNT_ROYALFLUSH_JOKER	JOKER
+2019	INGAME_STUNT_ROYALFLUSH_HEARTS_TWO	TWO OF HEARTS
+2020	INGAME_STUNT_ROYALFLUSH_HEARTS_THREE	THREE OF HEARTS
+2021	INGAME_STUNT_ROYALFLUSH_HEARTS_FOUR	FOUR OF HEARTS
+2022	INGAME_STUNT_ROYALFLUSH_HEARTS_FIVE	FIVE OF HEARTS
+2023	INGAME_STUNT_ROYALFLUSH_HEARTS_SIX	SIX OF HEARTS
+2024	INGAME_STUNT_ROYALFLUSH_HEARTS_SEVEN	SEVEN OF HEARTS
+2025	INGAME_STUNT_ROYALFLUSH_HEARTS_EIGHT	EIGHT OF HEARTS
+2026	INGAME_STUNT_ROYALFLUSH_HEARTS_NINE	NINE OF HEARTS
+2027	INGAME_STUNT_ROYALFLUSH_HEARTS_TEN	TEN OF HEARTS
+2028	INGAME_STUNT_ROYALFLUSH_HEARTS_JACK	JACK OF HEARTS
+2029	INGAME_STUNT_ROYALFLUSH_HEARTS_QUEEN	QUEEN OF HEARTS
+2030	INGAME_STUNT_ROYALFLUSH_HEARTS_KING	KING OF HEARTS
+2031	INGAME_STUNT_ROYALFLUSH_HEARTS_ACE	ACE OF HEARTS
+2032	INGAME_STUNT_ROYALFLUSH_DIAMONDS_TWO	TWO OF DIAMONDS
+2033	INGAME_STUNT_ROYALFLUSH_DIAMONDS_THREE	THREE OF DIAMONDS
+2034	INGAME_STUNT_ROYALFLUSH_DIAMONDS_FOUR	FOUR OF DIAMONDS
+2035	INGAME_STUNT_ROYALFLUSH_DIAMONDS_FIVE	FIVE OF DIAMONDS
+2036	INGAME_STUNT_ROYALFLUSH_DIAMONDS_SIX	SIX OF DIAMONDS
+2037	INGAME_STUNT_ROYALFLUSH_DIAMONDS_SEVEN	SEVEN OF DIAMONDS
+2038	INGAME_STUNT_ROYALFLUSH_DIAMONDS_EIGHT	EIGHT OF DIAMONDS
+2039	INGAME_STUNT_ROYALFLUSH_DIAMONDS_NINE	NINE OF DIAMONDS
+2040	INGAME_STUNT_ROYALFLUSH_DIAMONDS_TEN	TEN OF DIAMONDS
+2041	INGAME_STUNT_ROYALFLUSH_DIAMONDS_JACK	JACK OF DIAMONDS
+2042	INGAME_STUNT_ROYALFLUSH_DIAMONDS_QUEEN	QUEEN OF DIAMONDS
+2043	INGAME_STUNT_ROYALFLUSH_DIAMONDS_KING	KING OF DIAMONDS
+2044	INGAME_STUNT_ROYALFLUSH_DIAMONDS_ACE	ACE OF DIAMONDS
+2045	INGAME_STUNT_ROYALFLUSH_SPADES_TWO	TWO OF SPADES
+2046	INGAME_STUNT_ROYALFLUSH_SPADES_THREE	THREE OF SPADES
+2047	INGAME_STUNT_ROYALFLUSH_SPADES_FOUR	FOUR OF SPADES
+2048	INGAME_STUNT_ROYALFLUSH_SPADES_FIVE	FIVE OF SPADES
+2049	INGAME_STUNT_ROYALFLUSH_SPADES_SIX	SIX OF SPADES
+2050	INGAME_STUNT_ROYALFLUSH_SPADES_SEVEN	SEVEN OF SPADES
+2051	INGAME_STUNT_ROYALFLUSH_SPADES_EIGHT	EIGHT OF SPADES
+2052	INGAME_STUNT_ROYALFLUSH_SPADES_NINE	NINE OF SPADES
+2053	INGAME_STUNT_ROYALFLUSH_SPADES_TEN	TEN OF SPADES
+2054	INGAME_STUNT_ROYALFLUSH_SPADES_JACK	JACK OF SPADES
+2055	INGAME_STUNT_ROYALFLUSH_SPADES_QUEEN	QUEEN OF SPADES
+2056	INGAME_STUNT_ROYALFLUSH_SPADES_KING	KING OF SPADES
+2057	INGAME_STUNT_ROYALFLUSH_SPADES_ACE	ACE OF SPADES
+2058	INGAME_STUNT_ROYALFLUSH_CLUBS_TWO	TWO OF CLUBS
+2059	INGAME_STUNT_ROYALFLUSH_CLUBS_THREE	THREE OF CLUBS
+2060	INGAME_STUNT_ROYALFLUSH_CLUBS_FOUR	FOUR OF CLUBS
+2061	INGAME_STUNT_ROYALFLUSH_CLUBS_FIVE	FIVE OF CLUBS
+2062	INGAME_STUNT_ROYALFLUSH_CLUBS_SIX	SIX OF CLUBS
+2063	INGAME_STUNT_ROYALFLUSH_CLUBS_SEVEN	SEVEN OF CLUBS
+2064	INGAME_STUNT_ROYALFLUSH_CLUBS_EIGHT	EIGHT OF CLUBS
+2065	INGAME_STUNT_ROYALFLUSH_CLUBS_NINE	NINE OF CLUBS
+2066	INGAME_STUNT_ROYALFLUSH_CLUBS_TEN	TEN OF CLUBS
+2067	INGAME_STUNT_ROYALFLUSH_CLUBS_JACK	JACK OF CLUBS
+2068	INGAME_STUNT_ROYALFLUSH_CLUBS_QUEEN	QUEEN OF CLUBS
+2069	INGAME_STUNT_ROYALFLUSH_CLUBS_KING	KING OF CLUBS
+2070	INGAME_STUNT_ROYALFLUSH_CLUBS_ACE	ACE OF CLUBS
+2071	INGAME_STUNT_DARTS_SINGLE	SINGLE
+2072	INGAME_STUNT_DARTS_DOUBLE	DOUBLE
+2073	INGAME_STUNT_DARTS_TRIPLE	TRIPLE
+2074	INGAME_STUNT_DARTS_INNERBULL	INNER BULLSEYE
+2075	INGAME_STUNT_DARTS_OUTERBULL	OUTER BULLSEYE
+2076	INGAME_STUNT_DARTS_MISSED	MISSED!
+2077	INGAME_STUNT_BOWLING_STRIKE	STRIKE!
+2078	INGAME_STUNT_BOWLING_SPARE	SPARE
+2079	TITLE_PARTYMODE_PLAYERNAME	PLAYER %d NAME
+2080	INGAME_MENU_TEXT_NETWORK_WAITING_FOR_PLAYER	WAITING FOR PLAYER...
+2081	INGAME_STUNT_TUTORIAL	TUTORIAL
+2082	MULTIPLAYER_ISTHENEWHOST	is the new host
+2083	MULTIPLAYER_YOUARETHENEWHOST	You are the new host
+2084	MULTIPLAYER_JOINEDTHELOBBY	has joined the lobby
+2085	MULTIPLAYER_LEFTLOBBY	has left the lobby
+2086	MULTIPLAYER_INGAME_LEFTGAME	has left the game
+2087	PARTYMODE_STANDINGS	STANDINGS AFTER EVENT
+2088	PRESS_TO_RESET	PRESS #RESET# TO RESET
+2089	DERBY_ROUNDTIME	ROUND TIME
+2090	DERBY_TIMELEFT	CONTACT TIMER
+2091	INGAME_SCORE_FASTESTLAP	FASTEST LAP
+2092	INGAME_SCORE_NEWLAPRECORD	NEW LAP RECORD!
+2093	PRESS_TO_END	PRESS #OK# TO END
+2094	INGAME_ROUND	ROUND
+2095	INGAME_SCORE	SCORE
+2096	INGAME_HEIGHT	HEIGHT
+2097	INGAME_TARGET	TARGET
+2098	INGAME_BULLSEYE	BULLSEYE
+2099	INGAME_DISTANCE	DISTANCE
+2100	INGAME_TIME	TIME
+2101	INGAME_REMAINING	REMAINING
+2102	TESTTRACK_CAR	CAR
+2103	TESTTRACK_TOPSPEED	TOP SPEED
+2104	INGAME_STUNT_ROYALFLUSH_VALUE	VALUE
+2105	INGAME_STUNT_ROYALFLUSH_CONNECT	CONNECT
+2106	INGAME_STUNT_ROYALFLUSH_SUIT	SUIT
+2107	INGAME_STUNT_ROYALFLUSH_STRAIGHT	STRAIGHT
+2108	INGAME_STUNT_ROYALFLUSH_FLUSH	FLUSH
+2109	PRESETS_NAME_STUNTEASY	STUNT CHALLENGE: EASY
+2110	PRESETS_NAME_STUNTCOMPLEX	STUNT CHALLENGE: COMPLEX
+2111	PRESETS_STUNTEASY	Collection of 6 straightforward stunts which are easy to master
+2112	PRESETS_STUNTCOMPLEX	Collection of 6 stunts which are a bit more technical in nature
+2113	PRESETS_CUSTOM	CUSTOM
+2114	PRESETS_NAME_CUSTOM	Create your own set of stunt challenges!
+2115	MULTIPLAYER_WAITINGFORHOSTSTART	Waiting for host to start the game
+2116	INGAME_CRASHCAM_FOLLOWCAR	CAR CAM
+2117	INGAME_CRASHCAM_FOLLOWPLAYER	DRIVER CAM
+2118	GAMESPY_NETADAPTER_NOTCONNECTED	Network adapter (Ethernet/modem)(for PlayStation®2) is not connected.
+2119	INGAME_WRECKED	IS WRECKED
+2120	INGAME_WRECKED_PLAYER	YOU'RE WRECKED!
+2121	GAMESPY_ONLINE_SUPPORT	Online support for FlatOut 2 is no longer available.
+2122	INGAME_FINALLAP	FINAL LAP!
+2123	TITLE_FLATOUT2	FlatOut 2
+2124	INGAME_PAUSED	PAUSED
+2125	ICON_REPLAY_PLAY	PLAY
+2126	ICON_REPLAY_FASTFORWARD	FAST FORWARD
+2127	ICON_BACKTOLOBBY	BACK TO LOBBY
+2128	INGAME_START_NEXT_ROUND	START NEXT ROUND
+2129	ICON_REPLAY_SLOWMOTION	SLOW MOTION
+2130	INGAME_NEXT_PLAYER	NEXT PLAYER
+2131	INGAME_START_RACE	START RACE
+2132	TITLE_CREATEPROFILE	CREATE PROFILE
+2133	GAMESPY_WRONGCONFIG	The Your Network Configuration file was created on another PlayStation 2 console and cannot be used. Do you want to start network configuration?
+2134	GENERIC_NETWORK_ERROR	Network error has occurred. Please check your connection and try again.
+2135	CONFIG_PLAYERLIST	PLAYER LIST
+2136	CLASS_COMPLETED	CLASS COMPLETED
+2137	FINAL_UNLOCKED	FINALS UNLOCKED
+2138	TITLE_REWARD	REWARD:
+2139	INGAME_OPPONENT_DISQUALIFIED	RAN OUT OF TIME
+2140	INGAME_PLAYER_DISQUALIFIED	OUT OF TIME
+2141	INGAME_DERBY_INSTRUCTIONS	Welcome to the derby! Earn points from crashes, wrecking and ultimately by surviving. Remember to hit something before contact timer runs out or you'll be disqualified!
+2142	STUNT_SCORE_DISPLAY_POINTS	points
+2143	STUNT_SCORE_DISPLAY_YARDS	yards
+2144	STUNT_SCORE_DISPLAY_METERS	meters
+2145	STUNT_SCORE_DISPLAY_TIME	time
+2146	EVENT_FINAL_RESULT	FINAL RESULT
+2147	EVENT_DERBY_POINTS	DERBY POINTS
+2148	SUBCLASS_COMPLETION_MESSAGE	Congratulations, you've completed your first subclass! An excellent time for upgrading your vehicle and checking out the new cars at the car shop!
+2149	MULTIPLAYER_NEXTEVENT_STUNT	The next event is a stunt event. Please select a new car.
+2150	MULTIPLAYER_NEXTEVENT_DERBY	The next event is a derby event. Please select a new car.
+2151	MULTIPLAYER_NEXTEVENT_RACE	The next event is a race event. Please select a new car.
+2152	MULTIPLAYER_CARCHANGE	The host has changed the car class for this session. Please select a new car.
+2153	MULTIPLAYER_LOBBY_NOTSELECTED	Select Car
+2154	INGAME_MENU_ITEM_RETRY_STUNT	RETRY STUNT
+2155	INGAME_MENU_TITLE_RETRY_STUNT	RETRY STUNT
+2156	INGAME_MENU_ITEM_RETRY_DERBY	RETRY DERBY
+2157	INGAME_MENU_TITLE_RETRY_DERBY	RETRY DERBY
+2158	INGAME_STUNTRESULTS_TITLE	STUNT RESULTS
+2159	INGAME_DERBYRESULTS_TITLE	DERBY RESULTS
+2160	INGAME_EVENTRESULTS_TITLE	EVENT RESULTS
+2161	INGAME_START_DERBY	START DERBY
+2162	INGAME_START_STUNT	START STUNT
+2163	INGAME_MENU_ITEM_CONTINUE_STUNT	CONTINUE STUNT
+2164	INGAME_MENU_ITEM_CONTINUE_DERBY	CONTINUE DERBY
+2165	PARTYMODE_QUITCONFIRM	Are you sure you want to quit the Party Mode? Your progress will be lost.
+2166	MULTIPLAYER_OPTIMATCH_NEXTEVENT	NEXT EVENT
+2167	MULTIPLAYER_GAMETYPE_ANY_DESCRIPTION	Find any game types available
+2168	MULTIPLAYER_NITROMULTIPLIER_ANY_DESCRIPTION	Find games with any kind of nitro multiplier settings
+2169	MULTIPLAYER_RACEDAMAGE_ANY_DESCRIPTION	Find games with any kind of race damage settings
+2170	MULTIPLAYER_DERBYDAMAGE_ANY_DESCRIPTION	Find games with any kind of derby damage settings
+2171	MULTIPLAYER_NOPLAYERSAVAILABLE	There are no other players in this game.
+2172	MULTIPLAYER_PROFILE_YOU	YOU
+2173	EXTRAS_VIDEOS_RAGDOLL	HAUNTED DRIVER
+2174	EXTRAS_VIDEOS_MAKINGOF	MAKING OF FLATOUT2
+2175	EXTRAS_CREDITS	CREDITS
+2176	INGAME_QUITRACE	QUIT RACE
+2177	INGAME_QUITDERBY	QUIT DERBY
+2178	INGAME_QUITSTUNT	QUIT STUNT
+2179	INGAME_CONTINUECUP	CONTINUE CUP
+2180	INGAME_BACKTOMENU	BACK TO MENU
+2181	UI_COLOUR	COLOUR
+2182	GARAGE_SELL_CAR_LASTCAR	You cannot sell your last car.
+2183	TITLE_EXTRAS_ENTERCODE	Enter Code
+2184	EXTRAS_ENTERCODE	ENTER CODE
+2185	MENU_KEYBOARD_SPACE	SPACE
+2186	MULTIPLAYER_SIGNIN_AS	SIGNING IN AS
+2187	PS2ONLINE_SESSIONTYPE_TOURNAMENT_DESCRIPTION	Compete in a tournament of up to 12 different events and earn cup points to determine the overall winner.
+2188	PS2ONLINE_GAMETYPE_RACE_DESCRIPTION	Includes only race events.
+2189	PS2ONLINE_GAMETYPE_STUNT_DESCRIPTION	Includes only stunt events.
+2190	PS2ONLINE_GAMETYPE_DERBY_DESCRIPTION	Includes only derby events.
+2191	PS2ONLINE_GAMETYPE_MIXED_DESCRIPTION	Includes all kinds of events.
+2192	ERROR_CORRUPTED_SAVE_XBOX	DAMAGED GAME
+2193	TITLE_SELECT_EVENT	SELECT EVENT
+2194	TITLE_SELECT_DERBY	SELECT DERBY
+2195	RACETRACKTYPE_CUPS	CUPS
+2196	GARAGE_SELL_CAR_CURRENTCAR	You cannot sell the car you are currently using in a cup.
+2197	MULTIPLAYER_CAR_SAMEHOST	SAME AS HOST
+2198	MULTIPLAYER_CAR_SAMEHOST_DESC	Car is chosen by the host and is the same for everyone
+2199	LIVE_ADDFRIEND_VOICEMESSAGE	Would you like to send a voice message to
+2200	INGAME_BOWLING_PINS	PINS
+2201	INGAME_CURRENT_STANDINGS	CURRENT STANDINGS
+2202	PC_CONF_POSTPROCESSING	Post-Processing
+2203	PC_GRAPHICS_TEXTURE_VERYHIGH	Very High
+2204	PC_GRAPHICS_TEXTURE_HIGH	High
+2205	PC_GRAPHICS_TEXTURE_MEDIUM	Medium
+2206	PC_GRAPHICS_TEXTURE_LOW	Low
+2207	PC_GRAPHICS_TEXTURE_VERYLOW	Very Low
+2208	ICON_MULTIPLAYER_PC	ONLINE
+2209	PC_QUIT_CONFIRMATION	ARE YOU SURE?
+2210	PS2_NET_NOT_SUPPORTED	This Network Configuration is not supported.
+2211	UI_CHAT	CHAT
+2212	TITLE_CHAT	CHAT
+2213	ICON_VOICE_SETTINGS	VOICE SETTINGS
+2214	PC_MUTE_INGAME_VOICE	MUTE INGAME VOICE
+2215	PC_VOICE_OUTPUT_VOLUME	VOICE OUTPUT VOLUME
+2216	PC_VOICE_ACTIVATION_LEVEL	VOICE ACTIVATION LEVEL
+2217	PC_MUTE_PLAYER_VOICE	MUTE PLAYER VOICE
+2218	CAR_TRANSMISSION	TRANSMISSION
+2219	CAR_TRANSMISSION_AUTO	AUTOMATIC
+2220	CAR_TRANSMISSION_MANUAL	MANUAL
+2221	STATS_TOP	TOP
+2222	STATS_TOTAL	TOTAL:
+2223	PC_CONF_VIDEO_ASPECTRATIO	Aspect Ratio
